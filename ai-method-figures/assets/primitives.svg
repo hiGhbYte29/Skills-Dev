@@ -1,0 +1,440 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="180mm" height="117.5mm" viewBox="0 0 1800 1175">
+<title>原生 SVG 图元</title>
+<desc>拷贝命名图组和其 marker 定义，修改角色和数据。图中数值只用于展示结构。</desc>
+<defs>
+<marker id="head-003F86-15" viewBox="0 0 16 16" markerWidth="15" markerHeight="15" refX="15" refY="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L16 8 L0 16 L3 8 Z" fill="#003F86"/></marker>
+<marker id="head-00564C-15" viewBox="0 0 16 16" markerWidth="15" markerHeight="15" refX="15" refY="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L16 8 L0 16 L3 8 Z" fill="#00564C"/></marker>
+<marker id="head-182737-15" viewBox="0 0 16 16" markerWidth="15" markerHeight="15" refX="15" refY="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L16 8 L0 16 L3 8 Z" fill="#182737"/></marker>
+<marker id="head-455969-15" viewBox="0 0 16 16" markerWidth="15" markerHeight="15" refX="15" refY="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L16 8 L0 16 L3 8 Z" fill="#455969"/></marker>
+<marker id="head-754900-15" viewBox="0 0 16 16" markerWidth="15" markerHeight="15" refX="15" refY="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L16 8 L0 16 L3 8 Z" fill="#754900"/></marker>
+</defs>
+<rect width="1800" height="1175" fill="#FFFFFF"/>
+<polyline points="600,28 600,1140" fill="none" stroke="#D3DDE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1200,28 1200,1140" fill="none" stroke="#D3DDE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="35,380 1760,380" fill="none" stroke="#D3DDE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="35,775 1760,775" fill="none" stroke="#D3DDE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<g id="multiscale" data-role="node" inkscape:label="01 / 特征图与多尺度堆叠"><title>01 / 特征图与多尺度堆叠</title>
+<text id="label-001" data-role="label" x="43" y="65.8" font-family="Noto Sans CJK SC" font-size="30" font-weight="700" fill="#182737" text-anchor="start" xml:space="preserve">01　多尺度特征</text>
+<polygon points="56,137 77,126.92 235,126.92 214,137" fill="#C7D5E4" stroke="#003F86" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="214,137 235,126.92 235,284.92 214,295" fill="#4D79AA" stroke="#003F86" stroke-width="1.3" stroke-linejoin="round"/>
+<rect x="56" y="137" width="18.25" height="18.25" rx="0" fill="#B0C4DA" stroke="none" stroke-width="2"/>
+<rect x="75.75" y="137" width="18.25" height="18.25" rx="0" fill="#7395BC" stroke="none" stroke-width="2"/>
+<rect x="95.5" y="137" width="18.25" height="18.25" rx="0" fill="#96B0CD" stroke="none" stroke-width="2"/>
+<rect x="115.25" y="137" width="18.25" height="18.25" rx="0" fill="#678CB7" stroke="none" stroke-width="2"/>
+<rect x="135" y="137" width="18.25" height="18.25" rx="0" fill="#6289B5" stroke="none" stroke-width="2"/>
+<rect x="154.75" y="137" width="18.25" height="18.25" rx="0" fill="#D3DEEA" stroke="none" stroke-width="2"/>
+<rect x="174.5" y="137" width="18.25" height="18.25" rx="0" fill="#DEE6EF" stroke="none" stroke-width="2"/>
+<rect x="194.25" y="137" width="18.25" height="18.25" rx="0" fill="#3869A0" stroke="none" stroke-width="2"/>
+<rect x="56" y="156.75" width="18.25" height="18.25" rx="0" fill="#ACC1D8" stroke="none" stroke-width="2"/>
+<rect x="75.75" y="156.75" width="18.25" height="18.25" rx="0" fill="#B1C4DA" stroke="none" stroke-width="2"/>
+<rect x="95.5" y="156.75" width="18.25" height="18.25" rx="0" fill="#185191" stroke="none" stroke-width="2"/>
+<rect x="115.25" y="156.75" width="18.25" height="18.25" rx="0" fill="#82A1C4" stroke="none" stroke-width="2"/>
+<rect x="135" y="156.75" width="18.25" height="18.25" rx="0" fill="#3869A1" stroke="none" stroke-width="2"/>
+<rect x="154.75" y="156.75" width="18.25" height="18.25" rx="0" fill="#80A0C3" stroke="none" stroke-width="2"/>
+<rect x="174.5" y="156.75" width="18.25" height="18.25" rx="0" fill="#6087B3" stroke="none" stroke-width="2"/>
+<rect x="194.25" y="156.75" width="18.25" height="18.25" rx="0" fill="#C2D1E2" stroke="none" stroke-width="2"/>
+<rect x="56" y="176.5" width="18.25" height="18.25" rx="0" fill="#6188B4" stroke="none" stroke-width="2"/>
+<rect x="75.75" y="176.5" width="18.25" height="18.25" rx="0" fill="#32649E" stroke="none" stroke-width="2"/>
+<rect x="95.5" y="176.5" width="18.25" height="18.25" rx="0" fill="#7799BE" stroke="none" stroke-width="2"/>
+<rect x="115.25" y="176.5" width="18.25" height="18.25" rx="0" fill="#4B78AA" stroke="none" stroke-width="2"/>
+<rect x="135" y="176.5" width="18.25" height="18.25" rx="0" fill="#5982B0" stroke="none" stroke-width="2"/>
+<rect x="154.75" y="176.5" width="18.25" height="18.25" rx="0" fill="#D4DEEA" stroke="none" stroke-width="2"/>
+<rect x="174.5" y="176.5" width="18.25" height="18.25" rx="0" fill="#4875A8" stroke="none" stroke-width="2"/>
+<rect x="194.25" y="176.5" width="18.25" height="18.25" rx="0" fill="#698EB8" stroke="none" stroke-width="2"/>
+<rect x="56" y="196.25" width="18.25" height="18.25" rx="0" fill="#A4BAD4" stroke="none" stroke-width="2"/>
+<rect x="75.75" y="196.25" width="18.25" height="18.25" rx="0" fill="#DAE3EE" stroke="none" stroke-width="2"/>
+<rect x="95.5" y="196.25" width="18.25" height="18.25" rx="0" fill="#32659E" stroke="none" stroke-width="2"/>
+<rect x="115.25" y="196.25" width="18.25" height="18.25" rx="0" fill="#81A0C3" stroke="none" stroke-width="2"/>
+<rect x="135" y="196.25" width="18.25" height="18.25" rx="0" fill="#507BAC" stroke="none" stroke-width="2"/>
+<rect x="154.75" y="196.25" width="18.25" height="18.25" rx="0" fill="#2F639C" stroke="none" stroke-width="2"/>
+<rect x="174.5" y="196.25" width="18.25" height="18.25" rx="0" fill="#517CAC" stroke="none" stroke-width="2"/>
+<rect x="194.25" y="196.25" width="18.25" height="18.25" rx="0" fill="#275C98" stroke="none" stroke-width="2"/>
+<rect x="56" y="216" width="18.25" height="18.25" rx="0" fill="#91ACCB" stroke="none" stroke-width="2"/>
+<rect x="75.75" y="216" width="18.25" height="18.25" rx="0" fill="#3F6EA4" stroke="none" stroke-width="2"/>
+<rect x="95.5" y="216" width="18.25" height="18.25" rx="0" fill="#87A5C6" stroke="none" stroke-width="2"/>
+<rect x="115.25" y="216" width="18.25" height="18.25" rx="0" fill="#245A97" stroke="none" stroke-width="2"/>
+<rect x="135" y="216" width="18.25" height="18.25" rx="0" fill="#2F639C" stroke="none" stroke-width="2"/>
+<rect x="154.75" y="216" width="18.25" height="18.25" rx="0" fill="#CDD9E7" stroke="none" stroke-width="2"/>
+<rect x="174.5" y="216" width="18.25" height="18.25" rx="0" fill="#C5D3E3" stroke="none" stroke-width="2"/>
+<rect x="194.25" y="216" width="18.25" height="18.25" rx="0" fill="#B5C7DC" stroke="none" stroke-width="2"/>
+<rect x="56" y="235.75" width="18.25" height="18.25" rx="0" fill="#1E5694" stroke="none" stroke-width="2"/>
+<rect x="75.75" y="235.75" width="18.25" height="18.25" rx="0" fill="#89A6C7" stroke="none" stroke-width="2"/>
+<rect x="95.5" y="235.75" width="18.25" height="18.25" rx="0" fill="#6289B5" stroke="none" stroke-width="2"/>
+<rect x="115.25" y="235.75" width="18.25" height="18.25" rx="0" fill="#A4BAD4" stroke="none" stroke-width="2"/>
+<rect x="135" y="235.75" width="18.25" height="18.25" rx="0" fill="#7A9BC0" stroke="none" stroke-width="2"/>
+<rect x="154.75" y="235.75" width="18.25" height="18.25" rx="0" fill="#93ADCC" stroke="none" stroke-width="2"/>
+<rect x="174.5" y="235.75" width="18.25" height="18.25" rx="0" fill="#9AB3CF" stroke="none" stroke-width="2"/>
+<rect x="194.25" y="235.75" width="18.25" height="18.25" rx="0" fill="#6B8FB9" stroke="none" stroke-width="2"/>
+<rect x="56" y="255.5" width="18.25" height="18.25" rx="0" fill="#6B8FB9" stroke="none" stroke-width="2"/>
+<rect x="75.75" y="255.5" width="18.25" height="18.25" rx="0" fill="#2A5F9A" stroke="none" stroke-width="2"/>
+<rect x="95.5" y="255.5" width="18.25" height="18.25" rx="0" fill="#5781AF" stroke="none" stroke-width="2"/>
+<rect x="115.25" y="255.5" width="18.25" height="18.25" rx="0" fill="#255B98" stroke="none" stroke-width="2"/>
+<rect x="135" y="255.5" width="18.25" height="18.25" rx="0" fill="#34669F" stroke="none" stroke-width="2"/>
+<rect x="154.75" y="255.5" width="18.25" height="18.25" rx="0" fill="#195292" stroke="none" stroke-width="2"/>
+<rect x="174.5" y="255.5" width="18.25" height="18.25" rx="0" fill="#5982B0" stroke="none" stroke-width="2"/>
+<rect x="194.25" y="255.5" width="18.25" height="18.25" rx="0" fill="#C0CFE1" stroke="none" stroke-width="2"/>
+<rect x="56" y="275.25" width="18.25" height="18.25" rx="0" fill="#33659E" stroke="none" stroke-width="2"/>
+<rect x="75.75" y="275.25" width="18.25" height="18.25" rx="0" fill="#1E5694" stroke="none" stroke-width="2"/>
+<rect x="95.5" y="275.25" width="18.25" height="18.25" rx="0" fill="#2A5F9A" stroke="none" stroke-width="2"/>
+<rect x="115.25" y="275.25" width="18.25" height="18.25" rx="0" fill="#6E92BA" stroke="none" stroke-width="2"/>
+<rect x="135" y="275.25" width="18.25" height="18.25" rx="0" fill="#517CAC" stroke="none" stroke-width="2"/>
+<rect x="154.75" y="275.25" width="18.25" height="18.25" rx="0" fill="#B6C8DC" stroke="none" stroke-width="2"/>
+<rect x="174.5" y="275.25" width="18.25" height="18.25" rx="0" fill="#396AA1" stroke="none" stroke-width="2"/>
+<rect x="194.25" y="275.25" width="18.25" height="18.25" rx="0" fill="#6D91BA" stroke="none" stroke-width="2"/>
+<rect x="56" y="137" width="158" height="158" rx="0" fill="none" stroke="#003F86" stroke-width="1.5"/>
+<polyline points="220,134.12 220,292.12" fill="none" stroke="#FFFFFF" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="226,131.24 226,289.24" fill="none" stroke="#FFFFFF" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text id="label-002" data-role="label" x="145.5" y="338" font-family="Noto Sans CJK SC" font-size="25" font-weight="700" fill="#003F86" text-anchor="middle" xml:space="preserve">浅层</text>
+<polygon points="270,163 316,140.92 422,140.92 376,163" fill="#C7D5E4" stroke="#003F86" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="376,163 422,140.92 422,246.92 376,269" fill="#4D79AA" stroke="#003F86" stroke-width="1.3" stroke-linejoin="round"/>
+<rect x="270" y="163" width="16.16667" height="16.16667" rx="0" fill="#B1C4DA" stroke="none" stroke-width="2"/>
+<rect x="287.66667" y="163" width="16.16667" height="16.16667" rx="0" fill="#CCD8E7" stroke="none" stroke-width="2"/>
+<rect x="305.33333" y="163" width="16.16667" height="16.16667" rx="0" fill="#91ACCB" stroke="none" stroke-width="2"/>
+<rect x="323" y="163" width="16.16667" height="16.16667" rx="0" fill="#C1D0E2" stroke="none" stroke-width="2"/>
+<rect x="340.66667" y="163" width="16.16667" height="16.16667" rx="0" fill="#D3DEEA" stroke="none" stroke-width="2"/>
+<rect x="358.33333" y="163" width="16.16667" height="16.16667" rx="0" fill="#8FABCA" stroke="none" stroke-width="2"/>
+<rect x="270" y="180.66667" width="16.16667" height="16.16667" rx="0" fill="#275D99" stroke="none" stroke-width="2"/>
+<rect x="287.66667" y="180.66667" width="16.16667" height="16.16667" rx="0" fill="#3F6FA4" stroke="none" stroke-width="2"/>
+<rect x="305.33333" y="180.66667" width="16.16667" height="16.16667" rx="0" fill="#4674A7" stroke="none" stroke-width="2"/>
+<rect x="323" y="180.66667" width="16.16667" height="16.16667" rx="0" fill="#B4C6DB" stroke="none" stroke-width="2"/>
+<rect x="340.66667" y="180.66667" width="16.16667" height="16.16667" rx="0" fill="#7497BD" stroke="none" stroke-width="2"/>
+<rect x="358.33333" y="180.66667" width="16.16667" height="16.16667" rx="0" fill="#A9BED6" stroke="none" stroke-width="2"/>
+<rect x="270" y="198.33333" width="16.16667" height="16.16667" rx="0" fill="#BECEE0" stroke="none" stroke-width="2"/>
+<rect x="287.66667" y="198.33333" width="16.16667" height="16.16667" rx="0" fill="#CBD8E6" stroke="none" stroke-width="2"/>
+<rect x="305.33333" y="198.33333" width="16.16667" height="16.16667" rx="0" fill="#B5C7DC" stroke="none" stroke-width="2"/>
+<rect x="323" y="198.33333" width="16.16667" height="16.16667" rx="0" fill="#265B98" stroke="none" stroke-width="2"/>
+<rect x="340.66667" y="198.33333" width="16.16667" height="16.16667" rx="0" fill="#396AA1" stroke="none" stroke-width="2"/>
+<rect x="358.33333" y="198.33333" width="16.16667" height="16.16667" rx="0" fill="#3E6EA3" stroke="none" stroke-width="2"/>
+<rect x="270" y="216" width="16.16667" height="16.16667" rx="0" fill="#3F6FA4" stroke="none" stroke-width="2"/>
+<rect x="287.66667" y="216" width="16.16667" height="16.16667" rx="0" fill="#B9CBDE" stroke="none" stroke-width="2"/>
+<rect x="305.33333" y="216" width="16.16667" height="16.16667" rx="0" fill="#A2B9D3" stroke="none" stroke-width="2"/>
+<rect x="323" y="216" width="16.16667" height="16.16667" rx="0" fill="#6289B5" stroke="none" stroke-width="2"/>
+<rect x="340.66667" y="216" width="16.16667" height="16.16667" rx="0" fill="#4D79AB" stroke="none" stroke-width="2"/>
+<rect x="358.33333" y="216" width="16.16667" height="16.16667" rx="0" fill="#34669F" stroke="none" stroke-width="2"/>
+<rect x="270" y="233.66667" width="16.16667" height="16.16667" rx="0" fill="#2F629C" stroke="none" stroke-width="2"/>
+<rect x="287.66667" y="233.66667" width="16.16667" height="16.16667" rx="0" fill="#CFDBE8" stroke="none" stroke-width="2"/>
+<rect x="305.33333" y="233.66667" width="16.16667" height="16.16667" rx="0" fill="#668CB7" stroke="none" stroke-width="2"/>
+<rect x="323" y="233.66667" width="16.16667" height="16.16667" rx="0" fill="#5982B0" stroke="none" stroke-width="2"/>
+<rect x="340.66667" y="233.66667" width="16.16667" height="16.16667" rx="0" fill="#7A9BC0" stroke="none" stroke-width="2"/>
+<rect x="358.33333" y="233.66667" width="16.16667" height="16.16667" rx="0" fill="#BDCDDF" stroke="none" stroke-width="2"/>
+<rect x="270" y="251.33333" width="16.16667" height="16.16667" rx="0" fill="#81A0C3" stroke="none" stroke-width="2"/>
+<rect x="287.66667" y="251.33333" width="16.16667" height="16.16667" rx="0" fill="#CEDAE8" stroke="none" stroke-width="2"/>
+<rect x="305.33333" y="251.33333" width="16.16667" height="16.16667" rx="0" fill="#245A97" stroke="none" stroke-width="2"/>
+<rect x="323" y="251.33333" width="16.16667" height="16.16667" rx="0" fill="#32659E" stroke="none" stroke-width="2"/>
+<rect x="340.66667" y="251.33333" width="16.16667" height="16.16667" rx="0" fill="#7295BC" stroke="none" stroke-width="2"/>
+<rect x="358.33333" y="251.33333" width="16.16667" height="16.16667" rx="0" fill="#A4BAD4" stroke="none" stroke-width="2"/>
+<rect x="270" y="163" width="106" height="106" rx="0" fill="none" stroke="#003F86" stroke-width="1.5"/>
+<polyline points="382,160.12 382,266.12" fill="none" stroke="#FFFFFF" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="388,157.24 388,263.24" fill="none" stroke="#FFFFFF" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="394,154.36 394,260.36" fill="none" stroke="#FFFFFF" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="400,151.48 400,257.48" fill="none" stroke="#FFFFFF" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="406,148.6 406,254.6" fill="none" stroke="#FFFFFF" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="412,145.72 412,251.72" fill="none" stroke="#FFFFFF" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text id="label-003" data-role="label" x="346" y="338" font-family="Noto Sans CJK SC" font-size="25" font-weight="700" fill="#003F86" text-anchor="middle" xml:space="preserve">中层</text>
+<polygon points="449,182 502,156.56 570,156.56 517,182" fill="#C7D5E4" stroke="#003F86" stroke-width="1.3" stroke-linejoin="round"/>
+<polygon points="517,182 570,156.56 570,224.56 517,250" fill="#4D79AA" stroke="#003F86" stroke-width="1.3" stroke-linejoin="round"/>
+<rect x="449" y="182" width="15.5" height="15.5" rx="0" fill="#6389B5" stroke="none" stroke-width="2"/>
+<rect x="466" y="182" width="15.5" height="15.5" rx="0" fill="#4B77AA" stroke="none" stroke-width="2"/>
+<rect x="483" y="182" width="15.5" height="15.5" rx="0" fill="#406FA4" stroke="none" stroke-width="2"/>
+<rect x="500" y="182" width="15.5" height="15.5" rx="0" fill="#235996" stroke="none" stroke-width="2"/>
+<rect x="449" y="199" width="15.5" height="15.5" rx="0" fill="#4B78AA" stroke="none" stroke-width="2"/>
+<rect x="466" y="199" width="15.5" height="15.5" rx="0" fill="#275C98" stroke="none" stroke-width="2"/>
+<rect x="483" y="199" width="15.5" height="15.5" rx="0" fill="#DBE4EE" stroke="none" stroke-width="2"/>
+<rect x="500" y="199" width="15.5" height="15.5" rx="0" fill="#83A1C4" stroke="none" stroke-width="2"/>
+<rect x="449" y="216" width="15.5" height="15.5" rx="0" fill="#225996" stroke="none" stroke-width="2"/>
+<rect x="466" y="216" width="15.5" height="15.5" rx="0" fill="#5E86B2" stroke="none" stroke-width="2"/>
+<rect x="483" y="216" width="15.5" height="15.5" rx="0" fill="#2B5F9A" stroke="none" stroke-width="2"/>
+<rect x="500" y="216" width="15.5" height="15.5" rx="0" fill="#CAD7E6" stroke="none" stroke-width="2"/>
+<rect x="449" y="233" width="15.5" height="15.5" rx="0" fill="#82A1C4" stroke="none" stroke-width="2"/>
+<rect x="466" y="233" width="15.5" height="15.5" rx="0" fill="#AFC3D9" stroke="none" stroke-width="2"/>
+<rect x="483" y="233" width="15.5" height="15.5" rx="0" fill="#7395BD" stroke="none" stroke-width="2"/>
+<rect x="500" y="233" width="15.5" height="15.5" rx="0" fill="#6D91BA" stroke="none" stroke-width="2"/>
+<rect x="449" y="182" width="68" height="68" rx="0" fill="none" stroke="#003F86" stroke-width="1.5"/>
+<polyline points="523,179.12 523,247.12" fill="none" stroke="#FFFFFF" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="529,176.24 529,244.24" fill="none" stroke="#FFFFFF" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="535,173.36 535,241.36" fill="none" stroke="#FFFFFF" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="541,170.48 541,238.48" fill="none" stroke="#FFFFFF" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="547,167.6 547,235.6" fill="none" stroke="#FFFFFF" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="553,164.72 553,232.72" fill="none" stroke="#FFFFFF" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="559,161.84 559,229.84" fill="none" stroke="#FFFFFF" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text id="label-004" data-role="label" x="509.5" y="338" font-family="Noto Sans CJK SC" font-size="25" font-weight="700" fill="#003F86" text-anchor="middle" xml:space="preserve">深层</text>
+</g>
+<g id="mask" data-role="node" inkscape:label="02 / 仅可见的上下文与掩码"><title>02 / 仅可见的上下文与掩码</title>
+<text id="label-005" data-role="label" x="640" y="65.8" font-family="Noto Sans CJK SC" font-size="30" font-weight="700" fill="#182737" text-anchor="start" xml:space="preserve">02　掩码与目标位置</text>
+<rect x="672" y="118" width="55" height="49" rx="0" fill="#E6EEED" stroke="none" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="732" y="118" width="55" height="49" rx="0" fill="#D9E6E4" stroke="none" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="792" y="118" width="55" height="49" rx="0" fill="#CCDDDB" stroke="none" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="852" y="118" width="55" height="49" rx="0" fill="#BFD5D2" stroke="none" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="912" y="118" width="55" height="49" rx="0" fill="#B2CCC9" stroke="none" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="972" y="118" width="55" height="49" rx="0" fill="#A6C4C0" stroke="none" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="1032" y="118" width="55" height="49" rx="0" fill="#FFECD6" stroke="#986416" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="1092" y="118" width="55" height="49" rx="0" fill="#8CB3AE" stroke="none" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="672" y="172" width="55" height="49" rx="0" fill="#D9E6E4" stroke="none" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="732" y="172" width="55" height="49" rx="0" fill="#CCDDDB" stroke="none" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="792" y="172" width="55" height="49" rx="0" fill="#FFECD6" stroke="#986416" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="852" y="172" width="55" height="49" rx="0" fill="#FFECD6" stroke="#986416" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="912" y="172" width="55" height="49" rx="0" fill="#A6C4C0" stroke="none" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="972" y="172" width="55" height="49" rx="0" fill="#99BBB7" stroke="none" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="1032" y="172" width="55" height="49" rx="0" fill="#8CB3AE" stroke="none" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="1092" y="172" width="55" height="49" rx="0" fill="#80AAA6" stroke="none" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="672" y="226" width="55" height="49" rx="0" fill="#CCDDDB" stroke="none" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="732" y="226" width="55" height="49" rx="0" fill="#BFD5D2" stroke="none" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="792" y="226" width="55" height="49" rx="0" fill="#FFECD6" stroke="#986416" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="852" y="226" width="55" height="49" rx="0" fill="#FFECD6" stroke="#986416" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="912" y="226" width="55" height="49" rx="0" fill="#99BBB7" stroke="none" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="972" y="226" width="55" height="49" rx="0" fill="#8CB3AE" stroke="none" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="1032" y="226" width="55" height="49" rx="0" fill="#80AAA6" stroke="none" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="1092" y="226" width="55" height="49" rx="0" fill="#73A29D" stroke="none" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="672" y="280" width="55" height="49" rx="0" fill="#BFD5D2" stroke="none" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="732" y="280" width="55" height="49" rx="0" fill="#B2CCC9" stroke="none" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="792" y="280" width="55" height="49" rx="0" fill="#A6C4C0" stroke="none" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="852" y="280" width="55" height="49" rx="0" fill="#99BBB7" stroke="none" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="912" y="280" width="55" height="49" rx="0" fill="#8CB3AE" stroke="none" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="972" y="280" width="55" height="49" rx="0" fill="#80AAA6" stroke="none" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="1032" y="280" width="55" height="49" rx="0" fill="#73A29D" stroke="none" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="1092" y="280" width="55" height="49" rx="0" fill="#669A94" stroke="none" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="792" y="172" width="115" height="103" rx="0" fill="#FFECD6" stroke="#986416" stroke-width="2" stroke-dasharray="6 5"/>
+<text id="label-006" data-role="label" x="850" y="233.08" font-family="Noto Sans CJK SC" font-size="28" font-weight="700" fill="#754900" text-anchor="middle" xml:space="preserve">A</text>
+<text id="label-007" data-role="label" x="1060" y="152.08" font-family="Noto Sans CJK SC" font-size="28" font-weight="700" fill="#754900" text-anchor="middle" xml:space="preserve">B</text>
+</g>
+<g id="sum" data-role="node" inkscape:label="03 / 逐位置加法"><title>03 / 逐位置加法</title>
+<text id="label-008" data-role="label" x="1242" y="65.8" font-family="Noto Sans CJK SC" font-size="30" font-weight="700" fill="#182737" text-anchor="start" xml:space="preserve">03　两路相加</text>
+<rect x="1247" y="117" width="28.5" height="31.5" rx="0" fill="#B0C4DA" stroke="none" stroke-width="2"/>
+<rect x="1277" y="117" width="28.5" height="31.5" rx="0" fill="#7395BC" stroke="none" stroke-width="2"/>
+<rect x="1307" y="117" width="28.5" height="31.5" rx="0" fill="#96B0CD" stroke="none" stroke-width="2"/>
+<rect x="1337" y="117" width="28.5" height="31.5" rx="0" fill="#678CB7" stroke="none" stroke-width="2"/>
+<rect x="1367" y="117" width="28.5" height="31.5" rx="0" fill="#6289B5" stroke="none" stroke-width="2"/>
+<rect x="1247" y="150" width="28.5" height="31.5" rx="0" fill="#D3DEEA" stroke="none" stroke-width="2"/>
+<rect x="1277" y="150" width="28.5" height="31.5" rx="0" fill="#DEE6EF" stroke="none" stroke-width="2"/>
+<rect x="1307" y="150" width="28.5" height="31.5" rx="0" fill="#3869A0" stroke="none" stroke-width="2"/>
+<rect x="1337" y="150" width="28.5" height="31.5" rx="0" fill="#ACC1D8" stroke="none" stroke-width="2"/>
+<rect x="1367" y="150" width="28.5" height="31.5" rx="0" fill="#B1C4DA" stroke="none" stroke-width="2"/>
+<polyline id="link-009" data-role="edge" inkscape:label="相加输入" points="1410,150 1492,150 1492,186" fill="none" stroke="#003F86" stroke-width="3" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#head-003F86-15)"><title>相加输入</title></polyline>
+<rect x="1247" y="259" width="28.5" height="31.5" rx="0" fill="#B0CBC8" stroke="none" stroke-width="2"/>
+<rect x="1277" y="259" width="28.5" height="31.5" rx="0" fill="#73A29D" stroke="none" stroke-width="2"/>
+<rect x="1307" y="259" width="28.5" height="31.5" rx="0" fill="#96B9B5" stroke="none" stroke-width="2"/>
+<rect x="1337" y="259" width="28.5" height="31.5" rx="0" fill="#679A94" stroke="none" stroke-width="2"/>
+<rect x="1367" y="259" width="28.5" height="31.5" rx="0" fill="#629791" stroke="none" stroke-width="2"/>
+<rect x="1247" y="292" width="28.5" height="31.5" rx="0" fill="#D3E2E0" stroke="none" stroke-width="2"/>
+<rect x="1277" y="292" width="28.5" height="31.5" rx="0" fill="#DEE9E8" stroke="none" stroke-width="2"/>
+<rect x="1307" y="292" width="28.5" height="31.5" rx="0" fill="#387B73" stroke="none" stroke-width="2"/>
+<rect x="1337" y="292" width="28.5" height="31.5" rx="0" fill="#ACC8C5" stroke="none" stroke-width="2"/>
+<rect x="1367" y="292" width="28.5" height="31.5" rx="0" fill="#B1CBC8" stroke="none" stroke-width="2"/>
+<polyline id="link-010" data-role="edge" inkscape:label="相加输入" points="1410,292 1492,292 1492,257" fill="none" stroke="#00564C" stroke-width="3" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#head-00564C-15)"><title>相加输入</title></polyline>
+<circle cx="1492" cy="221" r="30" fill="#FFFFFF" stroke="#182737" stroke-width="3"/>
+<polyline points="1477,221 1507,221" fill="none" stroke="#182737" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1492,206 1492,236" fill="none" stroke="#182737" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline id="link-011" data-role="edge" inkscape:label="加和结果" points="1530,221 1594,221" fill="none" stroke="#182737" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#head-182737-15)"><title>加和结果</title></polyline>
+<rect x="1604" y="188" width="28.5" height="31.5" rx="0" fill="#D4C7B0" stroke="none" stroke-width="2"/>
+<rect x="1634" y="188" width="28.5" height="31.5" rx="0" fill="#B39B73" stroke="none" stroke-width="2"/>
+<rect x="1664" y="188" width="28.5" height="31.5" rx="0" fill="#C6B496" stroke="none" stroke-width="2"/>
+<rect x="1694" y="188" width="28.5" height="31.5" rx="0" fill="#AD9267" stroke="none" stroke-width="2"/>
+<rect x="1724" y="188" width="28.5" height="31.5" rx="0" fill="#AA8F62" stroke="none" stroke-width="2"/>
+<rect x="1604" y="221" width="28.5" height="31.5" rx="0" fill="#E7E0D3" stroke="none" stroke-width="2"/>
+<rect x="1634" y="221" width="28.5" height="31.5" rx="0" fill="#EDE7DE" stroke="none" stroke-width="2"/>
+<rect x="1664" y="221" width="28.5" height="31.5" rx="0" fill="#937138" stroke="none" stroke-width="2"/>
+<rect x="1694" y="221" width="28.5" height="31.5" rx="0" fill="#D2C4AC" stroke="none" stroke-width="2"/>
+<rect x="1724" y="221" width="28.5" height="31.5" rx="0" fill="#D5C7B1" stroke="none" stroke-width="2"/>
+</g>
+<g id="shift" data-role="node" inkscape:label="04 / 词元与监督移位"><title>04 / 词元与监督移位</title>
+<text id="label-012" data-role="label" x="43" y="458.8" font-family="Noto Sans CJK SC" font-size="30" font-weight="700" fill="#182737" text-anchor="start" xml:space="preserve">04　上下文与标签</text>
+<g id="node-013" data-role="node" inkscape:label="1"><title>1</title>
+<rect x="51.5" y="520" width="99" height="64" rx="5" fill="#E6ECF3" stroke="#003F86" stroke-width="2"/>
+<text id="label-014" data-role="label" x="101" y="561.36" font-family="Noto Sans CJK SC" font-size="26" font-weight="700" fill="#003F86" text-anchor="middle" xml:space="preserve">1</text>
+</g>
+<g id="node-015" data-role="node" inkscape:label="2"><title>2</title>
+<rect x="51.5" y="680" width="99" height="64" rx="5" fill="#F1EDE6" stroke="#754900" stroke-width="2"/>
+<text id="label-016" data-role="label" x="101" y="721.36" font-family="Noto Sans CJK SC" font-size="26" font-weight="700" fill="#754900" text-anchor="middle" xml:space="preserve">2</text>
+</g>
+<polyline id="link-017" data-role="edge" inkscape:label="左移一位" points="217,592 120,672" fill="none" stroke="#455969" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#head-455969-15)"><title>左移一位</title></polyline>
+<g id="node-018" data-role="node" inkscape:label="2"><title>2</title>
+<rect x="183.5" y="520" width="99" height="64" rx="5" fill="#E6ECF3" stroke="#003F86" stroke-width="2"/>
+<text id="label-019" data-role="label" x="233" y="561.36" font-family="Noto Sans CJK SC" font-size="26" font-weight="700" fill="#003F86" text-anchor="middle" xml:space="preserve">2</text>
+</g>
+<g id="node-020" data-role="node" inkscape:label="3"><title>3</title>
+<rect x="183.5" y="680" width="99" height="64" rx="5" fill="#F1EDE6" stroke="#754900" stroke-width="2"/>
+<text id="label-021" data-role="label" x="233" y="721.36" font-family="Noto Sans CJK SC" font-size="26" font-weight="700" fill="#754900" text-anchor="middle" xml:space="preserve">3</text>
+</g>
+<polyline id="link-022" data-role="edge" inkscape:label="左移一位" points="349,592 252,672" fill="none" stroke="#455969" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#head-455969-15)"><title>左移一位</title></polyline>
+<g id="node-023" data-role="node" inkscape:label="3"><title>3</title>
+<rect x="315.5" y="520" width="99" height="64" rx="5" fill="#E6ECF3" stroke="#003F86" stroke-width="2"/>
+<text id="label-024" data-role="label" x="365" y="561.36" font-family="Noto Sans CJK SC" font-size="26" font-weight="700" fill="#003F86" text-anchor="middle" xml:space="preserve">3</text>
+</g>
+<g id="node-025" data-role="node" inkscape:label="4"><title>4</title>
+<rect x="315.5" y="680" width="99" height="64" rx="5" fill="#F1EDE6" stroke="#754900" stroke-width="2"/>
+<text id="label-026" data-role="label" x="365" y="721.36" font-family="Noto Sans CJK SC" font-size="26" font-weight="700" fill="#754900" text-anchor="middle" xml:space="preserve">4</text>
+</g>
+<polyline id="link-027" data-role="edge" inkscape:label="左移一位" points="481,592 384,672" fill="none" stroke="#455969" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#head-455969-15)"><title>左移一位</title></polyline>
+<g id="node-028" data-role="node" inkscape:label="4"><title>4</title>
+<rect x="447.5" y="520" width="99" height="64" rx="5" fill="#E6ECF3" stroke="#003F86" stroke-width="2"/>
+<text id="label-029" data-role="label" x="497" y="561.36" font-family="Noto Sans CJK SC" font-size="26" font-weight="700" fill="#003F86" text-anchor="middle" xml:space="preserve">4</text>
+</g>
+<g id="node-030" data-role="node" inkscape:label="5"><title>5</title>
+<rect x="447.5" y="680" width="99" height="64" rx="5" fill="#F1EDE6" stroke="#754900" stroke-width="2"/>
+<text id="label-031" data-role="label" x="497" y="721.36" font-family="Noto Sans CJK SC" font-size="26" font-weight="700" fill="#754900" text-anchor="middle" xml:space="preserve">5</text>
+</g>
+</g>
+<g id="loop" data-role="node" inkscape:label="05 / 条件与状态反馈"><title>05 / 条件与状态反馈</title>
+<text id="label-032" data-role="label" x="640" y="458.8" font-family="Noto Sans CJK SC" font-size="30" font-weight="700" fill="#182737" text-anchor="start" xml:space="preserve">05　反馈路径</text>
+<g id="node-033" data-role="node" inkscape:label="状态"><title>状态</title>
+<rect x="656.5" y="531" width="119" height="64" rx="5" fill="#E6EEED" stroke="#00564C" stroke-width="2"/>
+<text id="label-034" data-role="label" x="716" y="572.36" font-family="Noto Sans CJK SC" font-size="26" font-weight="700" fill="#00564C" text-anchor="middle" xml:space="preserve">状态</text>
+</g>
+<polyline id="link-035" data-role="edge" inkscape:label="前向计算" points="782,563 834,563" fill="none" stroke="#003F86" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#head-003F86-15)"><title>前向计算</title></polyline>
+<g id="node-036" data-role="node" inkscape:label="决策"><title>决策</title>
+<rect x="842.5" y="531" width="119" height="64" rx="5" fill="#E6ECF3" stroke="#003F86" stroke-width="2"/>
+<text id="label-037" data-role="label" x="902" y="572.36" font-family="Noto Sans CJK SC" font-size="26" font-weight="700" fill="#003F86" text-anchor="middle" xml:space="preserve">决策</text>
+</g>
+<polyline id="link-038" data-role="edge" inkscape:label="前向计算" points="968,563 1020,563" fill="none" stroke="#003F86" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#head-003F86-15)"><title>前向计算</title></polyline>
+<g id="node-039" data-role="node" inkscape:label="动作"><title>动作</title>
+<rect x="1028.5" y="531" width="119" height="64" rx="5" fill="#F1EDE6" stroke="#754900" stroke-width="2"/>
+<text id="label-040" data-role="label" x="1088" y="572.36" font-family="Noto Sans CJK SC" font-size="26" font-weight="700" fill="#754900" text-anchor="middle" xml:space="preserve">动作</text>
+</g>
+<polyline id="link-041" data-role="edge" inkscape:label="返回下一时刻的观测" points="1088,606 1088,708 716,708 716,606" fill="none" stroke="#00564C" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#head-00564C-15)" stroke-dasharray="11 7"><title>返回下一时刻的观测</title></polyline>
+<text id="label-042" data-role="label" x="895" y="677.36" font-family="Noto Sans CJK SC" font-size="26" font-weight="700" fill="#00564C" text-anchor="middle" xml:space="preserve">新观测</text>
+</g>
+<g id="loss" data-role="node" inkscape:label="06 / 预测匹配与停止梯度"><title>06 / 预测匹配与停止梯度</title>
+<text id="label-043" data-role="label" x="1242" y="458.8" font-family="Noto Sans CJK SC" font-size="30" font-weight="700" fill="#182737" text-anchor="start" xml:space="preserve">06　特征空间比较</text>
+<g id="node-044" data-role="node" inkscape:label="预测"><title>预测</title>
+<rect x="1278.5" y="523" width="135" height="64" rx="5" fill="#E6ECF3" stroke="#003F86" stroke-width="2"/>
+<text id="label-045" data-role="label" x="1346" y="564.36" font-family="Noto Sans CJK SC" font-size="26" font-weight="700" fill="#003F86" text-anchor="middle" xml:space="preserve">预测</text>
+</g>
+<g id="node-046" data-role="node" inkscape:label="目标"><title>目标</title>
+<rect x="1278.5" y="652" width="135" height="64" rx="5" fill="#E6EEED" stroke="#00564C" stroke-width="2"/>
+<text id="label-047" data-role="label" x="1346" y="693.36" font-family="Noto Sans CJK SC" font-size="26" font-weight="700" fill="#00564C" text-anchor="middle" xml:space="preserve">目标</text>
+</g>
+<polyline id="link-048" data-role="edge" inkscape:label="计算差距" points="1427,555 1522,555 1522,618 1620,618" fill="none" stroke="#003F86" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#head-003F86-15)"><title>计算差距</title></polyline>
+<polyline id="link-049" data-role="edge" inkscape:label="目标特征进入比较" points="1427,684 1522,684 1522,633" fill="none" stroke="#00564C" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#head-00564C-15)"><title>目标特征进入比较</title></polyline>
+<polyline points="1472,663 1472,705" fill="none" stroke="#182737" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text id="label-050" data-role="label" x="1556" y="742" font-family="Noto Sans CJK SC" font-size="25" font-weight="700" fill="#00564C" text-anchor="middle" xml:space="preserve">停止梯度</text>
+<g id="node-051" data-role="node" inkscape:label="损失"><title>损失</title>
+<rect x="1634.5" y="586" width="121" height="64" rx="5" fill="#F1EDE6" stroke="#754900" stroke-width="2"/>
+<text id="label-052" data-role="label" x="1695" y="627.36" font-family="Noto Sans CJK SC" font-size="26" font-weight="700" fill="#754900" text-anchor="middle" xml:space="preserve">损失</text>
+</g>
+</g>
+<g id="time" data-role="node" inkscape:label="07 / 时间位置和已知边界"><title>07 / 时间位置和已知边界</title>
+<text id="label-053" data-role="label" x="43" y="851.8" font-family="Noto Sans CJK SC" font-size="30" font-weight="700" fill="#182737" text-anchor="start" xml:space="preserve">07　时间与边界</text>
+<rect x="50" y="927" width="112" height="100" rx="3" fill="#E6EEED" stroke="#00564C" stroke-width="2"/>
+<circle cx="72" cy="972" r="13" fill="#00564C" stroke="none" stroke-width="2"/>
+<text id="label-054" data-role="label" x="106" y="1076" font-family="Noto Sans CJK SC" font-size="25" font-weight="700" fill="#00564C" text-anchor="middle" xml:space="preserve">观测</text>
+<rect x="179" y="927" width="112" height="100" rx="3" fill="#E6EEED" stroke="#00564C" stroke-width="2"/>
+<circle cx="223" cy="972" r="13" fill="#00564C" stroke="none" stroke-width="2"/>
+<text id="label-055" data-role="label" x="235" y="1076" font-family="Noto Sans CJK SC" font-size="25" font-weight="700" fill="#00564C" text-anchor="middle" xml:space="preserve">观测</text>
+<rect x="308" y="927" width="112" height="100" rx="3" fill="#EEE9E0" stroke="#754900" stroke-width="2" stroke-dasharray="8 5"/>
+<circle cx="374" cy="972" r="13" fill="#754900" stroke="none" stroke-width="2"/>
+<text id="label-056" data-role="label" x="364" y="1076" font-family="Noto Sans CJK SC" font-size="25" font-weight="700" fill="#754900" text-anchor="middle" xml:space="preserve">预测</text>
+<rect x="437" y="927" width="112" height="100" rx="3" fill="#EEE9E0" stroke="#754900" stroke-width="2" stroke-dasharray="8 5"/>
+<circle cx="525" cy="972" r="13" fill="#754900" stroke="none" stroke-width="2"/>
+<text id="label-057" data-role="label" x="493" y="1076" font-family="Noto Sans CJK SC" font-size="25" font-weight="700" fill="#754900" text-anchor="middle" xml:space="preserve">预测</text>
+<polyline id="link-058" data-role="edge" inkscape:label="播放时间" points="52,1120 551,1120" fill="none" stroke="#182737" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#head-182737-15)"><title>播放时间</title></polyline>
+</g>
+<g id="ray" data-role="node" inkscape:label="08 / 特征点和采样射线"><title>08 / 特征点和采样射线</title>
+<text id="label-059" data-role="label" x="640" y="851.8" font-family="Noto Sans CJK SC" font-size="30" font-weight="700" fill="#182737" text-anchor="start" xml:space="preserve">08　空间采样</text>
+<circle cx="956.64129" cy="941.09288" r="4.84619" fill="#A2C1BD" stroke="none" stroke-width="2"/>
+<circle cx="1127.9248" cy="954.04901" r="5.04794" fill="#B5CECB" stroke="none" stroke-width="2"/>
+<circle cx="1140.11226" cy="1099.07859" r="2.43008" fill="#71A19B" stroke="none" stroke-width="2"/>
+<circle cx="811.72366" cy="1021.97089" r="5.40124" fill="#B6CFCC" stroke="none" stroke-width="2"/>
+<circle cx="811.30887" cy="928.61682" r="2.25402" fill="#86AFAA" stroke="none" stroke-width="2"/>
+<circle cx="787.57226" cy="940.4425" r="4.79258" fill="#A3C2BE" stroke="none" stroke-width="2"/>
+<circle cx="864.85947" cy="984.941" r="5.36649" fill="#A6C4C0" stroke="none" stroke-width="2"/>
+<circle cx="1000.49696" cy="1112.32071" r="4.28456" fill="#A4C3BF" stroke="none" stroke-width="2"/>
+<circle cx="776.66284" cy="1052.04466" r="2.70247" fill="#94B8B4" stroke="none" stroke-width="2"/>
+<circle cx="1073.86442" cy="1079.67675" r="3.10902" fill="#99BBB7" stroke="none" stroke-width="2"/>
+<circle cx="842.87885" cy="975.06326" r="3.98781" fill="#BCD2D0" stroke="none" stroke-width="2"/>
+<circle cx="766.52939" cy="944.2907" r="3.31986" fill="#81ABA7" stroke="none" stroke-width="2"/>
+<circle cx="856.15924" cy="1004.67209" r="5.09522" fill="#5E958E" stroke="none" stroke-width="2"/>
+<circle cx="901.39146" cy="1101.81041" r="2.00301" fill="#7AA7A2" stroke="none" stroke-width="2"/>
+<circle cx="1016.13518" cy="999.3652" r="3.71133" fill="#A8C5C2" stroke="none" stroke-width="2"/>
+<circle cx="1052.35003" cy="954.05981" r="4.25707" fill="#689B95" stroke="none" stroke-width="2"/>
+<circle cx="1079.85535" cy="1110.66445" r="2.65812" fill="#B6CFCC" stroke="none" stroke-width="2"/>
+<circle cx="837.64452" cy="1089.09495" r="4.32352" fill="#659993" stroke="none" stroke-width="2"/>
+<circle cx="906.86141" cy="1025.41429" r="5.91671" fill="#95B9B5" stroke="none" stroke-width="2"/>
+<circle cx="904.56451" cy="1052.63049" r="5.45552" fill="#4D8982" stroke="none" stroke-width="2"/>
+<circle cx="948.44519" cy="921.81531" r="2.37832" fill="#C8DBD8" stroke="none" stroke-width="2"/>
+<circle cx="717.27395" cy="1049.9194" r="3.47093" fill="#BFD5D2" stroke="none" stroke-width="2"/>
+<circle cx="1070.51292" cy="1040.98498" r="4.04056" fill="#568F88" stroke="none" stroke-width="2"/>
+<circle cx="758.39428" cy="1008.94836" r="4.33852" fill="#88B0AC" stroke="none" stroke-width="2"/>
+<circle cx="811.16187" cy="1078.65427" r="5.42959" fill="#408179" stroke="none" stroke-width="2"/>
+<circle cx="980.95023" cy="955.12348" r="2.97081" fill="#C8DAD8" stroke="none" stroke-width="2"/>
+<circle cx="1148.3032" cy="1003.64785" r="3.0883" fill="#C9DBD9" stroke="none" stroke-width="2"/>
+<circle cx="853.95568" cy="1120.33236" r="4.6644" fill="#C0D5D3" stroke="none" stroke-width="2"/>
+<circle cx="817.28228" cy="1113.03009" r="3.27334" fill="#609690" stroke="none" stroke-width="2"/>
+<circle cx="1002.07547" cy="927.88159" r="5.49194" fill="#568F88" stroke="none" stroke-width="2"/>
+<circle cx="1123.44007" cy="935.56116" r="2.9505" fill="#9FBFBC" stroke="none" stroke-width="2"/>
+<circle cx="1075.99407" cy="1033.39458" r="5.86969" fill="#5F958F" stroke="none" stroke-width="2"/>
+<circle cx="747.88656" cy="1038.83783" r="2.34757" fill="#59918A" stroke="none" stroke-width="2"/>
+<circle cx="720.83178" cy="972.25535" r="4.46708" fill="#589089" stroke="none" stroke-width="2"/>
+<circle cx="769.81147" cy="1088.81584" r="2.38396" fill="#97BAB6" stroke="none" stroke-width="2"/>
+<circle cx="1055.18471" cy="1009.95779" r="4.71065" fill="#8AB2AD" stroke="none" stroke-width="2"/>
+<circle cx="1005.91062" cy="1081.47681" r="3.92027" fill="#B1CCC9" stroke="none" stroke-width="2"/>
+<circle cx="722.56726" cy="1010.38346" r="2.88139" fill="#A0C0BD" stroke="none" stroke-width="2"/>
+<circle cx="803.24606" cy="952.30224" r="5.92483" fill="#9DBEBA" stroke="none" stroke-width="2"/>
+<circle cx="1117.70514" cy="920.98674" r="4.1381" fill="#4F8B84" stroke="none" stroke-width="2"/>
+<circle cx="986.48123" cy="958.92502" r="4.67054" fill="#7FAAA5" stroke="none" stroke-width="2"/>
+<circle cx="946.6035" cy="1031.369" r="4.73643" fill="#5D948E" stroke="none" stroke-width="2"/>
+<circle cx="736.84692" cy="1119.76978" r="4.47498" fill="#98BAB6" stroke="none" stroke-width="2"/>
+<circle cx="762.19019" cy="961.14576" r="2.26011" fill="#5F958F" stroke="none" stroke-width="2"/>
+<circle cx="812.48579" cy="933.84895" r="3.79236" fill="#679A95" stroke="none" stroke-width="2"/>
+<circle cx="789.6167" cy="1091.01893" r="5.86529" fill="#6D9F99" stroke="none" stroke-width="2"/>
+<circle cx="749.86492" cy="1075.68582" r="5.47276" fill="#91B6B2" stroke="none" stroke-width="2"/>
+<circle cx="1101.61502" cy="986.61449" r="2.29085" fill="#568F88" stroke="none" stroke-width="2"/>
+<circle cx="828.82118" cy="1101.92996" r="4.85184" fill="#92B7B2" stroke="none" stroke-width="2"/>
+<circle cx="976.26807" cy="1027.92194" r="3.34138" fill="#5C938D" stroke="none" stroke-width="2"/>
+<circle cx="1081.93869" cy="957.27568" r="4.46209" fill="#609690" stroke="none" stroke-width="2"/>
+<circle cx="935.8535" cy="1083.01801" r="5.77224" fill="#639892" stroke="none" stroke-width="2"/>
+<circle cx="793.15574" cy="1116.21153" r="5.56561" fill="#A1C0BD" stroke="none" stroke-width="2"/>
+<circle cx="1074.33687" cy="929.24559" r="5.14131" fill="#7DA9A4" stroke="none" stroke-width="2"/>
+<circle cx="1105.33394" cy="1004.0893" r="4.8291" fill="#5B928C" stroke="none" stroke-width="2"/>
+<circle cx="1068.70048" cy="967.52911" r="2.32121" fill="#93B7B3" stroke="none" stroke-width="2"/>
+<circle cx="848.94359" cy="1123.619" r="2.24956" fill="#568F88" stroke="none" stroke-width="2"/>
+<circle cx="1031.63722" cy="1084.73345" r="2.70901" fill="#58908A" stroke="none" stroke-width="2"/>
+<circle cx="1110.64499" cy="1095.7597" r="4.71902" fill="#70A09B" stroke="none" stroke-width="2"/>
+<circle cx="1062.21749" cy="1100.43951" r="5.38289" fill="#C2D7D4" stroke="none" stroke-width="2"/>
+<circle cx="742.13462" cy="1029.47863" r="2.00922" fill="#669A94" stroke="none" stroke-width="2"/>
+<circle cx="1076.11899" cy="1001.35729" r="4.03578" fill="#ABC7C4" stroke="none" stroke-width="2"/>
+<circle cx="851.03416" cy="1001.32616" r="3.14801" fill="#609690" stroke="none" stroke-width="2"/>
+<circle cx="853.39488" cy="1014.30648" r="3.74293" fill="#78A6A0" stroke="none" stroke-width="2"/>
+<circle cx="953.09649" cy="914.99424" r="5.65436" fill="#80ABA6" stroke="none" stroke-width="2"/>
+<circle cx="979.7554" cy="1115.74024" r="4.46801" fill="#6A9C96" stroke="none" stroke-width="2"/>
+<circle cx="1037.4035" cy="992.21905" r="4.15881" fill="#8CB3AE" stroke="none" stroke-width="2"/>
+<circle cx="1076.26516" cy="1056.06566" r="5.54776" fill="#BFD5D2" stroke="none" stroke-width="2"/>
+<circle cx="920.71979" cy="941.12701" r="5.19987" fill="#ADC8C5" stroke="none" stroke-width="2"/>
+<circle cx="727.09527" cy="973.23569" r="3.65759" fill="#5B928C" stroke="none" stroke-width="2"/>
+<circle cx="979.01939" cy="1064.54778" r="5.4801" fill="#98BBB7" stroke="none" stroke-width="2"/>
+<circle cx="752.58138" cy="948.91759" r="5.02648" fill="#BED4D1" stroke="none" stroke-width="2"/>
+<circle cx="976.18905" cy="1087.80023" r="2.43245" fill="#ACC8C5" stroke="none" stroke-width="2"/>
+<circle cx="1137.99982" cy="1074.70149" r="3.8881" fill="#C2D7D4" stroke="none" stroke-width="2"/>
+<circle cx="1063.76666" cy="1021.04045" r="5.68726" fill="#83ADA8" stroke="none" stroke-width="2"/>
+<circle cx="759.86008" cy="1107.20737" r="5.512" fill="#93B7B3" stroke="none" stroke-width="2"/>
+<circle cx="983.98911" cy="1118.17234" r="2.57787" fill="#649892" stroke="none" stroke-width="2"/>
+<circle cx="783.87946" cy="1079.79361" r="5.81127" fill="#CBDDDA" stroke="none" stroke-width="2"/>
+<circle cx="911.28279" cy="1072.9771" r="4.60792" fill="#44837B" stroke="none" stroke-width="2"/>
+<circle cx="1153.07963" cy="938.58634" r="4.5641" fill="#8CB2AE" stroke="none" stroke-width="2"/>
+<circle cx="751.50654" cy="1041.39608" r="3.8837" fill="#518B85" stroke="none" stroke-width="2"/>
+<circle cx="822.57318" cy="971.08721" r="5.72617" fill="#46847D" stroke="none" stroke-width="2"/>
+<circle cx="670" cy="1105" r="11" fill="#003F86" stroke="none" stroke-width="2"/>
+<polyline id="link-060" data-role="edge" inkscape:label="观测射线" points="670,1105 1145,909" fill="none" stroke="#003F86" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#head-003F86-15)"><title>观测射线</title></polyline>
+<circle cx="756" cy="1069.51368" r="8" fill="#754900" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="842" cy="1034.02737" r="8" fill="#754900" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="928" cy="998.54105" r="8" fill="#754900" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="1014" cy="963.05474" r="8" fill="#754900" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="928" cy="998.54105" r="52" fill="none" stroke="#754900" stroke-width="3"/>
+</g>
+<g id="gate" data-role="node" inkscape:label="09 / 决策条件"><title>09 / 决策条件</title>
+<text id="label-061" data-role="label" x="1242" y="851.8" font-family="Noto Sans CJK SC" font-size="30" font-weight="700" fill="#182737" text-anchor="start" xml:space="preserve">09　互斥分支</text>
+<polygon points="1241,1003 1340,929 1439,1003 1340,1077" fill="#F1F4F6" stroke="#182737" stroke-width="2" stroke-linejoin="round"/>
+<text id="label-062" data-role="label" x="1340" y="1012.36" font-family="Noto Sans CJK SC" font-size="26" font-weight="700" fill="#182737" text-anchor="middle" xml:space="preserve">成立？</text>
+<polyline id="link-063" data-role="edge" inkscape:label="执行" points="1444,1003 1498,1003 1498,931 1595,931" fill="none" stroke="#00564C" stroke-width="3" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#head-00564C-15)"><title>执行</title></polyline>
+<text id="label-064" data-role="label" x="1549" y="915" font-family="Noto Sans CJK SC" font-size="25" font-weight="700" fill="#00564C" text-anchor="middle" xml:space="preserve">是</text>
+<g id="node-065" data-role="node" inkscape:label="执行"><title>执行</title>
+<rect x="1612.5" y="899" width="135" height="64" rx="5" fill="#E6EEED" stroke="#00564C" stroke-width="2"/>
+<text id="label-066" data-role="label" x="1680" y="940.36" font-family="Noto Sans CJK SC" font-size="26" font-weight="700" fill="#00564C" text-anchor="middle" xml:space="preserve">执行</text>
+</g>
+<polyline id="link-067" data-role="edge" inkscape:label="重试" points="1444,1003 1498,1003 1498,1089 1595,1089" fill="none" stroke="#754900" stroke-width="3" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#head-754900-15)"><title>重试</title></polyline>
+<text id="label-068" data-role="label" x="1549" y="1073" font-family="Noto Sans CJK SC" font-size="25" font-weight="700" fill="#754900" text-anchor="middle" xml:space="preserve">否</text>
+<g id="node-069" data-role="node" inkscape:label="重试"><title>重试</title>
+<rect x="1612.5" y="1057" width="135" height="64" rx="5" fill="#F1EDE6" stroke="#754900" stroke-width="2"/>
+<text id="label-070" data-role="label" x="1680" y="1098.36" font-family="Noto Sans CJK SC" font-size="26" font-weight="700" fill="#754900" text-anchor="middle" xml:space="preserve">重试</text>
+</g>
+</g>
+</svg>

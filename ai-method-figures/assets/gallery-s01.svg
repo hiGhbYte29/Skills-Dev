@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="256" viewBox="0 0 600 256" lang="zh-CN" role="img" aria-labelledby="title desc">
+<title id="title">S01 · 对齐粗细两级特征（自绘示意）</title>
+<desc id="desc">粗尺度上采样，细尺度做侧向投影。两个等形张量相加后，一路传向更细级，另一路生成本级输出。 参照 Lin 等 · CVPR 2017 · 图 3。</desc>
+<defs>
+<marker id="arr-155a8e" viewBox="0 0 10 10" refX="9.2" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0.5 L10,5 L0,9.5 Z" fill="#155a8e"/></marker>
+<marker id="arr-45596b" viewBox="0 0 10 10" refX="9.2" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0.5 L10,5 L0,9.5 Z" fill="#45596b"/></marker>
+<marker id="arr-9c4a12" viewBox="0 0 10 10" refX="9.2" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0.5 L10,5 L0,9.5 Z" fill="#9c4a12"/></marker>
+<marker id="arr-087267" viewBox="0 0 10 10" refX="9.2" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0.5 L10,5 L0,9.5 Z" fill="#087267"/></marker>
+</defs>
+<g font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, Source Han Sans SC, sans-serif">
+<rect x="0" y="0" width="600" height="256" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<g id="two-scales">
+<rect x="15" y="30" width="18" height="18" rx="0" fill="#ffffff" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="33" y="30" width="18" height="18" rx="0" fill="#dcebf7" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="51" y="30" width="18" height="18" rx="0" fill="#ffffff" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="15" y="48" width="18" height="18" rx="0" fill="#dcebf7" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="33" y="48" width="18" height="18" rx="0" fill="#ffffff" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="51" y="48" width="18" height="18" rx="0" fill="#dcebf7" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="15" y="66" width="18" height="18" rx="0" fill="#ffffff" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="33" y="66" width="18" height="18" rx="0" fill="#dcebf7" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="51" y="66" width="18" height="18" rx="0" fill="#ffffff" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="12" y="142" width="10" height="10" rx="0" fill="#ffffff" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="22" y="142" width="10" height="10" rx="0" fill="#dcebf7" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="32" y="142" width="10" height="10" rx="0" fill="#ffffff" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="42" y="142" width="10" height="10" rx="0" fill="#dcebf7" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="52" y="142" width="10" height="10" rx="0" fill="#ffffff" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="62" y="142" width="10" height="10" rx="0" fill="#dcebf7" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="12" y="152" width="10" height="10" rx="0" fill="#dcebf7" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="22" y="152" width="10" height="10" rx="0" fill="#ffffff" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="32" y="152" width="10" height="10" rx="0" fill="#dcebf7" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="42" y="152" width="10" height="10" rx="0" fill="#ffffff" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="52" y="152" width="10" height="10" rx="0" fill="#dcebf7" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="62" y="152" width="10" height="10" rx="0" fill="#ffffff" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="12" y="162" width="10" height="10" rx="0" fill="#ffffff" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="22" y="162" width="10" height="10" rx="0" fill="#dcebf7" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="32" y="162" width="10" height="10" rx="0" fill="#ffffff" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="42" y="162" width="10" height="10" rx="0" fill="#dcebf7" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="52" y="162" width="10" height="10" rx="0" fill="#ffffff" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="62" y="162" width="10" height="10" rx="0" fill="#dcebf7" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="12" y="172" width="10" height="10" rx="0" fill="#dcebf7" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="22" y="172" width="10" height="10" rx="0" fill="#ffffff" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="32" y="172" width="10" height="10" rx="0" fill="#dcebf7" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="42" y="172" width="10" height="10" rx="0" fill="#ffffff" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="52" y="172" width="10" height="10" rx="0" fill="#dcebf7" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="62" y="172" width="10" height="10" rx="0" fill="#ffffff" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="12" y="182" width="10" height="10" rx="0" fill="#ffffff" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="22" y="182" width="10" height="10" rx="0" fill="#dcebf7" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="32" y="182" width="10" height="10" rx="0" fill="#ffffff" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="42" y="182" width="10" height="10" rx="0" fill="#dcebf7" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="52" y="182" width="10" height="10" rx="0" fill="#ffffff" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="62" y="182" width="10" height="10" rx="0" fill="#dcebf7" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="12" y="192" width="10" height="10" rx="0" fill="#dcebf7" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="22" y="192" width="10" height="10" rx="0" fill="#ffffff" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="32" y="192" width="10" height="10" rx="0" fill="#dcebf7" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="42" y="192" width="10" height="10" rx="0" fill="#ffffff" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="52" y="192" width="10" height="10" rx="0" fill="#dcebf7" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="62" y="192" width="10" height="10" rx="0" fill="#ffffff" stroke="#8096a8" stroke-width="1.25"/>
+<text x="42" y="110.14" text-anchor="middle" font-size="18" font-weight="520" fill="#155a8e">粗级</text>
+<text x="42" y="228.14" text-anchor="middle" font-size="18" font-weight="520" fill="#155a8e">细级</text>
+<polyline points="71,57 118,57" fill="none" stroke="#45596b" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-45596b)"/>
+<polyline points="74,172 118,172" fill="none" stroke="#45596b" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-45596b)"/>
+<rect x="121" y="33" width="149" height="48" rx="7" fill="#dcebf7" stroke="#155a8e" stroke-width="2"/>
+<text x="195.5" y="64.16" text-anchor="middle" font-size="21" font-weight="580" fill="#1b2c3d">上采样 ×2</text>
+<rect x="121" y="148" width="149" height="48" rx="7" fill="#dcebf7" stroke="#155a8e" stroke-width="2"/>
+<text x="195.5" y="179.16" text-anchor="middle" font-size="21" font-weight="580" fill="#1b2c3d">1×1 投影</text>
+<polyline points="271,57 338,57 338,149" fill="none" stroke="#155a8e" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-155a8e)"/>
+<polyline points="271,172 316,172" fill="none" stroke="#155a8e" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-155a8e)"/>
+<circle cx="338" cy="172" r="19" fill="#fff0d8" stroke="#9c4a12" stroke-width="2"/>
+<text x="338" y="179.87" text-anchor="middle" font-size="26" font-weight="700" fill="#9c4a12">+</text>
+</g>
+<g id="pyramid-outputs">
+<polyline points="358,172 432,172" fill="none" stroke="#45596b" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-45596b)"/>
+<rect x="435" y="148" width="144" height="48" rx="7" fill="#d7f1eb" stroke="#087267" stroke-width="2"/>
+<text x="507.0" y="179.16" text-anchor="middle" font-size="21" font-weight="580" fill="#1b2c3d">3×3 卷积</text>
+<polyline points="507,197 507,216" fill="none" stroke="#087267" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-087267)"/>
+<text x="507" y="241.14" text-anchor="middle" font-size="18" font-weight="620" fill="#087267">本级输出</text>
+<polyline points="396,172 396,57 436,57" fill="none" stroke="#087267" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-087267)"/>
+<circle cx="396" cy="172" r="4" fill="#087267" stroke="none" stroke-width="1.5"/>
+<rect x="439" y="33" width="142" height="48" rx="7" fill="#eef2f5" stroke="#45596b" stroke-width="2"/>
+<text x="510.0" y="63.48" text-anchor="middle" font-size="19" font-weight="580" fill="#1b2c3d">传向更细级</text>
+</g>
+</g></svg>

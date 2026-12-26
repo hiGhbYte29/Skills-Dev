@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="256" viewBox="0 0 600 256" lang="zh-CN" role="img" aria-labelledby="title desc">
+<title id="title">F03 · 两路表示交叉打分（自绘示意）</title>
+<desc id="desc">图像表示和文本表示形成三乘三打分矩阵，斜线标出已配对样本。 参照 Radford 等 · ICML 2021 · 图 1。</desc>
+<defs>
+<marker id="arr-155a8e" viewBox="0 0 10 10" refX="9.2" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0.5 L10,5 L0,9.5 Z" fill="#155a8e"/></marker>
+<marker id="arr-45596b" viewBox="0 0 10 10" refX="9.2" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0.5 L10,5 L0,9.5 Z" fill="#45596b"/></marker>
+<marker id="arr-9c4a12" viewBox="0 0 10 10" refX="9.2" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0.5 L10,5 L0,9.5 Z" fill="#9c4a12"/></marker>
+<marker id="arr-087267" viewBox="0 0 10 10" refX="9.2" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0.5 L10,5 L0,9.5 Z" fill="#087267"/></marker>
+</defs>
+<g font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, Source Han Sans SC, sans-serif">
+<rect x="0" y="0" width="600" height="256" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<g id="dual-encoders">
+<rect x="19" y="38" width="28" height="34" rx="4" fill="#ffffff" stroke="#45596b" stroke-width="2"/>
+<text x="33.0" y="61.14" text-anchor="middle" font-size="18" font-weight="580" fill="#1b2c3d">1</text>
+<rect x="51" y="38" width="28" height="34" rx="4" fill="#ffffff" stroke="#45596b" stroke-width="2"/>
+<text x="65.0" y="61.14" text-anchor="middle" font-size="18" font-weight="580" fill="#1b2c3d">2</text>
+<rect x="83" y="38" width="28" height="34" rx="4" fill="#ffffff" stroke="#45596b" stroke-width="2"/>
+<text x="97.0" y="61.14" text-anchor="middle" font-size="18" font-weight="580" fill="#1b2c3d">3</text>
+<polyline points="113,55 144,55" fill="none" stroke="#45596b" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-45596b)"/>
+<rect x="147" y="31" width="116" height="48" rx="7" fill="#d7f1eb" stroke="#087267" stroke-width="2"/>
+<text x="205.0" y="61.82" text-anchor="middle" font-size="20" font-weight="580" fill="#1b2c3d">文本编码</text>
+<polyline points="264,55 300,55" fill="none" stroke="#45596b" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-45596b)"/>
+<rect x="303" y="32" width="44" height="11" rx="1" fill="#d7f1eb" stroke="#45596b" stroke-width="1"/>
+<rect x="303" y="50" width="44" height="11" rx="1" fill="#087267" stroke="#45596b" stroke-width="1"/>
+<rect x="303" y="68" width="44" height="11" rx="1" fill="#155a8e" stroke="#45596b" stroke-width="1"/>
+<text x="326" y="103.14" text-anchor="middle" font-size="18" font-weight="650" fill="#1b2c3d">T</text>
+<rect x="19" y="138" width="28" height="34" rx="4" fill="#ffffff" stroke="#45596b" stroke-width="2"/>
+<text x="33.0" y="161.14" text-anchor="middle" font-size="18" font-weight="580" fill="#1b2c3d">1</text>
+<rect x="51" y="138" width="28" height="34" rx="4" fill="#ffffff" stroke="#45596b" stroke-width="2"/>
+<text x="65.0" y="161.14" text-anchor="middle" font-size="18" font-weight="580" fill="#1b2c3d">2</text>
+<rect x="83" y="138" width="28" height="34" rx="4" fill="#ffffff" stroke="#45596b" stroke-width="2"/>
+<text x="97.0" y="161.14" text-anchor="middle" font-size="18" font-weight="580" fill="#1b2c3d">3</text>
+<polyline points="113,155 144,155" fill="none" stroke="#45596b" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-45596b)"/>
+<rect x="147" y="131" width="116" height="48" rx="7" fill="#dcebf7" stroke="#155a8e" stroke-width="2"/>
+<text x="205.0" y="161.82" text-anchor="middle" font-size="20" font-weight="580" fill="#1b2c3d">图像编码</text>
+<polyline points="264,155 300,155" fill="none" stroke="#45596b" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-45596b)"/>
+<rect x="303" y="132" width="44" height="11" rx="1" fill="#dcebf7" stroke="#45596b" stroke-width="1"/>
+<rect x="303" y="150" width="44" height="11" rx="1" fill="#155a8e" stroke="#45596b" stroke-width="1"/>
+<rect x="303" y="168" width="44" height="11" rx="1" fill="#087267" stroke="#45596b" stroke-width="1"/>
+<text x="326" y="203.14" text-anchor="middle" font-size="18" font-weight="650" fill="#1b2c3d">I</text>
+</g>
+<g id="pair-scores">
+<polyline points="349,55 381,55 381,13 508,13 508,27" fill="none" stroke="#087267" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-087267)"/>
+<polyline points="349,140 396,140" fill="none" stroke="#155a8e" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-155a8e)"/>
+<polyline points="408,40 408,30 575,30 575,40" fill="none" stroke="#087267" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="407,73 399,73 399,207 407,207" fill="none" stroke="#155a8e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="442" y="74" width="44" height="44" rx="0" fill="#dcebf7" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="486" y="74" width="44" height="44" rx="0" fill="#ffffff" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="530" y="74" width="44" height="44" rx="0" fill="#ffffff" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="442" y="118" width="44" height="44" rx="0" fill="#ffffff" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="486" y="118" width="44" height="44" rx="0" fill="#dcebf7" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="530" y="118" width="44" height="44" rx="0" fill="#ffffff" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="442" y="162" width="44" height="44" rx="0" fill="#ffffff" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="486" y="162" width="44" height="44" rx="0" fill="#ffffff" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="530" y="162" width="44" height="44" rx="0" fill="#dcebf7" stroke="#8096a8" stroke-width="1.25"/>
+<text x="464" y="56.14" text-anchor="middle" font-size="18" font-weight="520" fill="#087267">T1</text>
+<text x="423" y="102.14" text-anchor="middle" font-size="18" font-weight="520" fill="#155a8e">I1</text>
+<polyline points="451,108 477,83" fill="none" stroke="#155a8e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="508" y="56.14" text-anchor="middle" font-size="18" font-weight="520" fill="#087267">T2</text>
+<text x="423" y="146.14" text-anchor="middle" font-size="18" font-weight="520" fill="#155a8e">I2</text>
+<polyline points="495,152 521,127" fill="none" stroke="#155a8e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="552" y="56.14" text-anchor="middle" font-size="18" font-weight="520" fill="#087267">T3</text>
+<text x="423" y="190.14" text-anchor="middle" font-size="18" font-weight="520" fill="#155a8e">I3</text>
+<polyline points="539,196 565,171" fill="none" stroke="#155a8e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="508" y="237.14" text-anchor="middle" font-size="18" font-weight="520" fill="#1b2c3d">图文相似度</text>
+<text x="213" y="236.8" text-anchor="middle" font-size="17" font-weight="520" fill="#45596b">斜线表示已知配对，所有格子都要打分</text>
+</g>
+</g></svg>

@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI 论文方法图"
+  short_description: "绘制可编辑的 AI 论文方法图与架构图，绘图前可点选四种风格，默认开放式论文图"
+  default_prompt: "请用 $ai-method-figures 依据我的材料画一张方法图，未指定风格时先让我选择，交付可编辑 SVG、发布 SVG 和 PNG。"

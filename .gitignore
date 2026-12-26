@@ -1,0 +1,18 @@
+# Optional third-party reference crops. Keep the entire collection on this machine.
+/ai-method-figures/assets/paper-figures/*
+!/ai-method-figures/assets/paper-figures/L04-BERT-fig1.png
+!/ai-method-figures/assets/paper-figures/T01-T5-fig3.png
+
+# Local authoring, proofs, environments and credentials
+/proof/
+/build/
+/work/
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+*.pdf
+.DS_Store
+.idea/
+.vscode/

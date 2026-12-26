@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="256" viewBox="0 0 600 256" lang="zh-CN" role="img" aria-labelledby="title desc">
+<title id="title">R02 · 从地图到动作再到观测（自绘示意）</title>
+<desc id="desc">传感器与观测更新地图和位姿，全局策略选远目标，规划器给出近目标，局部策略执行动作并带来新观测。 参照 Chaplot 等 · ICLR 2020 · 图 1、2。</desc>
+<defs>
+<marker id="arr-155a8e" viewBox="0 0 10 10" refX="9.2" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0.5 L10,5 L0,9.5 Z" fill="#155a8e"/></marker>
+<marker id="arr-45596b" viewBox="0 0 10 10" refX="9.2" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0.5 L10,5 L0,9.5 Z" fill="#45596b"/></marker>
+<marker id="arr-9c4a12" viewBox="0 0 10 10" refX="9.2" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0.5 L10,5 L0,9.5 Z" fill="#9c4a12"/></marker>
+<marker id="arr-087267" viewBox="0 0 10 10" refX="9.2" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0.5 L10,5 L0,9.5 Z" fill="#087267"/></marker>
+</defs>
+<g font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, Source Han Sans SC, sans-serif">
+<rect x="0" y="0" width="600" height="256" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<g id="planning">
+<rect x="11" y="35" width="120" height="57" rx="7" fill="#eef2f5" stroke="#45596b" stroke-width="2"/>
+<text x="71.0" y="58.48" text-anchor="middle" font-size="19" font-weight="580" fill="#1b2c3d">观测</text>
+<text x="71.0" y="81.47" text-anchor="middle" font-size="19" font-weight="580" fill="#1b2c3d">传感器</text>
+<polyline points="132,63 156,63" fill="none" stroke="#45596b" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-45596b)"/>
+<rect x="159" y="35" width="112" height="57" rx="7" fill="#dcebf7" stroke="#155a8e" stroke-width="2"/>
+<text x="215.0" y="58.48" text-anchor="middle" font-size="19" font-weight="580" fill="#1b2c3d">更新地图</text>
+<text x="215.0" y="81.47" text-anchor="middle" font-size="19" font-weight="580" fill="#1b2c3d">与位姿</text>
+<polyline points="272,63 322,63" fill="none" stroke="#45596b" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-45596b)"/>
+<rect x="325" y="35" width="102" height="57" rx="7" fill="#dcebf7" stroke="#155a8e" stroke-width="2"/>
+<text x="376.0" y="69.98" text-anchor="middle" font-size="19" font-weight="580" fill="#1b2c3d">长程目标</text>
+<polyline points="428,63 478,63" fill="none" stroke="#45596b" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-45596b)"/>
+<rect x="481" y="35" width="105" height="57" rx="7" fill="#dcebf7" stroke="#155a8e" stroke-width="2"/>
+<text x="533.5" y="69.98" text-anchor="middle" font-size="19" font-weight="580" fill="#1b2c3d">短程目标</text>
+<text x="298" y="21.8" text-anchor="middle" font-size="17" font-weight="520" fill="#155a8e">全局策略</text>
+<text x="454" y="21.8" text-anchor="middle" font-size="17" font-weight="520" fill="#155a8e">规划器</text>
+</g>
+<g id="act-and-observe">
+<polyline points="534,93 534,161" fill="none" stroke="#45596b" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-45596b)"/>
+<rect x="477" y="164" width="112" height="53" rx="7" fill="#d7f1eb" stroke="#087267" stroke-width="2"/>
+<text x="533.0" y="197.32" text-anchor="middle" font-size="20" font-weight="580" fill="#1b2c3d">局部策略</text>
+<polyline points="71,93 71,126 508,126 508,161" fill="none" stroke="#155a8e" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-155a8e)"/>
+<text x="280" y="118.14" text-anchor="middle" font-size="18" font-weight="520" fill="#155a8e">当前观测</text>
+<polyline points="476,190 353,190" fill="none" stroke="#087267" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-087267)"/>
+<text x="415" y="178.14" text-anchor="middle" font-size="18" font-weight="520" fill="#087267">动作</text>
+<rect x="235" y="164" width="115" height="53" rx="7" fill="#eef2f5" stroke="#45596b" stroke-width="2"/>
+<text x="292.5" y="197.66" text-anchor="middle" font-size="21" font-weight="580" fill="#1b2c3d">环境</text>
+<polyline points="234,190 39,190 39,95" fill="none" stroke="#087267" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-087267)"/>
+<text x="133" y="219.48" text-anchor="middle" font-size="19" font-weight="520" fill="#087267">新观测</text>
+</g>
+</g></svg>

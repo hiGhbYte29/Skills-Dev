@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="256" viewBox="0 0 600 256" lang="zh-CN" role="img" aria-labelledby="title desc">
+<title id="title">F02 · 旁路与主路相加（自绘示意）</title>
+<desc id="desc">输入经变换得到残差，恒等捷径把原输入直接送到逐元素加法处，随后激活。 参照 He 等 · CVPR 2016 · 图 2。</desc>
+<defs>
+<marker id="arr-155a8e" viewBox="0 0 10 10" refX="9.2" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0.5 L10,5 L0,9.5 Z" fill="#155a8e"/></marker>
+<marker id="arr-45596b" viewBox="0 0 10 10" refX="9.2" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0.5 L10,5 L0,9.5 Z" fill="#45596b"/></marker>
+<marker id="arr-9c4a12" viewBox="0 0 10 10" refX="9.2" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0.5 L10,5 L0,9.5 Z" fill="#9c4a12"/></marker>
+<marker id="arr-087267" viewBox="0 0 10 10" refX="9.2" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0.5 L10,5 L0,9.5 Z" fill="#087267"/></marker>
+</defs>
+<g font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, Source Han Sans SC, sans-serif">
+<rect x="0" y="0" width="600" height="256" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<g id="residual">
+<rect x="23" y="86" width="76" height="48" rx="7" fill="#eef2f5" stroke="#45596b" stroke-width="2"/>
+<text x="61.0" y="118.18" text-anchor="middle" font-size="24" font-weight="580" fill="#1b2c3d">x</text>
+<polyline points="100,110 157,110" fill="none" stroke="#45596b" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-45596b)"/>
+<rect x="160" y="83" width="164" height="54" rx="7" fill="#dcebf7" stroke="#155a8e" stroke-width="2"/>
+<text x="242.0" y="117.16" text-anchor="middle" font-size="21" font-weight="580" fill="#1b2c3d">残差变换 F</text>
+<polyline points="325,110 402,110" fill="none" stroke="#45596b" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-45596b)"/>
+<text x="360" y="92.82" text-anchor="middle" font-size="20" font-weight="520" fill="#155a8e">F(x)</text>
+<circle cx="425" cy="110" r="19" fill="#fff0d8" stroke="#9c4a12" stroke-width="2"/>
+<text x="425" y="117.87" text-anchor="middle" font-size="26" font-weight="700" fill="#9c4a12">+</text>
+<polyline points="445,110 482,110" fill="none" stroke="#45596b" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-45596b)"/>
+<rect x="485" y="86" width="92" height="48" rx="7" fill="#d7f1eb" stroke="#087267" stroke-width="2"/>
+<text x="531.0" y="117.16" text-anchor="middle" font-size="21" font-weight="580" fill="#1b2c3d">ReLU</text>
+</g>
+<g id="identity">
+<circle cx="128" cy="110" r="4" fill="#1b2c3d" stroke="none" stroke-width="1.5"/>
+<polyline points="128,110 128,192 425,192 425,133" fill="none" stroke="#087267" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-087267)"/>
+<text x="275" y="179.82" text-anchor="middle" font-size="20" font-weight="610" fill="#087267">恒等捷径  x</text>
+<text x="300" y="46.18" text-anchor="middle" font-size="24" font-weight="600" fill="#1b2c3d">y = ReLU(F(x) + x)</text>
+<text x="300" y="229.8" text-anchor="middle" font-size="17" font-weight="520" fill="#45596b">两路形状相同，通道数保持不变</text>
+</g>
+</g></svg>

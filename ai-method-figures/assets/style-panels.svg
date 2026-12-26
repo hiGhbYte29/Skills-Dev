@@ -1,0 +1,298 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="180mm" height="55.8mm" viewBox="0 0 1400 434">
+<title>Responsibilities in a two-task vision model</title>
+<desc>Schematic, not a measured prediction. A single RGB image goes through a shared encoder. The classification head pools features and selects the largest of three logits. A pointwise projection produces a mask logit field which is upsampled and thresholded. Shapes are height × width × channels. Grid cells, layer counts and example outputs are illustrative.</desc>
+<defs>
+<marker id="head-04695C-15" viewBox="0 0 16 16" markerWidth="15" markerHeight="15" refX="15" refY="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L16 8 L0 16 L3 8 Z" fill="#04695C"/></marker>
+<marker id="head-67429C-15" viewBox="0 0 16 16" markerWidth="15" markerHeight="15" refX="15" refY="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L16 8 L0 16 L3 8 Z" fill="#67429C"/></marker>
+<marker id="head-135C94-15" viewBox="0 0 16 16" markerWidth="15" markerHeight="15" refX="15" refY="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L16 8 L0 16 L3 8 Z" fill="#135C94"/></marker>
+</defs>
+<rect width="1400" height="434" fill="#FFFFFF"/>
+<metadata data-figure-style="panels">分区流程图</metadata>
+<g id="panel-001" data-role="panel" inkscape:label="(a)   Shared features"><title>(a)   Shared features</title>
+<rect x="14" y="13" width="487" height="408" rx="15" fill="#F2F7F6" stroke="#9DC4BF" stroke-width="1.9"/>
+<text id="label-002" data-role="label" x="36" y="54.2" font-family="Liberation Sans, sans-serif" font-size="30" font-weight="700" fill="#04695C" text-anchor="start" xml:space="preserve">(a)   Shared features</text>
+</g>
+<g id="panel-003" data-role="panel" inkscape:label="(b)   Object classification"><title>(b)   Object classification</title>
+<rect x="568" y="13" width="818" height="195" rx="15" fill="#F7F5FA" stroke="#C4B5D8" stroke-width="1.9"/>
+<text id="label-004" data-role="label" x="590" y="54.2" font-family="Liberation Sans, sans-serif" font-size="30" font-weight="700" fill="#67429C" text-anchor="start" xml:space="preserve">(b)   Object classification</text>
+</g>
+<g id="panel-005" data-role="panel" inkscape:label="(c)   Foreground segmentation"><title>(c)   Foreground segmentation</title>
+<rect x="568" y="226" width="818" height="195" rx="15" fill="#F2F6F9" stroke="#A3BFD5" stroke-width="1.9"/>
+<text id="label-006" data-role="label" x="590" y="267.2" font-family="Liberation Sans, sans-serif" font-size="30" font-weight="700" fill="#135C94" text-anchor="start" xml:space="preserve">(c)   Foreground segmentation</text>
+</g>
+<polyline points="37,74 478,74" fill="none" stroke="#AFCFCB" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<text id="label-007" data-role="label" x="132" y="127.18" font-family="Liberation Sans, sans-serif" font-size="27" font-weight="700" fill="#182737" text-anchor="middle" xml:space="preserve">RGB image</text>
+<text id="label-008" data-role="label" x="374" y="127.18" font-family="Liberation Sans, sans-serif" font-size="27" font-weight="700" fill="#182737" text-anchor="middle" xml:space="preserve">Encoder</text>
+<g id="image" data-role="node" inkscape:label="Original example" transform="translate(53 138) scale(0.79)"><title>Original example</title>
+<rect x="0" y="0" width="200" height="200" rx="0" fill="#D9E6E1" stroke="none" stroke-width="2"/>
+<path d="M0 58 Q38 17 76 38 T163 13 L200 0 L0 0 Z" stroke="none" stroke-width="2" fill="#EAF1EB" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M0 129 Q22 117 41 113 Q75 102 101 116 Q132 123 155 111 Q180 102 200 85 V200 H0 Z" stroke="none" stroke-width="2" fill="#BBCFC3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M0 132 Q31 127 77 144 T149 140 Q175 124 200 131 V200 H0 Z" stroke="none" stroke-width="2" fill="#9CB6A6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M0 185 Q45 150 100 175 Q131 188 200 141 V200 H0 Z" stroke="none" stroke-width="2" fill="#76998D" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M10 5 q20 1 27 17 q-19 -1 -27 -17" stroke="none" stroke-width="2" fill="#BDCEC0" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M170 84 q20 1 27 17 q-19 -1 -27 -17" stroke="none" stroke-width="2" fill="#BDCEC0" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M31 26 q20 1 27 17 q-19 -1 -27 -17" stroke="none" stroke-width="2" fill="#BDCEC0" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M0 180 Q43 156 105 149 Q149 144 200 126 L200 136 Q154 156 96 163 Q38 173 0 196 Z" stroke="#594437" stroke-width="1.25" fill="#725440" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M0 187 Q45 168 98 160 T200 133" stroke="#CBA479" stroke-width="1.4" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M17 176 Q57 161 131 146" stroke="#CBA479" stroke-width="1.4" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M131 151 L159 145" stroke="#CBA479" stroke-width="1.4" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M149 144 Q158 112 189 107 Q185 127 149 144" stroke="#426852" stroke-width="1.4" fill="#4D7660" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M149 145 Q169 148 184 173 Q163 171 149 145" stroke="#426852" stroke-width="1.4" fill="#4D7660" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M28 155 L52 123 Q50 101 74 77 Q78 66 87 59 C85 35 100 23 121 24 Q140 24 151 43 L190 53 L150 55 L141 65 C148 82 152 101 137 116 Q121 135 102 138 L105 149 L115 153 L109 155 L99 153 L94 150 L91 139 L83 139 L85 151 L94 157 L88 159 L78 153 L75 138 L69 137 L48 155 L32 162 L39 153 Z" stroke="#173D4B" stroke-width="1.8" fill="#15566A" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M112 61 Q135 50 141 65 C148 82 152 101 137 116 Q121 135 102 138 L95 138 L83 139 L74 136 Q112 108 112 61Z" stroke="none" stroke-width="2" fill="#DE7C30" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M129 68 Q155 98 129 118 Q116 130 107 131 Q135 101 129 68Z" stroke="none" stroke-width="2" fill="#F5B34E" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M141 65 Q132 78 119 81 L116 63 L131 56 L149 54Z" stroke="none" stroke-width="2" fill="#F6E8D2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M88 53 Q90 26 120 25 Q141 26 150 43 L124 43 L106 50Z" stroke="none" stroke-width="2" fill="#207F91" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M88 49 Q109 44 123 41 L150 43 L184 52 L144 51 L134 59 L121 58 L110 64 L91 58Z" stroke="none" stroke-width="2" fill="#132F41" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M92 55 L110 50 L117 55 L104 65 L92 65Z" stroke="none" stroke-width="2" fill="#EB963A" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M84 65 L94 57 L101 66 L87 78 L80 74Z" stroke="none" stroke-width="2" fill="#FEF8DA" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M60 106 Q74 71 99 69 Q122 77 104 106 Q78 131 47 141 L54 122 Z" stroke="none" stroke-width="2" fill="#1C8394" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M47 142 Q56 126 63 116 Q71 106 83 106 Q85 120 47 142Z" stroke="none" stroke-width="2" fill="#08495F" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M60 120 l-23 27" stroke="#4DB0B2" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M66 121 l-23 27" stroke="#4DB0B2" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M67 127 l-23 27" stroke="#4DB0B2" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M74 112 l-23 27" stroke="#4DB0B2" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M76 93 q4 3 7 -2" stroke="#63C9C2" stroke-width="1.9" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M85 86 q4 3 7 -2" stroke="#63C9C2" stroke-width="1.9" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M93 80 q4 3 7 -2" stroke="#63C9C2" stroke-width="1.9" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M97 91 q4 3 7 -2" stroke="#63C9C2" stroke-width="1.9" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M89 97 q4 3 7 -2" stroke="#63C9C2" stroke-width="1.9" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M76 103 q4 3 7 -2" stroke="#63C9C2" stroke-width="1.9" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M83 107 q4 3 7 -2" stroke="#63C9C2" stroke-width="1.9" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M105 85 q4 3 7 -2" stroke="#63C9C2" stroke-width="1.9" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M69 109 q4 3 7 -2" stroke="#63C9C2" stroke-width="1.9" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="98,40 101,37" fill="none" stroke="#80D4C7" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="104,38 107,35" fill="none" stroke="#80D4C7" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="110,36 113,33" fill="none" stroke="#80D4C7" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="116,40 119,37" fill="none" stroke="#80D4C7" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="122,38 125,35" fill="none" stroke="#80D4C7" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="128,36 131,33" fill="none" stroke="#80D4C7" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="134,40 137,37" fill="none" stroke="#80D4C7" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M148 50 L185 53 L148 54 Z" stroke="none" stroke-width="2" fill="#DE9353" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M97 137 L102 151 L113 154" stroke="#C3632E" stroke-width="4.9" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M79 137 L82 152 L92 157" stroke="#C3632E" stroke-width="4.9" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="129" cy="48" r="5.4" fill="#151515" stroke="#FCF7E8" stroke-width="1.2"/>
+<circle cx="130.5" cy="46.5" r="1.45" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+</g>
+<g id="encoder" data-role="node" inkscape:label="Shared encoder"><title>Shared encoder</title>
+<g id="sheet-009" data-role="sheet" inkscape:label="Shared encoder 3"><title>Shared encoder 3</title>
+<polygon points="348.28,145.8392 412.24,164.0678 419,161.2286 355.04,143" fill="#C8DEDB" stroke="#549990" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="412.24,164.0678 419,161.2286 419,279.8408 412.24,282.68" fill="#1B776B" stroke="#549990" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="348.28,145.8392 412.24,164.0678 412.24,282.68 348.28,264.4514" fill="#7FB2AC" stroke="#549990" stroke-width="0.95" stroke-linejoin="round"/>
+<polyline points="348.28,160.66573 412.24,178.89433" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="348.28,175.49225 412.24,193.72085" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="348.28,190.31878 412.24,208.54737" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="348.28,205.1453 412.24,223.3739" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="348.28,219.97183 412.24,238.20042" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="348.28,234.79835 412.24,253.02695" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="348.28,249.62488 412.24,267.85348" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="358.94,148.8773 358.94,267.4895" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="369.6,151.9154 369.6,270.5276" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="380.26,154.9535 380.26,273.5657" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="390.92,157.9916 390.92,276.6038" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="401.58,161.0297 401.58,279.6419" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g id="sheet-010" data-role="sheet" inkscape:label="Shared encoder 2"><title>Shared encoder 2</title>
+<polygon points="331.64,149.9992 395.6,168.2278 402.36,165.3886 338.4,147.16" fill="#D7E7E5" stroke="#549990" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="395.6,168.2278 402.36,165.3886 402.36,284.0008 395.6,286.84" fill="#34867B" stroke="#549990" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="331.64,149.9992 395.6,168.2278 395.6,286.84 331.64,268.6114" fill="#9CC4BF" stroke="#549990" stroke-width="0.95" stroke-linejoin="round"/>
+<polyline points="331.64,164.82573 395.6,183.05433" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="331.64,179.65225 395.6,197.88085" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="331.64,194.47877 395.6,212.70738" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="331.64,209.3053 395.6,227.5339" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="331.64,224.13182 395.6,242.36043" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="331.64,238.95835 395.6,257.18695" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="331.64,253.78487 395.6,272.01347" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="342.3,153.0373 342.3,271.6495" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="352.96,156.0754 352.96,274.6876" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="363.62,159.1135 363.62,277.7257" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="374.28,162.1516 374.28,280.7638" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="384.94,165.1897 384.94,283.8019" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g id="sheet-011" data-role="sheet" inkscape:label="Shared encoder 1"><title>Shared encoder 1</title>
+<polygon points="315,154.1592 378.96,172.3878 385.72,169.5486 321.76,151.32" fill="#E6F0EF" stroke="#549990" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="378.96,172.3878 385.72,169.5486 385.72,288.1608 378.96,291" fill="#4D948B" stroke="#549990" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="315,154.1592 378.96,172.3878 378.96,291 315,272.7714" fill="#B9D5D1" stroke="#549990" stroke-width="0.95" stroke-linejoin="round"/>
+<polyline points="315,168.98573 378.96,187.21433" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="315,183.81225 378.96,202.04085" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="315,198.63878 378.96,216.86737" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="315,213.4653 378.96,231.6939" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="315,228.29183 378.96,246.52042" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="315,243.11835 378.96,261.34695" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="315,257.94488 378.96,276.17347" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="325.66,157.1973 325.66,275.8095" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="336.32,160.2354 336.32,278.8476" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="346.98,163.2735 346.98,281.8857" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="357.64,166.3116 357.64,284.9238" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="368.3,169.3497 368.3,287.9619" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+</g>
+<polyline id="link-012" data-role="edge" inkscape:label="RGB input" points="229,217 291,217" fill="none" stroke="#04695C" stroke-width="3.25" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#head-04695C-15)"><title>RGB input</title></polyline>
+<text id="label-013" data-role="label" x="132" y="336.16" font-family="Liberation Sans, sans-serif" font-size="24" font-weight="400" fill="#455969" text-anchor="middle" xml:space="preserve">128 × 128 × 3</text>
+<text id="label-014" data-role="label" x="374" y="336.16" font-family="Liberation Sans, sans-serif" font-size="24" font-weight="400" fill="#455969" text-anchor="middle" xml:space="preserve">16 × 16 × 64</text>
+<text id="label-015" data-role="label" x="259" y="391.5" font-family="Liberation Sans, sans-serif" font-size="25" font-weight="700" fill="#04695C" text-anchor="middle" xml:space="preserve">One feature map for both tasks</text>
+<polyline points="435,217 535,217" fill="none" stroke="#04695C" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline id="link-016" data-role="edge" inkscape:label="To category head" points="535,217 535,127 595,127" fill="none" stroke="#67429C" stroke-width="3.25" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#head-67429C-15)"><title>To category head</title></polyline>
+<polyline id="link-017" data-role="edge" inkscape:label="To mask head" points="535,217 535,340 595,340" fill="none" stroke="#135C94" stroke-width="3.25" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#head-135C94-15)"><title>To mask head</title></polyline>
+<circle cx="535" cy="217" r="5.6" fill="#04695C" stroke="none" stroke-width="2"/>
+<g id="pooled" data-role="node" inkscape:label="Global pool"><title>Global pool</title>
+<rect x="606" y="83" width="178" height="89" rx="9" fill="#FFFFFF" stroke="#67429C" stroke-width="1.9"/>
+<text id="label-018" data-role="label" x="695" y="119.045" font-family="Liberation Sans, sans-serif" font-size="26" font-weight="700" fill="#67429C" text-anchor="middle" xml:space="preserve">Global pool</text>
+<text id="label-019" data-role="label" x="695" y="150.525" font-family="Liberation Sans, sans-serif" font-size="23" font-weight="400" fill="#455969" text-anchor="middle" xml:space="preserve">64 features</text>
+</g>
+<polyline id="link-020" data-role="edge" inkscape:label="Feature vector" points="796,127 845,127" fill="none" stroke="#67429C" stroke-width="3.25" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#head-67429C-15)"><title>Feature vector</title></polyline>
+<g id="classifier" data-role="node" inkscape:label="Linear"><title>Linear</title>
+<rect x="857" y="83" width="155" height="89" rx="9" fill="#FFFFFF" stroke="#67429C" stroke-width="1.9"/>
+<text id="label-021" data-role="label" x="934.5" y="119.045" font-family="Liberation Sans, sans-serif" font-size="26" font-weight="700" fill="#67429C" text-anchor="middle" xml:space="preserve">Linear</text>
+<text id="label-022" data-role="label" x="934.5" y="150.525" font-family="Liberation Sans, sans-serif" font-size="23" font-weight="400" fill="#455969" text-anchor="middle" xml:space="preserve">3 logits</text>
+</g>
+<polyline id="link-023" data-role="edge" inkscape:label="Logits" points="1024,127 1074,127" fill="none" stroke="#67429C" stroke-width="3.25" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#head-67429C-15)"><title>Logits</title></polyline>
+<g id="logits" data-role="node" inkscape:label="Example with the second logit largest"><title>Example with the second logit largest</title>
+<rect x="1089" y="81" width="28" height="28" rx="0" fill="#E8E3F0" stroke="#9C84BF" stroke-width="1.2"/>
+<rect x="1089" y="113" width="28" height="28" rx="0" fill="#67429C" stroke="#9C84BF" stroke-width="1.2"/>
+<rect x="1089" y="145" width="28" height="28" rx="0" fill="#E8E3F0" stroke="#9C84BF" stroke-width="1.2"/>
+</g>
+<polyline id="link-024" data-role="edge" inkscape:label="Winning class" points="1133,127 1222,127" fill="none" stroke="#67429C" stroke-width="3.25" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#head-67429C-15)"><title>Winning class</title></polyline>
+<text id="label-025" data-role="label" x="1177" y="108.582" font-family="Liberation Sans, sans-serif" font-size="22.3" font-weight="400" fill="#67429C" text-anchor="middle" xml:space="preserve">Argmax</text>
+<g id="selected" data-role="node" inkscape:label="Illustrative isolate" transform="translate(1242 57) scale(0.575)"><title>Illustrative isolate</title>
+<path d="M28 155 L52 123 Q50 101 74 77 Q78 66 87 59 C85 35 100 23 121 24 Q140 24 151 43 L190 53 L150 55 L141 65 C148 82 152 101 137 116 Q121 135 102 138 L105 149 L115 153 L109 155 L99 153 L94 150 L91 139 L83 139 L85 151 L94 157 L88 159 L78 153 L75 138 L69 137 L48 155 L32 162 L39 153 Z" stroke="#173D4B" stroke-width="1.8" fill="#15566A" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M112 61 Q135 50 141 65 C148 82 152 101 137 116 Q121 135 102 138 L95 138 L83 139 L74 136 Q112 108 112 61Z" stroke="none" stroke-width="2" fill="#DE7C30" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M129 68 Q155 98 129 118 Q116 130 107 131 Q135 101 129 68Z" stroke="none" stroke-width="2" fill="#F5B34E" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M141 65 Q132 78 119 81 L116 63 L131 56 L149 54Z" stroke="none" stroke-width="2" fill="#F6E8D2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M88 53 Q90 26 120 25 Q141 26 150 43 L124 43 L106 50Z" stroke="none" stroke-width="2" fill="#207F91" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M88 49 Q109 44 123 41 L150 43 L184 52 L144 51 L134 59 L121 58 L110 64 L91 58Z" stroke="none" stroke-width="2" fill="#132F41" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M92 55 L110 50 L117 55 L104 65 L92 65Z" stroke="none" stroke-width="2" fill="#EB963A" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M84 65 L94 57 L101 66 L87 78 L80 74Z" stroke="none" stroke-width="2" fill="#FEF8DA" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M60 106 Q74 71 99 69 Q122 77 104 106 Q78 131 47 141 L54 122 Z" stroke="none" stroke-width="2" fill="#1C8394" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M47 142 Q56 126 63 116 Q71 106 83 106 Q85 120 47 142Z" stroke="none" stroke-width="2" fill="#08495F" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M60 120 l-23 27" stroke="#4DB0B2" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M66 121 l-23 27" stroke="#4DB0B2" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M67 127 l-23 27" stroke="#4DB0B2" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M74 112 l-23 27" stroke="#4DB0B2" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M76 93 q4 3 7 -2" stroke="#63C9C2" stroke-width="1.9" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M85 86 q4 3 7 -2" stroke="#63C9C2" stroke-width="1.9" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M93 80 q4 3 7 -2" stroke="#63C9C2" stroke-width="1.9" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M97 91 q4 3 7 -2" stroke="#63C9C2" stroke-width="1.9" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M89 97 q4 3 7 -2" stroke="#63C9C2" stroke-width="1.9" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M76 103 q4 3 7 -2" stroke="#63C9C2" stroke-width="1.9" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M83 107 q4 3 7 -2" stroke="#63C9C2" stroke-width="1.9" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M105 85 q4 3 7 -2" stroke="#63C9C2" stroke-width="1.9" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M69 109 q4 3 7 -2" stroke="#63C9C2" stroke-width="1.9" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="98,40 101,37" fill="none" stroke="#80D4C7" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="104,38 107,35" fill="none" stroke="#80D4C7" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="110,36 113,33" fill="none" stroke="#80D4C7" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="116,40 119,37" fill="none" stroke="#80D4C7" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="122,38 125,35" fill="none" stroke="#80D4C7" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="128,36 131,33" fill="none" stroke="#80D4C7" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="134,40 137,37" fill="none" stroke="#80D4C7" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M148 50 L185 53 L148 54 Z" stroke="none" stroke-width="2" fill="#DE9353" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M97 137 L102 151 L113 154" stroke="#C3632E" stroke-width="4.9" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M79 137 L82 152 L92 157" stroke="#C3632E" stroke-width="4.9" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="129" cy="48" r="5.4" fill="#151515" stroke="#FCF7E8" stroke-width="1.2"/>
+<circle cx="130.5" cy="46.5" r="1.45" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+</g>
+<text id="label-026" data-role="label" x="1299" y="189.18" font-family="Liberation Sans, sans-serif" font-size="27" font-weight="700" fill="#67429C" text-anchor="middle" xml:space="preserve">Bird</text>
+<g id="project" data-role="node" inkscape:label="1 × 1 conv"><title>1 × 1 conv</title>
+<rect x="606" y="296" width="178" height="89" rx="9" fill="#FFFFFF" stroke="#135C94" stroke-width="1.9"/>
+<text id="label-027" data-role="label" x="695" y="332.045" font-family="Liberation Sans, sans-serif" font-size="26" font-weight="700" fill="#135C94" text-anchor="middle" xml:space="preserve">1 × 1 conv</text>
+<text id="label-028" data-role="label" x="695" y="363.525" font-family="Liberation Sans, sans-serif" font-size="23" font-weight="400" fill="#455969" text-anchor="middle" xml:space="preserve">1 channel</text>
+</g>
+<polyline id="link-029" data-role="edge" inkscape:label="Low-resolution logits" points="796,340 855,340" fill="none" stroke="#135C94" stroke-width="3.25" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#head-135C94-15)"><title>Low-resolution logits</title></polyline>
+<g id="coarse" data-role="node" inkscape:label="Single-channel mask logits"><title>Single-channel mask logits</title>
+<rect x="886" y="291" width="98" height="98" rx="0" fill="#EAF0F5" stroke="#9AB9D1" stroke-width="1"/>
+<rect x="935" y="303.25" width="6.155" height="6.155" rx="0" fill="#3976A5" stroke="none" stroke-width="2"/>
+<rect x="941.125" y="303.25" width="6.155" height="6.155" rx="0" fill="#3976A5" stroke="none" stroke-width="2"/>
+<rect x="947.25" y="303.25" width="6.155" height="6.155" rx="0" fill="#3976A5" stroke="none" stroke-width="2"/>
+<rect x="928.875" y="309.375" width="6.155" height="6.155" rx="0" fill="#3976A5" stroke="none" stroke-width="2"/>
+<rect x="935" y="309.375" width="6.155" height="6.155" rx="0" fill="#3976A5" stroke="none" stroke-width="2"/>
+<rect x="941.125" y="309.375" width="6.155" height="6.155" rx="0" fill="#3976A5" stroke="none" stroke-width="2"/>
+<rect x="947.25" y="309.375" width="6.155" height="6.155" rx="0" fill="#3976A5" stroke="none" stroke-width="2"/>
+<rect x="953.375" y="309.375" width="6.155" height="6.155" rx="0" fill="#3976A5" stroke="none" stroke-width="2"/>
+<rect x="928.875" y="315.5" width="6.155" height="6.155" rx="0" fill="#3976A5" stroke="none" stroke-width="2"/>
+<rect x="935" y="315.5" width="6.155" height="6.155" rx="0" fill="#3976A5" stroke="none" stroke-width="2"/>
+<rect x="941.125" y="315.5" width="6.155" height="6.155" rx="0" fill="#3976A5" stroke="none" stroke-width="2"/>
+<rect x="947.25" y="315.5" width="6.155" height="6.155" rx="0" fill="#3976A5" stroke="none" stroke-width="2"/>
+<rect x="953.375" y="315.5" width="6.155" height="6.155" rx="0" fill="#3976A5" stroke="none" stroke-width="2"/>
+<rect x="959.5" y="315.5" width="6.155" height="6.155" rx="0" fill="#3976A5" stroke="none" stroke-width="2"/>
+<rect x="965.625" y="315.5" width="6.155" height="6.155" rx="0" fill="#3976A5" stroke="none" stroke-width="2"/>
+<rect x="922.75" y="321.625" width="6.155" height="6.155" rx="0" fill="#3976A5" stroke="none" stroke-width="2"/>
+<rect x="928.875" y="321.625" width="6.155" height="6.155" rx="0" fill="#3976A5" stroke="none" stroke-width="2"/>
+<rect x="935" y="321.625" width="6.155" height="6.155" rx="0" fill="#3976A5" stroke="none" stroke-width="2"/>
+<rect x="941.125" y="321.625" width="6.155" height="6.155" rx="0" fill="#3976A5" stroke="none" stroke-width="2"/>
+<rect x="947.25" y="321.625" width="6.155" height="6.155" rx="0" fill="#3976A5" stroke="none" stroke-width="2"/>
+<rect x="916.625" y="327.75" width="6.155" height="6.155" rx="0" fill="#3976A5" stroke="none" stroke-width="2"/>
+<rect x="922.75" y="327.75" width="6.155" height="6.155" rx="0" fill="#3976A5" stroke="none" stroke-width="2"/>
+<rect x="928.875" y="327.75" width="6.155" height="6.155" rx="0" fill="#3976A5" stroke="none" stroke-width="2"/>
+<rect x="935" y="327.75" width="6.155" height="6.155" rx="0" fill="#3976A5" stroke="none" stroke-width="2"/>
+<rect x="941.125" y="327.75" width="6.155" height="6.155" rx="0" fill="#3976A5" stroke="none" stroke-width="2"/>
+<rect x="947.25" y="327.75" width="6.155" height="6.155" rx="0" fill="#3976A5" stroke="none" stroke-width="2"/>
+<rect x="916.625" y="333.875" width="6.155" height="6.155" rx="0" fill="#3976A5" stroke="none" stroke-width="2"/>
+<rect x="922.75" y="333.875" width="6.155" height="6.155" rx="0" fill="#3976A5" stroke="none" stroke-width="2"/>
+<rect x="928.875" y="333.875" width="6.155" height="6.155" rx="0" fill="#3976A5" stroke="none" stroke-width="2"/>
+<rect x="935" y="333.875" width="6.155" height="6.155" rx="0" fill="#3976A5" stroke="none" stroke-width="2"/>
+<rect x="941.125" y="333.875" width="6.155" height="6.155" rx="0" fill="#3976A5" stroke="none" stroke-width="2"/>
+<rect x="947.25" y="333.875" width="6.155" height="6.155" rx="0" fill="#3976A5" stroke="none" stroke-width="2"/>
+<rect x="953.375" y="333.875" width="6.155" height="6.155" rx="0" fill="#3976A5" stroke="none" stroke-width="2"/>
+<rect x="910.5" y="340" width="6.155" height="6.155" rx="0" fill="#3976A5" stroke="none" stroke-width="2"/>
+<rect x="916.625" y="340" width="6.155" height="6.155" rx="0" fill="#3976A5" stroke="none" stroke-width="2"/>
+<rect x="922.75" y="340" width="6.155" height="6.155" rx="0" fill="#3976A5" stroke="none" stroke-width="2"/>
+<rect x="928.875" y="340" width="6.155" height="6.155" rx="0" fill="#3976A5" stroke="none" stroke-width="2"/>
+<rect x="935" y="340" width="6.155" height="6.155" rx="0" fill="#3976A5" stroke="none" stroke-width="2"/>
+<rect x="941.125" y="340" width="6.155" height="6.155" rx="0" fill="#3976A5" stroke="none" stroke-width="2"/>
+<rect x="947.25" y="340" width="6.155" height="6.155" rx="0" fill="#3976A5" stroke="none" stroke-width="2"/>
+<rect x="910.5" y="346.125" width="6.155" height="6.155" rx="0" fill="#3976A5" stroke="none" stroke-width="2"/>
+<rect x="916.625" y="346.125" width="6.155" height="6.155" rx="0" fill="#3976A5" stroke="none" stroke-width="2"/>
+<rect x="922.75" y="346.125" width="6.155" height="6.155" rx="0" fill="#3976A5" stroke="none" stroke-width="2"/>
+<rect x="928.875" y="346.125" width="6.155" height="6.155" rx="0" fill="#3976A5" stroke="none" stroke-width="2"/>
+<rect x="935" y="346.125" width="6.155" height="6.155" rx="0" fill="#3976A5" stroke="none" stroke-width="2"/>
+<rect x="941.125" y="346.125" width="6.155" height="6.155" rx="0" fill="#3976A5" stroke="none" stroke-width="2"/>
+<rect x="904.375" y="352.25" width="6.155" height="6.155" rx="0" fill="#3976A5" stroke="none" stroke-width="2"/>
+<rect x="910.5" y="352.25" width="6.155" height="6.155" rx="0" fill="#3976A5" stroke="none" stroke-width="2"/>
+<rect x="916.625" y="352.25" width="6.155" height="6.155" rx="0" fill="#3976A5" stroke="none" stroke-width="2"/>
+<rect x="922.75" y="352.25" width="6.155" height="6.155" rx="0" fill="#3976A5" stroke="none" stroke-width="2"/>
+<rect x="928.875" y="352.25" width="6.155" height="6.155" rx="0" fill="#3976A5" stroke="none" stroke-width="2"/>
+<rect x="935" y="352.25" width="6.155" height="6.155" rx="0" fill="#3976A5" stroke="none" stroke-width="2"/>
+<rect x="904.375" y="358.375" width="6.155" height="6.155" rx="0" fill="#3976A5" stroke="none" stroke-width="2"/>
+<rect x="922.75" y="358.375" width="6.155" height="6.155" rx="0" fill="#3976A5" stroke="none" stroke-width="2"/>
+<rect x="935" y="358.375" width="6.155" height="6.155" rx="0" fill="#3976A5" stroke="none" stroke-width="2"/>
+<rect x="898.25" y="364.5" width="6.155" height="6.155" rx="0" fill="#3976A5" stroke="none" stroke-width="2"/>
+<polyline points="892.125,291 892.125,389" fill="none" stroke="#FFFFFF" stroke-width="0.71" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="886,297.125 984,297.125" fill="none" stroke="#FFFFFF" stroke-width="0.71" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="898.25,291 898.25,389" fill="none" stroke="#FFFFFF" stroke-width="0.71" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="886,303.25 984,303.25" fill="none" stroke="#FFFFFF" stroke-width="0.71" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="904.375,291 904.375,389" fill="none" stroke="#FFFFFF" stroke-width="0.71" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="886,309.375 984,309.375" fill="none" stroke="#FFFFFF" stroke-width="0.71" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="910.5,291 910.5,389" fill="none" stroke="#FFFFFF" stroke-width="0.71" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="886,315.5 984,315.5" fill="none" stroke="#FFFFFF" stroke-width="0.71" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="916.625,291 916.625,389" fill="none" stroke="#FFFFFF" stroke-width="0.71" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="886,321.625 984,321.625" fill="none" stroke="#FFFFFF" stroke-width="0.71" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="922.75,291 922.75,389" fill="none" stroke="#FFFFFF" stroke-width="0.71" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="886,327.75 984,327.75" fill="none" stroke="#FFFFFF" stroke-width="0.71" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="928.875,291 928.875,389" fill="none" stroke="#FFFFFF" stroke-width="0.71" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="886,333.875 984,333.875" fill="none" stroke="#FFFFFF" stroke-width="0.71" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="935,291 935,389" fill="none" stroke="#FFFFFF" stroke-width="0.71" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="886,340 984,340" fill="none" stroke="#FFFFFF" stroke-width="0.71" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="941.125,291 941.125,389" fill="none" stroke="#FFFFFF" stroke-width="0.71" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="886,346.125 984,346.125" fill="none" stroke="#FFFFFF" stroke-width="0.71" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="947.25,291 947.25,389" fill="none" stroke="#FFFFFF" stroke-width="0.71" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="886,352.25 984,352.25" fill="none" stroke="#FFFFFF" stroke-width="0.71" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="953.375,291 953.375,389" fill="none" stroke="#FFFFFF" stroke-width="0.71" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="886,358.375 984,358.375" fill="none" stroke="#FFFFFF" stroke-width="0.71" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="959.5,291 959.5,389" fill="none" stroke="#FFFFFF" stroke-width="0.71" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="886,364.5 984,364.5" fill="none" stroke="#FFFFFF" stroke-width="0.71" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="965.625,291 965.625,389" fill="none" stroke="#FFFFFF" stroke-width="0.71" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="886,370.625 984,370.625" fill="none" stroke="#FFFFFF" stroke-width="0.71" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="971.75,291 971.75,389" fill="none" stroke="#FFFFFF" stroke-width="0.71" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="886,376.75 984,376.75" fill="none" stroke="#FFFFFF" stroke-width="0.71" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="977.875,291 977.875,389" fill="none" stroke="#FFFFFF" stroke-width="0.71" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="886,382.875 984,382.875" fill="none" stroke="#FFFFFF" stroke-width="0.71" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<polyline id="link-030" data-role="edge" inkscape:label="Interpolate and threshold" points="1000,340 1222,340" fill="none" stroke="#135C94" stroke-width="3.25" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#head-135C94-15)"><title>Interpolate and threshold</title></polyline>
+<text id="label-031" data-role="label" x="1111" y="319.16" font-family="Liberation Sans, sans-serif" font-size="24" font-weight="400" fill="#135C94" text-anchor="middle" xml:space="preserve">Upsample ×8</text>
+<text id="label-032" data-role="label" x="1111" y="376.16" font-family="Liberation Sans, sans-serif" font-size="24" font-weight="400" fill="#135C94" text-anchor="middle" xml:space="preserve">Threshold</text>
+<g id="mask" data-role="node" inkscape:label="Illustrative mask" transform="translate(1249 280) scale(0.515)"><title>Illustrative mask</title>
+<rect x="0" y="0" width="200" height="200" rx="0" fill="#F0F5F8" stroke="#92B4CE" stroke-width="1.65"/>
+<path d="M28 155 L52 123 Q50 101 74 77 Q78 66 87 59 C85 35 100 23 121 24 Q140 24 151 43 L190 53 L150 55 L141 65 C148 82 152 101 137 116 Q121 135 102 138 L105 149 L115 153 L109 155 L99 153 L94 150 L91 139 L83 139 L85 151 L94 157 L88 159 L78 153 L75 138 L69 137 L48 155 L32 162 L39 153 Z" stroke="none" stroke-width="2" fill="#135C94" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text id="label-033" data-role="label" x="1300" y="409.84" font-family="Liberation Sans, sans-serif" font-size="26" font-weight="700" fill="#135C94" text-anchor="middle" xml:space="preserve">Mask</text>
+</svg>
