@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="256" viewBox="0 0 600 256" lang="en" role="img" aria-labelledby="title desc">
+<title id="title">T01 · Map visibility with a matrix (schematic)</title>
+<desc id="desc">Three 4 × 4 matrices show full, causal and two-token prefix visibility. Filled cells are readable. Based on Raffel et al. · JMLR 2020 · Fig. 3.</desc>
+<defs>
+<marker id="arr-155a8e" viewBox="0 0 10 10" refX="9.2" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0.5 L10,5 L0,9.5 Z" fill="#155a8e"/></marker>
+<marker id="arr-45596b" viewBox="0 0 10 10" refX="9.2" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0.5 L10,5 L0,9.5 Z" fill="#45596b"/></marker>
+<marker id="arr-9c4a12" viewBox="0 0 10 10" refX="9.2" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0.5 L10,5 L0,9.5 Z" fill="#9c4a12"/></marker>
+<marker id="arr-087267" viewBox="0 0 10 10" refX="9.2" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0.5 L10,5 L0,9.5 Z" fill="#087267"/></marker>
+</defs>
+<g font-family="Liberation Sans, Arial, sans-serif">
+<rect x="0" y="0" width="600" height="256" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<g id="visibility-masks">
+<text x="103" y="36.16" text-anchor="middle" font-size="21" font-weight="670" fill="#1b2c3d">Full</text>
+<rect x="39" y="55" width="32" height="32" rx="0" fill="#155a8e" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="71" y="55" width="32" height="32" rx="0" fill="#155a8e" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="103" y="55" width="32" height="32" rx="0" fill="#155a8e" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="135" y="55" width="32" height="32" rx="0" fill="#155a8e" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="39" y="87" width="32" height="32" rx="0" fill="#155a8e" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="71" y="87" width="32" height="32" rx="0" fill="#155a8e" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="103" y="87" width="32" height="32" rx="0" fill="#155a8e" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="135" y="87" width="32" height="32" rx="0" fill="#155a8e" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="39" y="119" width="32" height="32" rx="0" fill="#155a8e" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="71" y="119" width="32" height="32" rx="0" fill="#155a8e" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="103" y="119" width="32" height="32" rx="0" fill="#155a8e" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="135" y="119" width="32" height="32" rx="0" fill="#155a8e" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="39" y="151" width="32" height="32" rx="0" fill="#155a8e" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="71" y="151" width="32" height="32" rx="0" fill="#155a8e" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="103" y="151" width="32" height="32" rx="0" fill="#155a8e" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="135" y="151" width="32" height="32" rx="0" fill="#155a8e" stroke="#8096a8" stroke-width="1.25"/>
+<text x="299" y="36.16" text-anchor="middle" font-size="21" font-weight="670" fill="#1b2c3d">Causal</text>
+<rect x="235" y="55" width="32" height="32" rx="0" fill="#155a8e" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="267" y="55" width="32" height="32" rx="0" fill="#ffffff" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="299" y="55" width="32" height="32" rx="0" fill="#ffffff" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="331" y="55" width="32" height="32" rx="0" fill="#ffffff" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="235" y="87" width="32" height="32" rx="0" fill="#155a8e" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="267" y="87" width="32" height="32" rx="0" fill="#155a8e" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="299" y="87" width="32" height="32" rx="0" fill="#ffffff" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="331" y="87" width="32" height="32" rx="0" fill="#ffffff" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="235" y="119" width="32" height="32" rx="0" fill="#155a8e" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="267" y="119" width="32" height="32" rx="0" fill="#155a8e" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="299" y="119" width="32" height="32" rx="0" fill="#155a8e" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="331" y="119" width="32" height="32" rx="0" fill="#ffffff" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="235" y="151" width="32" height="32" rx="0" fill="#155a8e" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="267" y="151" width="32" height="32" rx="0" fill="#155a8e" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="299" y="151" width="32" height="32" rx="0" fill="#155a8e" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="331" y="151" width="32" height="32" rx="0" fill="#155a8e" stroke="#8096a8" stroke-width="1.25"/>
+<text x="495" y="36.16" text-anchor="middle" font-size="21" font-weight="670" fill="#1b2c3d">Prefix</text>
+<rect x="431" y="55" width="32" height="32" rx="0" fill="#155a8e" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="463" y="55" width="32" height="32" rx="0" fill="#155a8e" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="495" y="55" width="32" height="32" rx="0" fill="#ffffff" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="527" y="55" width="32" height="32" rx="0" fill="#ffffff" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="431" y="87" width="32" height="32" rx="0" fill="#155a8e" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="463" y="87" width="32" height="32" rx="0" fill="#155a8e" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="495" y="87" width="32" height="32" rx="0" fill="#ffffff" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="527" y="87" width="32" height="32" rx="0" fill="#ffffff" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="431" y="119" width="32" height="32" rx="0" fill="#155a8e" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="463" y="119" width="32" height="32" rx="0" fill="#155a8e" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="495" y="119" width="32" height="32" rx="0" fill="#155a8e" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="527" y="119" width="32" height="32" rx="0" fill="#ffffff" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="431" y="151" width="32" height="32" rx="0" fill="#155a8e" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="463" y="151" width="32" height="32" rx="0" fill="#155a8e" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="495" y="151" width="32" height="32" rx="0" fill="#155a8e" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="527" y="151" width="32" height="32" rx="0" fill="#155a8e" stroke="#8096a8" stroke-width="1.25"/>
+<rect x="427" y="51" width="72" height="72" rx="0" fill="none" stroke="#9c4a12" stroke-width="3"/>
+<text x="300" y="217.48" text-anchor="middle" font-size="19" font-weight="520" fill="#45596b">Rows = queries · Columns = inputs</text>
+<text x="300" y="242.8" text-anchor="middle" font-size="17" font-weight="520" fill="#45596b">Filled cells are visible. The prefix spans two tokens.</text>
+</g>
+</g></svg>

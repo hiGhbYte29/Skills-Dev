@@ -1,0 +1,3236 @@
+[
+  {
+    "id": "R03",
+    "key": "R03-fig1",
+    "file": "paper-figures/R03-RAFT-fig1.png",
+    "model": "RAFT",
+    "title": "RAFT: Recurrent All-Pairs Field Transforms for Optical Flow",
+    "author": "Teed and Deng",
+    "venue": "ECCV",
+    "year": 2020,
+    "figure": 1,
+    "page": 2,
+    "edition": "Published version",
+    "source": "https://www.ecva.net/papers/eccv_2020/papers_ECCV/papers/123470392.pdf#page=2",
+    "original_index": "https://www.ecva.net/papers/eccv_2020/papers_ECCV/papers/123470392.pdf#page=2",
+    "crop_pt": [
+      126,
+      111,
+      489,
+      237
+    ],
+    "dpi": 360,
+    "resolution": [
+      1815,
+      630
+    ],
+    "margins_px": [
+      45,
+      33,
+      52,
+      37
+    ],
+    "source_sha256": "ca08dc154876f0f297df5172b5ccd4f8db1c463842df7711fa297c9962cef6fc",
+    "png_sha256": "db8a8759979d09d7019ea60472d93f990758dfb8a55c23eeb7e304437a1265cd",
+    "style": "01",
+    "style_name": "Open layout",
+    "topic": "One frame, two roles",
+    "note": "Find the repeated first frame at lower left. Its separate path to the context encoder distinguishes the evidence used for correlation from the context used to update flow.",
+    "sketch": "gallery-r03.svg",
+    "sketch_caption": "Query fixed evidence repeatedly",
+    "tags": [
+      "optical",
+      "flow",
+      "correlation",
+      "lookup",
+      "recurrent",
+      "GRU",
+      "update",
+      "refinement",
+      "iteration"
+    ]
+  },
+  {
+    "id": "L02",
+    "key": "L02-fig3",
+    "file": "paper-figures/L02-I-JEPA-fig3.png",
+    "model": "I-JEPA",
+    "title": "Self-Supervised Learning From Images With a Joint-Embedding Predictive Architecture",
+    "author": "Assran et al.",
+    "venue": "CVPR",
+    "year": 2023,
+    "figure": 3,
+    "page": 3,
+    "edition": "arXiv 2301.08243v3",
+    "source": "https://arxiv.org/pdf/2301.08243v3#page=3",
+    "original_index": "https://openaccess.thecvf.com/content/CVPR2023/papers/Assran_Self-Supervised_Learning_From_Images_With_a_Joint-Embedding_Predictive_Architecture_CVPR_2023_paper.pdf#page=3",
+    "crop_pt": [
+      301,
+      67,
+      550,
+      305
+    ],
+    "dpi": 576,
+    "resolution": [
+      1992,
+      1904
+    ],
+    "margins_px": [
+      66,
+      65,
+      68,
+      196
+    ],
+    "source_sha256": "eddbdc093eb4d48662bcf4fbd1c6735ccd606205cc9070977ce317d68aff3941",
+    "png_sha256": "4fd0e23eaada171cf354247341bd101d54620a6373e5fa42dc51d7c90e60ef88",
+    "style": "01",
+    "style_name": "Open layout",
+    "topic": "Match patches across branches",
+    "note": "The upper path predicts from context. The lower path supplies targets. Follow each patch color to the right to see where corresponding representations are compared.",
+    "sketch": "gallery-l02.svg",
+    "sketch_caption": "Match features at target positions",
+    "tags": [
+      "JEPA",
+      "representation",
+      "feature",
+      "prediction",
+      "target",
+      "encoder",
+      "stop",
+      "gradient",
+      "EMA",
+      "masking"
+    ]
+  },
+  {
+    "id": "L01",
+    "key": "L01-fig1",
+    "file": "paper-figures/L01-MAE-fig1.png",
+    "model": "MAE",
+    "title": "Masked Autoencoders Are Scalable Vision Learners",
+    "author": "He et al.",
+    "venue": "CVPR",
+    "year": 2022,
+    "figure": 1,
+    "page": 1,
+    "edition": "arXiv 2111.06377v3",
+    "source": "https://arxiv.org/pdf/2111.06377v3#page=1",
+    "original_index": "https://openaccess.thecvf.com/content/CVPR2022/papers/He_Masked_Autoencoders_Are_Scalable_Vision_Learners_CVPR_2022_paper.pdf#page=1",
+    "crop_pt": [
+      302,
+      196,
+      551,
+      337
+    ],
+    "dpi": 576,
+    "resolution": [
+      1992,
+      1128
+    ],
+    "margins_px": [
+      76,
+      54,
+      68,
+      53
+    ],
+    "source_sha256": "1b490443925c72a2b7c770f90dd797e248729ae34a57e1abfe9ed36751c4cc5b",
+    "png_sha256": "a12ebce16ff8749845329ad6f1c934dbdf9af6b9ce769ca1d71fb8524441a280",
+    "style": "01",
+    "style_name": "Open layout",
+    "topic": "Occlusion and recovery in one photograph",
+    "note": "Visible patches become a short sequence in the center. The decoder restores spatial order on the right. The first appearance of gray tokens locates the masking operation.",
+    "sketch": "gallery-l01.svg",
+    "sketch_caption": "Score missing pixels only",
+    "tags": [
+      "masked",
+      "autoencoder",
+      "pixel",
+      "reconstruction",
+      "loss",
+      "encoder",
+      "decoder",
+      "mask",
+      "token"
+    ]
+  },
+  {
+    "id": "S04",
+    "key": "S04-fig5",
+    "file": "paper-figures/S04-HOV-SG-fig5.png",
+    "model": "HOV-SG",
+    "title": "Hierarchical Open-Vocabulary 3D Scene Graphs for Language-Grounded Robot Navigation",
+    "author": "Werby et al.",
+    "venue": "RSS",
+    "year": 2024,
+    "figure": 5,
+    "page": 5,
+    "edition": "arXiv 2403.17846v2",
+    "source": "https://arxiv.org/pdf/2403.17846v2#page=5",
+    "original_index": "https://www.roboticsproceedings.org/rss20/p077.pdf#page=3",
+    "crop_pt": [
+      306,
+      46,
+      570,
+      305
+    ],
+    "dpi": 504,
+    "resolution": [
+      1848,
+      1813
+    ],
+    "margins_px": [
+      41,
+      56,
+      49,
+      35
+    ],
+    "source_sha256": "c610749ad54c24a72dcec5c57c1621f65e2d2644f741ea399fc5006a91b32951",
+    "png_sha256": "cc64030f496f1a47b3ca6b30c35e1d1bcbccbbe7b4de50ad67a0696fea628668",
+    "style": "01",
+    "style_name": "Open layout",
+    "topic": "From a point cloud to a route across floors",
+    "note": "The top row projects floor point clouds into traversable areas. The bottom row reconnects stairs to floor plans. Keep the same floor and trajectory when illustrating navigation feedback.",
+    "sketch": "gallery-s04.svg",
+    "sketch_caption": "Separate containment from navigation",
+    "tags": [
+      "scene",
+      "graph",
+      "navigation",
+      "hierarchy",
+      "floor",
+      "room",
+      "object",
+      "reachability",
+      "stairs",
+      "spatial"
+    ]
+  },
+  {
+    "id": "F03",
+    "key": "F03-fig1",
+    "file": "paper-figures/F03-CLIP-fig1.png",
+    "model": "CLIP",
+    "title": "Learning Transferable Visual Models From Natural Language Supervision",
+    "author": "Radford et al.",
+    "venue": "ICML",
+    "year": 2021,
+    "figure": 1,
+    "page": 2,
+    "edition": "Published version",
+    "source": "https://proceedings.mlr.press/v139/radford21a/radford21a.pdf#page=2",
+    "original_index": "https://proceedings.mlr.press/v139/radford21a/radford21a.pdf#page=2",
+    "crop_pt": [
+      49,
+      63,
+      547,
+      247
+    ],
+    "dpi": 288,
+    "resolution": [
+      1992,
+      736
+    ],
+    "margins_px": [
+      33,
+      24,
+      24,
+      34
+    ],
+    "source_sha256": "2a4952960f350e50a3a4a847371b80b8aaa09ba82d1c2a8f6b30450e392a1fe4",
+    "png_sha256": "affacbbed7cd627dc51e642683f4e63e93afe5196ae96e6d08da220677eaf8b6",
+    "style": "01",
+    "style_name": "Open layout",
+    "topic": "A matrix links images and text",
+    "note": "Images occupy rows and captions occupy columns. The encoders meet at the similarity matrix. The classification example on the right reuses that layout.",
+    "sketch": "gallery-f03.svg",
+    "sketch_caption": "Score pairs across modalities",
+    "tags": [
+      "contrastive",
+      "vision",
+      "language",
+      "multimodal",
+      "similarity",
+      "matrix",
+      "diagonal",
+      "batch",
+      "dual",
+      "encoder"
+    ]
+  },
+  {
+    "id": "T04",
+    "key": "T04-fig3",
+    "file": "paper-figures/T04-SAM-2-fig3.png",
+    "model": "SAM 2",
+    "title": "SAM 2: Segment Anything in Images and Videos",
+    "author": "Ravi et al.",
+    "venue": "ICLR",
+    "year": 2025,
+    "figure": 3,
+    "page": 5,
+    "edition": "arXiv 2408.00714v2",
+    "source": "https://arxiv.org/pdf/2408.00714v2#page=5",
+    "original_index": "https://openreview.net/pdf?id=Ha6RTeWMd0#page=5",
+    "crop_pt": [
+      65,
+      42,
+      545,
+      167
+    ],
+    "dpi": 288,
+    "resolution": [
+      1920,
+      500
+    ],
+    "margins_px": [
+      27,
+      56,
+      56,
+      9
+    ],
+    "source_sha256": "664f5c4254db441569ecfe36a2a2fa91a1ecec5f4d31b3bcc5d451193efc2c0d",
+    "png_sha256": "62a3fb031fbc4f5018867ec96ae2e43fd0fda453e39a0fd9cade945fe911498b",
+    "style": "01",
+    "style_name": "Open layout",
+    "topic": "Frame order and memory retrieval",
+    "note": "Frames stack at the left and masks stay on the same scene. The memory path returns along the upper edge, clear of the current segmentation path.",
+    "sketch": "gallery-t04.svg",
+    "sketch_caption": "Read and write memory across frames",
+    "tags": [
+      "segmentation",
+      "tracking",
+      "video",
+      "memory",
+      "mask",
+      "attention",
+      "prompt",
+      "read",
+      "write",
+      "SAM2"
+    ]
+  },
+  {
+    "id": "L03",
+    "key": "L03-fig1",
+    "file": "paper-figures/L03-DETR-fig1.png",
+    "model": "DETR",
+    "title": "End-to-End Object Detection with Transformers",
+    "author": "Carion et al.",
+    "venue": "ECCV",
+    "year": 2020,
+    "figure": 1,
+    "page": 2,
+    "edition": "Published version",
+    "source": "https://www.ecva.net/papers/eccv_2020/papers_ECCV/papers/123460205.pdf#page=2",
+    "original_index": "https://www.ecva.net/papers/eccv_2020/papers_ECCV/papers/123460205.pdf#page=2",
+    "crop_pt": [
+      128,
+      112,
+      486,
+      183
+    ],
+    "dpi": 360,
+    "resolution": [
+      1790,
+      355
+    ],
+    "margins_px": [
+      36,
+      35,
+      38,
+      30
+    ],
+    "source_sha256": "cf016cbc2c80a6bc43ae0058d1824fba77630ddb7e4ac7224e6d0905a51356f8",
+    "png_sha256": "229107bd54704fd1d731ce078c437ee837c46f9937945e571d8bd9ad6420afc1",
+    "style": "01",
+    "style_name": "Open layout",
+    "topic": "Connect predictions to training targets",
+    "note": "Start at the prediction slots in the middle. Follow the dashed matches to boxes and the empty class at right. This distinguishes supervision from forward computation.",
+    "sketch": "gallery-l03.svg",
+    "sketch_caption": "Assign targets before computing loss",
+    "tags": [
+      "detection",
+      "matching",
+      "Hungarian",
+      "assignment",
+      "bipartite",
+      "queries",
+      "supervision",
+      "no-object"
+    ]
+  },
+  {
+    "id": "L02",
+    "key": "L02-fig4",
+    "file": "paper-figures/L02-I-JEPA-fig4.png",
+    "model": "I-JEPA",
+    "title": "Self-Supervised Learning From Images With a Joint-Embedding Predictive Architecture",
+    "author": "Assran et al.",
+    "venue": "CVPR",
+    "year": 2023,
+    "figure": 4,
+    "page": 4,
+    "edition": "arXiv 2301.08243v3",
+    "source": "https://arxiv.org/pdf/2301.08243v3#page=4",
+    "original_index": "https://openaccess.thecvf.com/content/CVPR2023/papers/Assran_Self-Supervised_Learning_From_Images_With_a_Joint-Embedding_Predictive_Architecture_CVPR_2023_paper.pdf#page=3",
+    "crop_pt": [
+      44,
+      66,
+      293,
+      246
+    ],
+    "dpi": 576,
+    "resolution": [
+      1992,
+      1440
+    ],
+    "margins_px": [
+      49,
+      66,
+      54,
+      51
+    ],
+    "source_sha256": "eddbdc093eb4d48662bcf4fbd1c6735ccd606205cc9070977ce317d68aff3941",
+    "png_sha256": "44f6e36862bf13af3e3fa87b59999b4b50848a2133ffd09dc8d9a1b67a54e544",
+    "style": "01",
+    "style_name": "Open layout",
+    "topic": "Context and targets on the same coordinates",
+    "note": "Each row keeps one source image. Context and target blocks use a shared coordinate frame, making the region selection easy to compare.",
+    "sketch": "gallery-l02.svg",
+    "sketch_caption": "Match features at target positions",
+    "tags": [
+      "JEPA",
+      "representation",
+      "feature",
+      "prediction",
+      "target",
+      "encoder",
+      "stop",
+      "gradient",
+      "EMA",
+      "masking"
+    ]
+  },
+  {
+    "id": "T02",
+    "key": "T02-fig1",
+    "file": "paper-figures/T02-SlowFast-fig1.png",
+    "model": "SlowFast",
+    "title": "SlowFast Networks for Video Recognition",
+    "author": "Feichtenhofer et al.",
+    "venue": "ICCV",
+    "year": 2019,
+    "figure": 1,
+    "page": 1,
+    "edition": "arXiv 1812.03982v3",
+    "source": "https://arxiv.org/pdf/1812.03982v3#page=1",
+    "original_index": "https://openaccess.thecvf.com/content_ICCV_2019/papers/Feichtenhofer_SlowFast_Networks_for_Video_Recognition_ICCV_2019_paper.pdf#page=1",
+    "crop_pt": [
+      305,
+      211,
+      548,
+      334
+    ],
+    "dpi": 576,
+    "resolution": [
+      1944,
+      984
+    ],
+    "margins_px": [
+      53,
+      60,
+      51,
+      21
+    ],
+    "source_sha256": "0061172db85174526c75b8f4812c039fbedeba142effa18efd8a2930a9a3e905",
+    "png_sha256": "cb03e89513b90623c1ad6dd88f5a0c37cc906245bd000c29d1ba207c96735dec",
+    "style": "02",
+    "style_name": "Layered architecture",
+    "topic": "Sampling rate and feature width",
+    "note": "Frame counts on the left express temporal sampling. Feature volumes on the right express channel capacity. Each lateral connection has a specific endpoint.",
+    "sketch": "gallery-t02.svg",
+    "sketch_caption": "Sample one clip at two rates",
+    "tags": [
+      "video",
+      "sampling",
+      "rate",
+      "temporal",
+      "lateral",
+      "fusion",
+      "motion",
+      "classification"
+    ]
+  },
+  {
+    "id": "S03",
+    "key": "S03-fig2",
+    "file": "paper-figures/S03-PointNet-Plus-Plus-fig2.png",
+    "model": "PointNet++",
+    "title": "PointNet++: Deep Hierarchical Feature Learning on Point Sets in a Metric Space",
+    "author": "Qi et al.",
+    "venue": "NeurIPS",
+    "year": 2017,
+    "figure": 2,
+    "page": 3,
+    "edition": "Published version",
+    "source": "https://papers.nips.cc/paper/2017/file/d8bf84be3800d12f74d8b05e9b89836f-Paper.pdf#page=3",
+    "original_index": "https://papers.nips.cc/paper/2017/file/d8bf84be3800d12f74d8b05e9b89836f-Paper.pdf#page=3",
+    "crop_pt": [
+      121,
+      65,
+      492,
+      225
+    ],
+    "dpi": 360,
+    "resolution": [
+      1855,
+      800
+    ],
+    "margins_px": [
+      42,
+      35,
+      40,
+      30
+    ],
+    "source_sha256": "648c8a3951b89d3b27a7a5a85cacdee89673ec919da3d4aa2cbcebd03da0d811",
+    "png_sha256": "52649b3e0f1318b7f046cb537eb8b70dd89f713a5d09758306f8f8014f6e467f",
+    "style": "02",
+    "style_name": "Layered architecture",
+    "topic": "Abstraction and propagation in point sets",
+    "note": "Points, neighborhoods and colors distinguish abstraction levels. The upper branch interpolates features back to points. The lower branch produces a classification.",
+    "sketch": "gallery-s03.svg",
+    "sketch_caption": "Aggregate point neighborhoods",
+    "tags": [
+      "point",
+      "cloud",
+      "3D",
+      "set",
+      "abstraction",
+      "sampling",
+      "grouping",
+      "radius",
+      "local",
+      "pooling"
+    ]
+  },
+  {
+    "id": "S02",
+    "key": "S02-fig1",
+    "file": "paper-figures/S02-Swin-fig1.png",
+    "model": "Swin Transformer",
+    "title": "Swin Transformer: Hierarchical Vision Transformer Using Shifted Windows",
+    "author": "Liu et al.",
+    "venue": "ICCV",
+    "year": 2021,
+    "figure": 1,
+    "page": 1,
+    "edition": "arXiv 2103.14030v2",
+    "source": "https://arxiv.org/pdf/2103.14030v2#page=1",
+    "original_index": "https://openaccess.thecvf.com/content/ICCV2021/papers/Liu_Swin_Transformer_Hierarchical_Vision_Transformer_Using_Shifted_Windows_ICCV_2021_paper.pdf#page=1",
+    "crop_pt": [
+      301,
+      226,
+      548,
+      368
+    ],
+    "dpi": 576,
+    "resolution": [
+      1976,
+      1136
+    ],
+    "margins_px": [
+      65,
+      50,
+      66,
+      34
+    ],
+    "source_sha256": "dfdc7631fe2a35bb5892080b9c0eeadc4432d55cf1856f84bc88802efa877a7c",
+    "png_sha256": "83c0724a4d4ba6816722bac25dc2b5a8ab88d1b6eec04a1cc57422988d9e4985",
+    "style": "02",
+    "style_name": "Layered architecture",
+    "topic": "Hierarchical and fixed-scale features",
+    "note": "The two models share a vertical reference. Follow the changes of spatial scale in panel 1(a) and compare them with the fixed-scale sequence on the right.",
+    "sketch": "gallery-s02.svg",
+    "sketch_caption": "Separate window shifts from scale changes",
+    "tags": [
+      "vision",
+      "transformer",
+      "patch",
+      "merging",
+      "window",
+      "shift",
+      "hierarchy",
+      "attention",
+      "resolution"
+    ]
+  },
+  {
+    "id": "S01",
+    "key": "S01-fig3",
+    "file": "paper-figures/S01-FPN-fig3.png",
+    "model": "FPN",
+    "title": "Feature Pyramid Networks for Object Detection",
+    "author": "Lin et al.",
+    "venue": "CVPR",
+    "year": 2017,
+    "figure": 3,
+    "page": 3,
+    "edition": "arXiv 1612.03144v2",
+    "source": "https://arxiv.org/pdf/1612.03144v2#page=3",
+    "original_index": "https://openaccess.thecvf.com/content_cvpr_2017/papers/Lin_Feature_Pyramid_Networks_CVPR_2017_paper.pdf#page=3",
+    "crop_pt": [
+      347,
+      65,
+      508,
+      198
+    ],
+    "dpi": 792,
+    "resolution": [
+      1771,
+      1463
+    ],
+    "margins_px": [
+      100,
+      77,
+      111,
+      28
+    ],
+    "source_sha256": "3a33e7ad38c17037624defde57f380f49dee918c1c14abd5dbcad032bae91428",
+    "png_sha256": "ee6153379ee09089c2fdd6b0374c6b53ab5b8e1e3645600852a97d73e761f3f3",
+    "style": "02",
+    "style_name": "Layered architecture",
+    "topic": "Magnify a cross-scale connection",
+    "note": "The upper drawing locates one join in the pyramid. The lower detail preserves the port directions as it expands upsampling, projection and addition.",
+    "sketch": "gallery-s01.svg",
+    "sketch_caption": "Align coarse and fine features",
+    "tags": [
+      "pyramid",
+      "CNN",
+      "lateral",
+      "top-down",
+      "multiscale",
+      "resolution",
+      "upsample",
+      "projection"
+    ]
+  },
+  {
+    "id": "S02",
+    "key": "S02-fig2",
+    "file": "paper-figures/S02-Swin-fig2.png",
+    "model": "Swin Transformer",
+    "title": "Swin Transformer: Hierarchical Vision Transformer Using Shifted Windows",
+    "author": "Liu et al.",
+    "venue": "ICCV",
+    "year": 2021,
+    "figure": 2,
+    "page": 2,
+    "edition": "arXiv 2103.14030v2",
+    "source": "https://arxiv.org/pdf/2103.14030v2#page=2",
+    "original_index": "https://openaccess.thecvf.com/content/ICCV2021/papers/Liu_Swin_Transformer_Hierarchical_Vision_Transformer_Using_Shifted_Windows_ICCV_2021_paper.pdf#page=1",
+    "crop_pt": [
+      302,
+      68,
+      550,
+      166
+    ],
+    "dpi": 576,
+    "resolution": [
+      1984,
+      784
+    ],
+    "margins_px": [
+      57,
+      69,
+      72,
+      24
+    ],
+    "source_sha256": "dfdc7631fe2a35bb5892080b9c0eeadc4432d55cf1856f84bc88802efa877a7c",
+    "png_sha256": "1a75d0ece9d8bbabd7305ed63fc4f6f5a01c0f09b37f6beb7d6d8ce6918d271e",
+    "style": "02",
+    "style_name": "Layered architecture",
+    "topic": "Move the windows over a fixed image",
+    "note": "Both layers use the same background. Fine cells denote patches. Heavier boundaries reveal how shifting the windows changes the groups.",
+    "sketch": "gallery-s02.svg",
+    "sketch_caption": "Separate window shifts from scale changes",
+    "tags": [
+      "vision",
+      "transformer",
+      "patch",
+      "merging",
+      "window",
+      "shift",
+      "hierarchy",
+      "attention",
+      "resolution"
+    ]
+  },
+  {
+    "id": "F04",
+    "key": "F04-fig2",
+    "file": "paper-figures/F04-Transformer-fig2.png",
+    "model": "Transformer",
+    "title": "Attention Is All You Need",
+    "author": "Vaswani et al.",
+    "venue": "NeurIPS",
+    "year": 2017,
+    "figure": 2,
+    "page": 4,
+    "edition": "Published version",
+    "source": "https://papers.nips.cc/paper_files/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf#page=4",
+    "original_index": "https://papers.nips.cc/paper_files/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf#page=3",
+    "crop_pt": [
+      135,
+      64,
+      476,
+      247
+    ],
+    "dpi": 432,
+    "resolution": [
+      2046,
+      1098
+    ],
+    "margins_px": [
+      78,
+      47,
+      59,
+      55
+    ],
+    "source_sha256": "d87d482d5ae7960e2e43d7dd6d21377e60e73e8fce1bf2a01aff7aca8a08c537",
+    "png_sha256": "d8ea7b9d442c895c6ce00016c1e9b535222e1b7a3e2920a8a38466afefb46a55",
+    "style": "02",
+    "style_name": "Layered architecture",
+    "topic": "From one attention head to many",
+    "note": "The left drawing expands scaled dot-product attention. The right repeats and combines it. Check the Q, K and V ports in both drawings.",
+    "sketch": "gallery-f04.svg",
+    "sketch_caption": "Trace the sources of cross-attention",
+    "tags": [
+      "encoder",
+      "decoder",
+      "QKV",
+      "attention",
+      "translation",
+      "causal",
+      "queries",
+      "keys",
+      "values"
+    ]
+  },
+  {
+    "id": "F01",
+    "key": "F01-fig2",
+    "file": "paper-figures/F01-Inception-fig2.png",
+    "model": "Inception",
+    "title": "Going Deeper With Convolutions",
+    "author": "Szegedy et al.",
+    "venue": "CVPR",
+    "year": 2015,
+    "figure": 2,
+    "page": 5,
+    "edition": "arXiv 1409.4842v1",
+    "source": "https://arxiv.org/pdf/1409.4842v1#page=5",
+    "original_index": "https://openaccess.thecvf.com/content_cvpr_2015/papers/Szegedy_Going_Deeper_With_2015_CVPR_paper.pdf#page=4",
+    "crop_pt": [
+      105,
+      81,
+      504,
+      203
+    ],
+    "dpi": 360,
+    "resolution": [
+      1995,
+      610
+    ],
+    "margins_px": [
+      47,
+      38,
+      45,
+      37
+    ],
+    "source_sha256": "ba83bd105ffa669ccb2aa240d3176b8cb1c98355257ddee8e64aa486d5ade92a",
+    "png_sha256": "adfc8e97d8945e62af4e7ff8cea4c26a26e5b57c8bce0395a6491869f87c77e1",
+    "style": "02",
+    "style_name": "Layered architecture",
+    "topic": "Branches before and after reduction",
+    "note": "The two versions retain the same split and concatenation. In panel 2(b), compare where the 1 × 1 convolutions fall relative to pooling and larger kernels.",
+    "sketch": "gallery-f01.svg",
+    "sketch_caption": "Concatenate channels",
+    "tags": [
+      "GoogLeNet",
+      "CNN",
+      "multiscale",
+      "convolution",
+      "reduction",
+      "pooling",
+      "concatenation",
+      "concat"
+    ]
+  },
+  {
+    "id": "S04",
+    "key": "S04-fig2",
+    "file": "paper-figures/S04-HOV-SG-fig2.png",
+    "model": "HOV-SG",
+    "title": "Hierarchical Open-Vocabulary 3D Scene Graphs for Language-Grounded Robot Navigation",
+    "author": "Werby et al.",
+    "venue": "RSS",
+    "year": 2024,
+    "figure": 2,
+    "page": 3,
+    "edition": "arXiv 2403.17846v2",
+    "source": "https://arxiv.org/pdf/2403.17846v2#page=3",
+    "original_index": "https://www.roboticsproceedings.org/rss20/p077.pdf#page=3",
+    "crop_pt": [
+      42,
+      49,
+      570,
+      179
+    ],
+    "dpi": 288,
+    "resolution": [
+      2112,
+      520
+    ],
+    "margins_px": [
+      28,
+      27,
+      28,
+      12
+    ],
+    "source_sha256": "c610749ad54c24a72dcec5c57c1621f65e2d2644f741ea399fc5006a91b32951",
+    "png_sha256": "29657645d255bcea33eb3e1432e7ebe30b3a0c084142416a364c63bdc17872ba",
+    "style": "03",
+    "style_name": "Workflow panels",
+    "topic": "Divide stages by spatial representation",
+    "note": "Read from observations to 3D segmentation to the hierarchical scene graph. Panels retain masks, point clouds and objects so each stage has a visible output.",
+    "sketch": "gallery-s04.svg",
+    "sketch_caption": "Separate containment from navigation",
+    "tags": [
+      "scene",
+      "graph",
+      "navigation",
+      "hierarchy",
+      "floor",
+      "room",
+      "object",
+      "reachability",
+      "stairs",
+      "spatial"
+    ]
+  },
+  {
+    "id": "R02",
+    "key": "R02-fig1",
+    "file": "paper-figures/R02-Active-Neural-SLAM-fig1.png",
+    "model": "Active Neural SLAM",
+    "title": "Learning to Explore Using Active Neural SLAM",
+    "author": "Chaplot et al.",
+    "venue": "ICLR",
+    "year": 2020,
+    "figure": 1,
+    "page": 4,
+    "edition": "arXiv 2004.05155v1",
+    "source": "https://arxiv.org/pdf/2004.05155v1#page=4",
+    "original_index": "https://openreview.net/pdf?id=HklXn1BKDH#page=4",
+    "crop_pt": [
+      102,
+      74,
+      509,
+      193
+    ],
+    "dpi": 360,
+    "resolution": [
+      2035,
+      595
+    ],
+    "margins_px": [
+      34,
+      40,
+      41,
+      15
+    ],
+    "source_sha256": "683dd9dbb8d9e168c00572c1f1c99eaa601fbe4a2d7a0918ba1f9cac575e365c",
+    "png_sha256": "3676e82840d30d6412164063a1f8087e9d3cd74188c86d9d97352d2e9d651b37",
+    "style": "03",
+    "style_name": "Workflow panels",
+    "topic": "Separate a global goal from a local action",
+    "note": "Map, pose, candidate goals and actions appear on the paths carrying them. The lower path returns an action to the environment while the upper policy sets the long-term goal.",
+    "sketch": "gallery-r02.svg",
+    "sketch_caption": "Close the loop from map to action",
+    "tags": [
+      "navigation",
+      "SLAM",
+      "planning",
+      "mapping",
+      "pose",
+      "policy",
+      "exploration",
+      "control",
+      "robot"
+    ]
+  },
+  {
+    "id": "R02",
+    "key": "R02-fig2",
+    "file": "paper-figures/R02-Active-Neural-SLAM-fig2.png",
+    "model": "Active Neural SLAM",
+    "title": "Learning to Explore Using Active Neural SLAM",
+    "author": "Chaplot et al.",
+    "venue": "ICLR",
+    "year": 2020,
+    "figure": 2,
+    "page": 5,
+    "edition": "arXiv 2004.05155v1",
+    "source": "https://arxiv.org/pdf/2004.05155v1#page=5",
+    "original_index": "https://openreview.net/pdf?id=HklXn1BKDH#page=4",
+    "crop_pt": [
+      101,
+      60,
+      511,
+      255
+    ],
+    "dpi": 360,
+    "resolution": [
+      2050,
+      975
+    ],
+    "margins_px": [
+      36,
+      35,
+      35,
+      18
+    ],
+    "source_sha256": "683dd9dbb8d9e168c00572c1f1c99eaa601fbe4a2d7a0918ba1f9cac575e365c",
+    "png_sha256": "47682a93c3899b39dcfedc7fe4490c3b8000679057edad8ecab1656bc8dc24b6",
+    "style": "03",
+    "style_name": "Workflow panels",
+    "topic": "Expand the mapping module",
+    "note": "The two input paths refer to different times. Follow the pose and map estimates to find what passes to the next step.",
+    "sketch": "gallery-r02.svg",
+    "sketch_caption": "Close the loop from map to action",
+    "tags": [
+      "navigation",
+      "SLAM",
+      "planning",
+      "mapping",
+      "pose",
+      "policy",
+      "exploration",
+      "control",
+      "robot"
+    ]
+  },
+  {
+    "id": "L04",
+    "key": "L04-fig1",
+    "file": "paper-figures/L04-BERT-fig1.png",
+    "model": "BERT",
+    "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+    "author": "Devlin et al.",
+    "venue": "NAACL-HLT",
+    "year": 2019,
+    "figure": 1,
+    "page": 3,
+    "edition": "Published version",
+    "source": "https://aclanthology.org/N19-1423.pdf#page=3",
+    "original_index": "https://aclanthology.org/N19-1423.pdf#page=3",
+    "crop_pt": [
+      65,
+      57,
+      531,
+      249
+    ],
+    "dpi": 288,
+    "resolution": [
+      1864,
+      768
+    ],
+    "margins_px": [
+      46,
+      28,
+      38,
+      31
+    ],
+    "source_sha256": "987545ffb087f1ece898142c403a516baeabeb70ce19089397fac6f7db12c3d4",
+    "png_sha256": "69da1d628df09bec0d1434d897c806dfac9560cf9983c49066d658c3caf32f5c",
+    "style": "03",
+    "style_name": "Workflow panels",
+    "topic": "Pretraining beside fine-tuning",
+    "note": "The stages use the same encoder silhouette and input height. Compare the output heads and trace the direction of weight transfer.",
+    "sketch": "gallery-l04.svg",
+    "sketch_caption": "Separate pretraining and fine-tuning",
+    "tags": [
+      "MLM",
+      "NSP",
+      "pretraining",
+      "fine-tuning",
+      "transfer",
+      "initialization",
+      "QA",
+      "masked",
+      "language",
+      "model"
+    ],
+    "reuse": {
+      "authors": [
+        "Jacob Devlin",
+        "Ming-Wei Chang",
+        "Kenton Lee",
+        "Kristina Toutanova"
+      ],
+      "notice": "© 2019 Association for Computational Linguistics",
+      "record": "https://aclanthology.org/N19-1423/",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_evidence": "https://aclanthology.org/faq/copyright/",
+      "changes": "Cropped the figure from the cited PDF, omitted the surrounding text and caption, and rendered it as a PNG. The artwork is unchanged."
+    }
+  },
+  {
+    "id": "R01",
+    "key": "R01-fig1",
+    "file": "paper-figures/R01-ReAct-fig1.png",
+    "model": "ReAct",
+    "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+    "author": "Yao et al.",
+    "venue": "ICLR",
+    "year": 2023,
+    "figure": 1,
+    "page": 2,
+    "edition": "arXiv 2210.03629v3",
+    "source": "https://arxiv.org/pdf/2210.03629v3#page=2",
+    "original_index": "https://openreview.net/pdf?id=WE_vluYUL-X#page=2",
+    "crop_pt": [
+      106,
+      78,
+      505,
+      409
+    ],
+    "dpi": 360,
+    "resolution": [
+      1995,
+      1655
+    ],
+    "margins_px": [
+      31,
+      30,
+      30,
+      35
+    ],
+    "source_sha256": "f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+    "png_sha256": "079a1dcb52feb908cc8f92249f44b801acf3b9bc082f432cc6684a5c5437038e",
+    "style": "03",
+    "style_name": "Workflow panels",
+    "topic": "Align actions with observations",
+    "note": "Several trajectories address one task. Short verbs and local emphasis isolate the decisions without putting every sentence in the overview.",
+    "sketch": "gallery-r01.svg",
+    "sketch_caption": "Feed a tool response into the next decision",
+    "tags": [
+      "agent",
+      "reasoning",
+      "acting",
+      "tools",
+      "environment",
+      "observation",
+      "feedback",
+      "trajectory",
+      "retry"
+    ]
+  },
+  {
+    "id": "F04",
+    "key": "F04-fig1",
+    "file": "paper-figures/F04-Transformer-fig1.png",
+    "model": "Transformer",
+    "title": "Attention Is All You Need",
+    "author": "Vaswani et al.",
+    "venue": "NeurIPS",
+    "year": 2017,
+    "figure": 1,
+    "page": 3,
+    "edition": "Published version",
+    "source": "https://papers.nips.cc/paper_files/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf#page=3",
+    "original_index": "https://papers.nips.cc/paper_files/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf#page=3",
+    "crop_pt": [
+      185,
+      65,
+      420,
+      399
+    ],
+    "dpi": 432,
+    "resolution": [
+      1410,
+      2004
+    ],
+    "margins_px": [
+      73,
+      49,
+      30,
+      32
+    ],
+    "source_sha256": "d87d482d5ae7960e2e43d7dd6d21377e60e73e8fce1bf2a01aff7aca8a08c537",
+    "png_sha256": "ab2c48590ab36b9fd562931f809ef256cc2ec19f6140243c51a0e13b227af99c",
+    "style": "03",
+    "style_name": "Workflow panels",
+    "topic": "Repeated encoder and decoder layers",
+    "note": "Each stack encloses a repeated layer. Encoder representations enter decoder cross-attention while residual paths stay beside the sublayers they skip.",
+    "sketch": "gallery-f04.svg",
+    "sketch_caption": "Trace the sources of cross-attention",
+    "tags": [
+      "encoder",
+      "decoder",
+      "QKV",
+      "attention",
+      "translation",
+      "causal",
+      "queries",
+      "keys",
+      "values"
+    ]
+  },
+  {
+    "id": "R04",
+    "key": "R04-fig1",
+    "file": "paper-figures/R04-MuZero-fig1.png",
+    "model": "MuZero",
+    "title": "Mastering Atari, Go, chess and shogi by planning with a learned model",
+    "author": "Schrittwieser et al.",
+    "venue": "Nature",
+    "year": 2020,
+    "figure": 1,
+    "page": 3,
+    "edition": "arXiv 1911.08265v2",
+    "source": "https://arxiv.org/pdf/1911.08265v2#page=3",
+    "original_index": "https://arxiv.org/pdf/1911.08265#page=3",
+    "crop_pt": [
+      75,
+      76,
+      536,
+      293
+    ],
+    "dpi": 288,
+    "resolution": [
+      1844,
+      868
+    ],
+    "margins_px": [
+      80,
+      55,
+      69,
+      63
+    ],
+    "source_sha256": "25588ee1d48690b33359a08a42fadfe86335aefefeee241d465b8bbd5eaa445c",
+    "png_sha256": "1322043640b20a424b3154db767871bcf8e042d0856642218f353feb5c91295b",
+    "style": "03",
+    "style_name": "Workflow panels",
+    "topic": "Search, action and learning",
+    "note": "A search tree occupies the left. Interaction and training appear separately on the right. The schematic focuses on A and B. The local crop includes panel C as well.",
+    "sketch": "gallery-r04.svg",
+    "sketch_caption": "Distinguish simulation from execution",
+    "tags": [
+      "tree",
+      "search",
+      "planning",
+      "MCTS",
+      "reinforcement",
+      "learning",
+      "rollout",
+      "action",
+      "reward",
+      "environment"
+    ]
+  },
+  {
+    "id": "F02",
+    "key": "F02-fig2",
+    "file": "paper-figures/F02-ResNet-fig2.png",
+    "model": "ResNet",
+    "title": "Deep Residual Learning for Image Recognition",
+    "author": "He et al.",
+    "venue": "CVPR",
+    "year": 2016,
+    "figure": 2,
+    "page": 2,
+    "edition": "arXiv 1512.03385v1",
+    "source": "https://arxiv.org/pdf/1512.03385v1#page=2",
+    "original_index": "https://openaccess.thecvf.com/content_cvpr_2016/papers/He_Deep_Residual_Learning_CVPR_2016_paper.pdf#page=2",
+    "crop_pt": [
+      90,
+      72,
+      245,
+      157
+    ],
+    "dpi": 792,
+    "resolution": [
+      1705,
+      935
+    ],
+    "margins_px": [
+      93,
+      93,
+      149,
+      29
+    ],
+    "source_sha256": "1e0651b6810ecba34a3dbc5b5b0209226f889004607c1f203540a48d64e5a93a",
+    "png_sha256": "6e5b138be115ba495b6489be9cb5a01999b06d058318b564f7590da3c892cc81",
+    "style": "04",
+    "style_name": "Monochrome line art",
+    "topic": "Two paths meet at addition",
+    "note": "Trace the identity shortcut around the two weight layers into the plus sign. Line direction, endpoints and the operator convey the residual connection.",
+    "sketch": "gallery-f02.svg",
+    "sketch_caption": "Add a residual path",
+    "tags": [
+      "CNN",
+      "residual",
+      "skip",
+      "shortcut",
+      "identity",
+      "addition",
+      "projection",
+      "ReLU"
+    ]
+  },
+  {
+    "id": "T01",
+    "key": "T01-fig3",
+    "file": "paper-figures/T01-T5-fig3.png",
+    "model": "T5",
+    "title": "Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer",
+    "author": "Raffel et al.",
+    "venue": "JMLR",
+    "year": 2020,
+    "figure": 3,
+    "page": 15,
+    "edition": "Published version",
+    "source": "https://jmlr.org/papers/volume21/20-074/20-074.pdf#page=15",
+    "original_index": "https://jmlr.org/papers/volume21/20-074/20-074.pdf#page=15",
+    "crop_pt": [
+      127,
+      86,
+      485,
+      225
+    ],
+    "dpi": 360,
+    "resolution": [
+      1790,
+      695
+    ],
+    "margins_px": [
+      51,
+      40,
+      53,
+      38
+    ],
+    "source_sha256": "66cf9f77e46691853703eb6982dea337a53361d509fb99be719b5410c5467e41",
+    "png_sha256": "1042911b6454637e379ff356dc2411e62ea5556b5b9bf58f54cdb2b67d5dd5b4",
+    "style": "04",
+    "style_name": "Monochrome line art",
+    "topic": "Three visibility patterns on shared axes",
+    "note": "Rows represent output positions and columns represent inputs. Fixed coordinates and a single black-and-white convention make it possible to compare causal and prefix masks cell by cell.",
+    "sketch": "gallery-t01.svg",
+    "sketch_caption": "Map visibility with a matrix",
+    "tags": [
+      "attention",
+      "mask",
+      "prefix",
+      "causal",
+      "bidirectional",
+      "visibility",
+      "language",
+      "model",
+      "autoregressive"
+    ],
+    "reuse": {
+      "authors": [
+        "Colin Raffel",
+        "Noam Shazeer",
+        "Adam Roberts",
+        "Katherine Lee",
+        "Sharan Narang",
+        "Michael Matena",
+        "Yanqi Zhou",
+        "Wei Li",
+        "Peter J. Liu"
+      ],
+      "notice": "© 2020 Colin Raffel et al. · JMLR 21(140), 1–67",
+      "record": "https://jmlr.org/papers/v21/20-074.html",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_evidence": "https://jmlr.org/papers/volume21/20-074/20-074.pdf#page=1",
+      "changes": "Cropped the figure from the cited PDF, omitted the surrounding text and caption, and rendered it as a PNG. The artwork is unchanged."
+    }
+  },
+  {
+    "id": "T03",
+    "key": "T03-fig2",
+    "file": "paper-figures/T03-DDPM-fig2.png",
+    "model": "DDPM",
+    "title": "Denoising Diffusion Probabilistic Models",
+    "author": "Ho et al.",
+    "venue": "NeurIPS",
+    "year": 2020,
+    "figure": 2,
+    "page": 2,
+    "edition": "Published version",
+    "source": "https://papers.nips.cc/paper_files/paper/2020/file/4c5bcfec8584af0d967f1ab10179ca4b-Paper.pdf#page=2",
+    "original_index": "https://papers.nips.cc/paper_files/paper/2020/file/4c5bcfec8584af0d967f1ab10179ca4b-Paper.pdf#page=2",
+    "crop_pt": [
+      150,
+      65,
+      464,
+      120
+    ],
+    "dpi": 432,
+    "resolution": [
+      1884,
+      330
+    ],
+    "margins_px": [
+      46,
+      42,
+      58,
+      29
+    ],
+    "source_sha256": "cb471d4c0063cad56f8d74b6a72fa7dad1677f8423a0a81349487a63bb58d3de",
+    "png_sha256": "3aa4e2f8da642a6689b9337251c58df2a28d708004e3faee4cdd55f96a8ece6a",
+    "style": "04",
+    "style_name": "Monochrome line art",
+    "topic": "Opposing processes on one chain",
+    "note": "The solid and dashed arrows above and below the states point in different directions. A few colored samples underneath illustrate the states.",
+    "sketch": "gallery-t03.svg",
+    "sketch_caption": "Separate noising and sampling",
+    "tags": [
+      "diffusion",
+      "denoising",
+      "noise",
+      "generation",
+      "reverse",
+      "sampling",
+      "timestep",
+      "video"
+    ]
+  },
+  {
+    "id": "O01",
+    "key": "O01-fig1",
+    "file": "open-figures/O01-fig1-LLaVA.png",
+    "model": "LLaVA",
+    "title": "Visual Instruction Tuning",
+    "author": "Liu et al.",
+    "venue": "arXiv",
+    "year": 2023,
+    "page": 4,
+    "figure": 1,
+    "crop_pt": [
+      151.0,
+      283.5,
+      459.0,
+      381.0
+    ],
+    "dpi": 504,
+    "resolution": [
+      2156,
+      683
+    ],
+    "margins_px": [
+      100,
+      10,
+      138,
+      25
+    ],
+    "edition": "arXiv 2304.08485v2",
+    "source": "https://arxiv.org/pdf/2304.08485v2#page=4",
+    "original_index": "https://arxiv.org/abs/2304.08485v2",
+    "source_sha256": "dc8bace378a282ea78caa9b5959306202fbfa3b8cedaf8a66541a9af18f4d3bf",
+    "png_sha256": "6fd934258e96e5a7f6b7ef4f307620683c131acbc2a1c89a2aaf4bae7ede011c",
+    "style": "01",
+    "style_name": "Open layout",
+    "topic": "Images and instructions enter one language model",
+    "note": "Read upward from the image. Visual encoding and projection produce tokens that join the instruction tokens. Distinct shapes identify the image input and language response.",
+    "tags": [
+      "VLM",
+      "multimodal",
+      "visual",
+      "projection",
+      "instruction",
+      "image",
+      "text"
+    ],
+    "reuse": {
+      "authors": [
+        "Haotian Liu",
+        "Chunyuan Li",
+        "Qingyang Wu",
+        "Yong Jae Lee"
+      ],
+      "notice": "arXiv:2304.08485v2 · 2023",
+      "record": "https://arxiv.org/abs/2304.08485v2",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_evidence": "https://arxiv.org/abs/2304.08485v2",
+      "changes": "Cropped the figure from the cited PDF, omitted the surrounding text and caption, and rendered it as a PNG. The artwork is unchanged."
+    }
+  },
+  {
+    "id": "O02",
+    "key": "O02-fig3",
+    "file": "open-figures/O02-fig3-Pointer-Generator.png",
+    "model": "Pointer-Generator",
+    "title": "Get To The Point: Summarization with Pointer-Generator Networks",
+    "author": "See et al.",
+    "venue": "ACL",
+    "year": 2017,
+    "page": 3,
+    "figure": 3,
+    "crop_pt": [
+      70.0,
+      49.0,
+      528.0,
+      294.0
+    ],
+    "dpi": 360,
+    "resolution": [
+      2290,
+      1225
+    ],
+    "margins_px": [
+      139,
+      69,
+      131,
+      42
+    ],
+    "edition": "ACL Anthology",
+    "source": "https://aclanthology.org/P17-1099.pdf#page=3",
+    "original_index": "https://aclanthology.org/P17-1099/",
+    "source_sha256": "499a1f95e7f291821233351fc6fd1beecce55dbb2cae05bcf7386ab6df6aef89",
+    "png_sha256": "7d12d18659ce8f2fa446bf375a0c8647744ed460bce46301e4077b7b239ae22b",
+    "style": "01",
+    "style_name": "Open layout",
+    "topic": "Generate a word or copy it",
+    "note": "Follow the green distribution for generation and the blue links back to source words. Both sets of probabilities contribute to a single distribution at the top.",
+    "tags": [
+      "summarization",
+      "copy",
+      "attention",
+      "pointer",
+      "language"
+    ],
+    "reuse": {
+      "authors": [
+        "Abigail See",
+        "Peter J. Liu",
+        "Christopher D. Manning"
+      ],
+      "notice": "© 2017 Association for Computational Linguistics",
+      "record": "https://aclanthology.org/P17-1099/",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_evidence": "https://aclanthology.org/faq/copyright/",
+      "changes": "Cropped the figure from the cited PDF, omitted the surrounding text and caption, and rendered it as a PNG. The artwork is unchanged."
+    }
+  },
+  {
+    "id": "O03",
+    "key": "O03-fig2",
+    "file": "open-figures/O03-fig2-BART.png",
+    "model": "BART",
+    "title": "BART: Denoising Sequence-to-Sequence Pre-training for Natural Language Generation, Translation, and Comprehension",
+    "author": "Lewis et al.",
+    "venue": "ACL",
+    "year": 2020,
+    "page": 3,
+    "figure": 2,
+    "crop_pt": [
+      72.0,
+      45.0,
+      525.0,
+      155.0
+    ],
+    "dpi": 360,
+    "resolution": [
+      2265,
+      550
+    ],
+    "margins_px": [
+      349,
+      90,
+      352,
+      50
+    ],
+    "edition": "ACL Anthology",
+    "source": "https://aclanthology.org/2020.acl-main.703.pdf#page=3",
+    "original_index": "https://aclanthology.org/2020.acl-main.703/",
+    "source_sha256": "3562c723fe7bebb8b362533122b3ca5c065037c8e8d67460654cf3740652bb59",
+    "png_sha256": "b9c4557996457b5ae498053865cd174205cd7e64b0f990d33a2a97b5ef4b2341",
+    "style": "01",
+    "style_name": "Open layout",
+    "topic": "Five ways to corrupt a sequence",
+    "note": "Keep the letters fixed and vary one perturbation at a time. Compare masking, deletion, infilling, sentence permutation and document rotation.",
+    "tags": [
+      "language",
+      "denoising",
+      "pretraining",
+      "noise",
+      "masking",
+      "infilling"
+    ],
+    "reuse": {
+      "authors": [
+        "Mike Lewis",
+        "Yinhan Liu",
+        "Naman Goyal",
+        "Marjan Ghazvininejad",
+        "Abdelrahman Mohamed",
+        "Omer Levy",
+        "Veselin Stoyanov",
+        "Luke Zettlemoyer"
+      ],
+      "notice": "© 2020 Association for Computational Linguistics",
+      "record": "https://aclanthology.org/2020.acl-main.703/",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_evidence": "https://aclanthology.org/faq/copyright/",
+      "changes": "Cropped the figure from the cited PDF, omitted the surrounding text and caption, and rendered it as a PNG. The artwork is unchanged."
+    }
+  },
+  {
+    "id": "O04",
+    "key": "O04-fig1",
+    "file": "open-figures/O04-fig1-Mamba.png",
+    "model": "Mamba",
+    "title": "Mamba: Linear-Time Sequence Modeling with Selective State Spaces",
+    "author": "Gu and Dao",
+    "venue": "arXiv",
+    "year": 2024,
+    "page": 3,
+    "figure": 1,
+    "crop_pt": [
+      61.0,
+      60.0,
+      573.0,
+      263.0
+    ],
+    "dpi": 288,
+    "resolution": [
+      2048,
+      812
+    ],
+    "margins_px": [
+      51,
+      58,
+      47,
+      36
+    ],
+    "edition": "arXiv 2312.00752v2",
+    "source": "https://arxiv.org/pdf/2312.00752v2#page=3",
+    "original_index": "https://arxiv.org/abs/2312.00752v2",
+    "source_sha256": "adf70ed1803c85b1899dec3e21f3af0b124411439e8654b840ea65f7b9f52b2e",
+    "png_sha256": "0d552f98ad65a10d9cefc0d209f777d9e40ec84c3c4ca0586bbbf26e6450f7cd",
+    "style": "01",
+    "style_name": "Open layout",
+    "topic": "Selective state updates",
+    "note": "Follow the orange state across time. The blue selection path derives parameters from the input. The memory hierarchy shows how the implementation moves data.",
+    "tags": [
+      "SSM",
+      "state",
+      "space",
+      "model",
+      "selection",
+      "recurrence",
+      "memory"
+    ],
+    "reuse": {
+      "authors": [
+        "Albert Gu",
+        "Tri Dao"
+      ],
+      "notice": "arXiv:2312.00752v2 · 2024",
+      "record": "https://arxiv.org/abs/2312.00752v2",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_evidence": "https://arxiv.org/abs/2312.00752v2",
+      "changes": "Cropped the figure from the cited PDF, omitted the surrounding text and caption, and rendered it as a PNG. The artwork is unchanged."
+    }
+  },
+  {
+    "id": "O05",
+    "key": "O05-fig2",
+    "file": "open-figures/O05-fig2-Transformer-XL.png",
+    "model": "Transformer-XL",
+    "title": "Transformer-XL: Attentive Language Models beyond a Fixed-Length Context",
+    "author": "Dai et al.",
+    "venue": "ACL",
+    "year": 2019,
+    "page": 4,
+    "figure": 2,
+    "crop_pt": [
+      66.0,
+      43.0,
+      529.0,
+      163.0
+    ],
+    "dpi": 288,
+    "resolution": [
+      1852,
+      480
+    ],
+    "margins_px": [
+      24,
+      79,
+      53,
+      19
+    ],
+    "edition": "ACL Anthology",
+    "source": "https://aclanthology.org/P19-1285.pdf#page=4",
+    "original_index": "https://aclanthology.org/P19-1285/",
+    "source_sha256": "2438bdcddc0db3328a78d108df6438c180f97ef6a12c555eb10a5d6e0e4d734b",
+    "png_sha256": "a83c7d3ca4f70da348b849e19589754891cabf20f05f656f321c336622605959",
+    "style": "01",
+    "style_name": "Open layout",
+    "topic": "Memory across segments",
+    "note": "Follow the previous segment's state into the next segment during training. Compare how the right-hand example reuses context one step at a time.",
+    "tags": [
+      "language",
+      "long",
+      "context",
+      "recurrence",
+      "cache",
+      "attention",
+      "memory"
+    ],
+    "reuse": {
+      "authors": [
+        "Zihang Dai",
+        "Zhilin Yang",
+        "Yiming Yang",
+        "Jaime G. Carbonell",
+        "Quoc Le",
+        "Ruslan Salakhutdinov"
+      ],
+      "notice": "© 2019 Association for Computational Linguistics",
+      "record": "https://aclanthology.org/P19-1285/",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_evidence": "https://aclanthology.org/faq/copyright/",
+      "changes": "Cropped the figure from the cited PDF, omitted the surrounding text and caption, and rendered it as a PNG. The artwork is unchanged."
+    }
+  },
+  {
+    "id": "O06",
+    "key": "O06-fig1",
+    "file": "open-figures/O06-fig1-Mixtral.png",
+    "model": "Mixtral",
+    "title": "Mixtral of Experts",
+    "author": "Jiang et al.",
+    "venue": "arXiv",
+    "year": 2024,
+    "page": 2,
+    "figure": 1,
+    "crop_pt": [
+      186.0,
+      56.0,
+      428.0,
+      173.0
+    ],
+    "dpi": 648,
+    "resolution": [
+      2178,
+      1053
+    ],
+    "margins_px": [
+      72,
+      96,
+      84,
+      60
+    ],
+    "edition": "arXiv 2401.04088v1",
+    "source": "https://arxiv.org/pdf/2401.04088v1#page=2",
+    "original_index": "https://arxiv.org/abs/2401.04088v1",
+    "source_sha256": "f8bbf0e9d979b7a8ce7be65119266545a229a85b57e077d8bd048e458bb642da",
+    "png_sha256": "f5d07b5650c9fe08ff40b1b783eed76418cb144dce870af5c2c69a644baed5a3",
+    "style": "01",
+    "style_name": "Open layout",
+    "topic": "Routing and weighted combination",
+    "note": "After routing, the selected experts compute independently. Gate weights bypass the experts and enter the weighted sum at the right.",
+    "tags": [
+      "MoE",
+      "mixture",
+      "experts",
+      "gates",
+      "router",
+      "sparse",
+      "routing"
+    ],
+    "reuse": {
+      "authors": [
+        "Albert Q. Jiang",
+        "Alexandre Sablayrolles",
+        "Antoine Roux",
+        "Arthur Mensch",
+        "Blanche Savary",
+        "Chris Bamford",
+        "Devendra Singh Chaplot",
+        "Diego de las Casas",
+        "Emma Bou Hanna",
+        "Florian Bressand",
+        "Gianna Lengyel",
+        "Guillaume Bour",
+        "Guillaume Lample",
+        "Lélio Renard Lavaud",
+        "Lucile Saulnier",
+        "Marie-Anne Lachaux",
+        "Pierre Stock",
+        "Sandeep Subramanian",
+        "Sophia Yang",
+        "Szymon Antoniak",
+        "Teven Le Scao",
+        "Théophile Gervet",
+        "Thibaut Lavril",
+        "Thomas Wang",
+        "Timothée Lacroix",
+        "William El Sayed"
+      ],
+      "notice": "arXiv:2401.04088v1 · 2024",
+      "record": "https://arxiv.org/abs/2401.04088v1",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_evidence": "https://arxiv.org/abs/2401.04088v1",
+      "changes": "Cropped the figure from the cited PDF, omitted the surrounding text and caption, and rendered it as a PNG. The artwork is unchanged."
+    }
+  },
+  {
+    "id": "S02",
+    "key": "S02-fig4",
+    "file": "open-figures/S02-fig4-Swin-Transformer.png",
+    "model": "Swin Transformer",
+    "title": "Swin Transformer: Hierarchical Vision Transformer using Shifted Windows",
+    "author": "Liu et al.",
+    "venue": "arXiv",
+    "year": 2021,
+    "page": 5,
+    "figure": 4,
+    "crop_pt": [
+      47.0,
+      66.0,
+      297.0,
+      133.0
+    ],
+    "dpi": 576,
+    "resolution": [
+      2000,
+      536
+    ],
+    "margins_px": [
+      42,
+      51,
+      100,
+      27
+    ],
+    "edition": "arXiv 2103.14030v2",
+    "source": "https://arxiv.org/pdf/2103.14030v2#page=5",
+    "original_index": "https://arxiv.org/abs/2103.14030v2",
+    "source_sha256": "dfdc7631fe2a35bb5892080b9c0eeadc4432d55cf1856f84bc88802efa877a7c",
+    "png_sha256": "3c4e896928f2b7598c309ef0be637f3b7028f9f565883445e68ca38353a88950",
+    "style": "01",
+    "style_name": "Open layout",
+    "topic": "Batch processing of shifted windows",
+    "note": "Track one region from left to right. A cyclic shift enables batching. The mask restricts visibility and an inverse shift restores spatial positions.",
+    "tags": [
+      "vision",
+      "shift",
+      "mask",
+      "window",
+      "attention",
+      "batch"
+    ],
+    "reuse": {
+      "authors": [
+        "Ze Liu",
+        "Yutong Lin",
+        "Yue Cao",
+        "Han Hu",
+        "Yixuan Wei",
+        "Zheng Zhang",
+        "Stephen Lin",
+        "Baining Guo"
+      ],
+      "notice": "arXiv:2103.14030v2 · 2021",
+      "record": "https://arxiv.org/abs/2103.14030v2",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_evidence": "https://arxiv.org/abs/2103.14030v2",
+      "changes": "Cropped the figure from the cited PDF, omitted the surrounding text and caption, and rendered it as a PNG. The artwork is unchanged."
+    }
+  },
+  {
+    "id": "O08",
+    "key": "O08-fig2-2",
+    "file": "open-figures/O08-fig2-2-KAN.png",
+    "model": "KAN",
+    "title": "KAN: Kolmogorov-Arnold Networks",
+    "author": "Liu et al.",
+    "venue": "arXiv",
+    "year": 2025,
+    "page": 4,
+    "figure": "2.2",
+    "crop_pt": [
+      118.0,
+      65.0,
+      494.0,
+      250.0
+    ],
+    "dpi": 432,
+    "resolution": [
+      2256,
+      1110
+    ],
+    "margins_px": [
+      96,
+      83,
+      82,
+      47
+    ],
+    "edition": "arXiv 2404.19756v5",
+    "source": "https://arxiv.org/pdf/2404.19756v5#page=4",
+    "original_index": "https://arxiv.org/abs/2404.19756v5",
+    "source_sha256": "c04339e34ac3f4a8695a74c59e2a0a4f332cfdcb3831a12696d5192cec2ed713",
+    "png_sha256": "dac2518fb5d25be2a6d67f0f76c5ee22fe5d5165854a3490e6e124d2338fd345",
+    "style": "01",
+    "style_name": "Open layout",
+    "topic": "Magnify the function on an edge",
+    "note": "The left drawing shows layer connections. Two leaders tie a single edge to the enlarged spline at right. This preserves both the full network and a local detail.",
+    "tags": [
+      "spline",
+      "learnable",
+      "Kolmogorov",
+      "Arnold",
+      "network",
+      "inset"
+    ],
+    "reuse": {
+      "authors": [
+        "Ziming Liu",
+        "Yixuan Wang",
+        "Sachin Vaidya",
+        "Fabian Ruehle",
+        "James Halverson",
+        "Marin Soljačić",
+        "Thomas Y. Hou",
+        "Max Tegmark"
+      ],
+      "notice": "arXiv:2404.19756v5 · 2025",
+      "record": "https://arxiv.org/abs/2404.19756v5",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_evidence": "https://arxiv.org/abs/2404.19756v5",
+      "changes": "Cropped the figure from the cited PDF, omitted the surrounding text and caption, and rendered it as a PNG. The artwork is unchanged."
+    }
+  },
+  {
+    "id": "O09",
+    "key": "O09-fig3",
+    "file": "open-figures/O09-fig3-DiT.png",
+    "model": "DiT",
+    "title": "Scalable Diffusion Models with Transformers",
+    "author": "Peebles and Xie",
+    "venue": "arXiv",
+    "year": 2023,
+    "page": 3,
+    "figure": 3,
+    "crop_pt": [
+      47.0,
+      51.0,
+      555.0,
+      283.0
+    ],
+    "dpi": 288,
+    "resolution": [
+      2032,
+      928
+    ],
+    "margins_px": [
+      21,
+      85,
+      45,
+      28
+    ],
+    "edition": "arXiv 2212.09748v2",
+    "source": "https://arxiv.org/pdf/2212.09748v2#page=3",
+    "original_index": "https://arxiv.org/abs/2212.09748v2",
+    "source_sha256": "5fbb0ec35e3ae76826240171ca63ed4c27de6cb43180367453019e9d28a8b076",
+    "png_sha256": "1202a55e80a2b2ba691de7c5e90012cee34efb3d3ec6915f049fea1f77259515",
+    "style": "02",
+    "style_name": "Layered architecture",
+    "topic": "Denoising and conditioning",
+    "note": "The full denoising path appears at left and a Transformer block at right. Trace the timestep and class label to the modulation sites.",
+    "tags": [
+      "diffusion",
+      "transformer",
+      "conditioning",
+      "modulation",
+      "timestep",
+      "generation"
+    ],
+    "reuse": {
+      "authors": [
+        "William Peebles",
+        "Saining Xie"
+      ],
+      "notice": "arXiv:2212.09748v2 · 2023",
+      "record": "https://arxiv.org/abs/2212.09748v2",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_evidence": "https://arxiv.org/abs/2212.09748v2",
+      "changes": "Cropped the figure from the cited PDF, omitted the surrounding text and caption, and rendered it as a PNG. The artwork is unchanged."
+    }
+  },
+  {
+    "id": "O10",
+    "key": "O10-fig3",
+    "file": "open-figures/O10-fig3-RWKV.png",
+    "model": "RWKV",
+    "title": "RWKV: Reinventing RNNs for the Transformer Era",
+    "author": "Peng et al.",
+    "venue": "arXiv",
+    "year": 2023,
+    "page": 4,
+    "figure": 3,
+    "crop_pt": [
+      65.0,
+      50.0,
+      292.0,
+      298.0
+    ],
+    "dpi": 648,
+    "resolution": [
+      2043,
+      2232
+    ],
+    "margins_px": [
+      91,
+      192,
+      27,
+      69
+    ],
+    "edition": "arXiv 2305.13048v2",
+    "source": "https://arxiv.org/pdf/2305.13048v2#page=4",
+    "original_index": "https://arxiv.org/abs/2305.13048v2",
+    "source_sha256": "57d18c40bdbb4bc1ab69c078a304f97e31657b4f543c408d8a5520e672a3fab0",
+    "png_sha256": "c11655461606c0e555dbab22a049ac2a6905cc63dcc45dfec5af8a02d77be532",
+    "style": "02",
+    "style_name": "Layered architecture",
+    "topic": "Recurrent state between tokens",
+    "note": "Each column processes one token from bottom to top. Horizontal dashes pass state between time steps, separating sequence order from network depth.",
+    "tags": [
+      "language",
+      "recurrence",
+      "sequence",
+      "timestep",
+      "state",
+      "token"
+    ],
+    "reuse": {
+      "authors": [
+        "Bo Peng",
+        "Eric Alcaide",
+        "Quentin Anthony",
+        "Alon Albalak",
+        "Samuel Arcadinho",
+        "Stella Biderman",
+        "Huanqi Cao",
+        "Xin Cheng",
+        "Michael Chung",
+        "Matteo Grella",
+        "Kranthi Kiran GV",
+        "Xuzheng He",
+        "Haowen Hou",
+        "Jiaju Lin",
+        "Przemyslaw Kazienko",
+        "Jan Kocon",
+        "Jiaming Kong",
+        "Bartlomiej Koptyra",
+        "Hayden Lau",
+        "Krishna Sri Ipsit Mantri",
+        "Ferdinand Mom",
+        "Atsushi Saito",
+        "Guangyu Song",
+        "Xiangru Tang",
+        "Bolun Wang",
+        "Johan S. Wind",
+        "Stanislaw Wozniak",
+        "Ruichong Zhang",
+        "Zhenyuan Zhang",
+        "Qihang Zhao",
+        "Peng Zhou",
+        "Qinghua Zhou",
+        "Jian Zhu",
+        "Rui-Jie Zhu"
+      ],
+      "notice": "arXiv:2305.13048v2 · 2023",
+      "record": "https://arxiv.org/abs/2305.13048v2",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_evidence": "https://arxiv.org/abs/2305.13048v2",
+      "changes": "Cropped the figure from the cited PDF, omitted the surrounding text and caption, and rendered it as a PNG. The artwork is unchanged."
+    }
+  },
+  {
+    "id": "O11",
+    "key": "O11-fig4",
+    "file": "open-figures/O11-fig4-ConvNeXt.png",
+    "model": "ConvNeXt",
+    "title": "A ConvNet for the 2020s",
+    "author": "Liu et al.",
+    "venue": "arXiv",
+    "year": 2022,
+    "page": 5,
+    "figure": 4,
+    "crop_pt": [
+      304.0,
+      62.0,
+      555.0,
+      332.0
+    ],
+    "dpi": 576,
+    "resolution": [
+      2008,
+      2160
+    ],
+    "margins_px": [
+      64,
+      110,
+      64,
+      24
+    ],
+    "edition": "arXiv 2201.03545v2",
+    "source": "https://arxiv.org/pdf/2201.03545v2#page=5",
+    "original_index": "https://arxiv.org/abs/2201.03545v2",
+    "source_sha256": "1fde2340370d0eb8045bda97fc94da7adb2a7abe8e6ded1a473d22475b945e1a",
+    "png_sha256": "e5ec2f0b5336b0c59760eceda1af1a0775ae238f3ca6a45e5964bf05ee57922f",
+    "style": "02",
+    "style_name": "Layered architecture",
+    "topic": "Three residual block designs",
+    "note": "Follow the shortcuts to the additions in each column. Compare the order of spatial mixing and channel transformations. Align operations with the same function.",
+    "tags": [
+      "CNN",
+      "convolution",
+      "residual",
+      "blocks",
+      "bottleneck",
+      "channels"
+    ],
+    "reuse": {
+      "authors": [
+        "Zhuang Liu",
+        "Hanzi Mao",
+        "Chao-Yuan Wu",
+        "Christoph Feichtenhofer",
+        "Trevor Darrell",
+        "Saining Xie"
+      ],
+      "notice": "arXiv:2201.03545v2 · 2022",
+      "record": "https://arxiv.org/abs/2201.03545v2",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_evidence": "https://arxiv.org/abs/2201.03545v2",
+      "changes": "Cropped the figure from the cited PDF, omitted the surrounding text and caption, and rendered it as a PNG. The artwork is unchanged."
+    }
+  },
+  {
+    "id": "O12",
+    "key": "O12-fig4",
+    "file": "open-figures/O12-fig4-PVT.png",
+    "model": "PVT",
+    "title": "Pyramid Vision Transformer: A Versatile Backbone for Dense Prediction without Convolutions",
+    "author": "Wang et al.",
+    "venue": "arXiv",
+    "year": 2021,
+    "page": 5,
+    "figure": 4,
+    "crop_pt": [
+      47.0,
+      56.0,
+      292.0,
+      174.0
+    ],
+    "dpi": 576,
+    "resolution": [
+      1960,
+      944
+    ],
+    "margins_px": [
+      215,
+      185,
+      244,
+      80
+    ],
+    "edition": "arXiv 2102.12122v2",
+    "source": "https://arxiv.org/pdf/2102.12122v2#page=5",
+    "original_index": "https://arxiv.org/abs/2102.12122v2",
+    "source_sha256": "902d623f188b69400a24dad00ac695eb3b7340ae79e735a2818fb2dca12dfa0f",
+    "png_sha256": "f3049201e5476a19896fbc3fb70d8d66a1a2fc4a43689509ebd1248bf9b72cdf",
+    "style": "02",
+    "style_name": "Layered architecture",
+    "topic": "Reduce the resolution of keys and values",
+    "note": "Compare the Q, K and V inputs. On the right, spatial reduction affects keys and values while the query path stays intact.",
+    "tags": [
+      "pyramid",
+      "spatial",
+      "reduction",
+      "vision",
+      "transformer",
+      "attention"
+    ],
+    "reuse": {
+      "authors": [
+        "Wenhai Wang",
+        "Enze Xie",
+        "Xiang Li",
+        "Deng-Ping Fan",
+        "Kaitao Song",
+        "Ding Liang",
+        "Tong Lu",
+        "Ping Luo",
+        "Ling Shao"
+      ],
+      "notice": "arXiv:2102.12122v2 · 2021",
+      "record": "https://arxiv.org/abs/2102.12122v2",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_evidence": "https://arxiv.org/abs/2102.12122v2",
+      "changes": "Cropped the figure from the cited PDF, omitted the surrounding text and caption, and rendered it as a PNG. The artwork is unchanged."
+    }
+  },
+  {
+    "id": "O13",
+    "key": "O13-fig1",
+    "file": "open-figures/O13-fig1-Swin-Transformer-V2.png",
+    "model": "Swin Transformer V2",
+    "title": "Swin Transformer V2: Scaling Up Capacity and Resolution",
+    "author": "Liu et al.",
+    "venue": "arXiv",
+    "year": 2022,
+    "page": 1,
+    "figure": 1,
+    "crop_pt": [
+      307.0,
+      227.0,
+      559.0,
+      416.0
+    ],
+    "dpi": 576,
+    "resolution": [
+      2016,
+      1512
+    ],
+    "margins_px": [
+      266,
+      123,
+      354,
+      56
+    ],
+    "edition": "arXiv 2111.09883v2",
+    "source": "https://arxiv.org/pdf/2111.09883v2#page=1",
+    "original_index": "https://arxiv.org/abs/2111.09883v2",
+    "source_sha256": "6580c1c10e0385adcbe19d1a4b0f27d94858c767a9101ba786d604265f2e9672",
+    "png_sha256": "8259d1e13a679db1622755c665bdbeea36aafd2decbd2ee307e8c595e42cf952",
+    "style": "02",
+    "style_name": "Layered architecture",
+    "topic": "Changes to attention and normalization",
+    "note": "Both rows retain the same port order. Locate normalization in the residual block at right, then compare how attention is computed on the left.",
+    "tags": [
+      "SwinV2",
+      "vision",
+      "attention",
+      "normalization",
+      "residual"
+    ],
+    "reuse": {
+      "authors": [
+        "Ze Liu",
+        "Han Hu",
+        "Yutong Lin",
+        "Zhuliang Yao",
+        "Zhenda Xie",
+        "Yixuan Wei",
+        "Jia Ning",
+        "Yue Cao",
+        "Zheng Zhang",
+        "Li Dong",
+        "Furu Wei",
+        "Baining Guo"
+      ],
+      "notice": "arXiv:2111.09883v2 · 2022",
+      "record": "https://arxiv.org/abs/2111.09883v2",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_evidence": "https://arxiv.org/abs/2111.09883v2",
+      "changes": "Cropped the figure from the cited PDF, omitted the surrounding text and caption, and rendered it as a PNG. The artwork is unchanged."
+    }
+  },
+  {
+    "id": "O14",
+    "key": "O14-fig3",
+    "file": "open-figures/O14-fig3-BiLSTM-CNNs-CRF.png",
+    "model": "BiLSTM-CNNs-CRF",
+    "title": "End-to-end Sequence Labeling via Bi-directional LSTM-CNNs-CRF",
+    "author": "Ma and Hovy",
+    "venue": "ACL",
+    "year": 2016,
+    "page": 4,
+    "figure": 3,
+    "crop_pt": [
+      70.0,
+      46.0,
+      293.0,
+      358.0
+    ],
+    "dpi": 648,
+    "resolution": [
+      2007,
+      2808
+    ],
+    "margins_px": [
+      91,
+      173,
+      95,
+      76
+    ],
+    "edition": "ACL Anthology",
+    "source": "https://aclanthology.org/P16-1101.pdf#page=4",
+    "original_index": "https://aclanthology.org/P16-1101/",
+    "source_sha256": "fbd055d194e370e8fc42bf68d2d878e9ce3cd19612f96e89a4da0dd273cbb706",
+    "png_sha256": "fbe3235c1a76bbd849d0a4db8eedb9be2570970dcc354fb87f252b93557ef780",
+    "style": "02",
+    "style_name": "Layered architecture",
+    "topic": "From characters to sequence labels",
+    "note": "Word and character features line up by word at the bottom. The middle preserves both time directions. The top layer shows label dependencies.",
+    "tags": [
+      "NLP",
+      "tagging",
+      "character",
+      "word",
+      "NER",
+      "sequence",
+      "labeling",
+      "CRF"
+    ],
+    "reuse": {
+      "authors": [
+        "Xuezhe Ma",
+        "Eduard Hovy"
+      ],
+      "notice": "© 2016 Association for Computational Linguistics",
+      "record": "https://aclanthology.org/P16-1101/",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_evidence": "https://aclanthology.org/faq/copyright/",
+      "changes": "Cropped the figure from the cited PDF, omitted the surrounding text and caption, and rendered it as a PNG. The artwork is unchanged."
+    }
+  },
+  {
+    "id": "O15",
+    "key": "O15-fig1",
+    "file": "open-figures/O15-fig1-ESIM.png",
+    "model": "ESIM",
+    "title": "Enhanced LSTM for Natural Language Inference",
+    "author": "Chen et al.",
+    "venue": "ACL",
+    "year": 2017,
+    "page": 3,
+    "figure": 1,
+    "crop_pt": [
+      70.0,
+      49.0,
+      294.0,
+      347.0
+    ],
+    "dpi": 648,
+    "resolution": [
+      2016,
+      2682
+    ],
+    "margins_px": [
+      74,
+      211,
+      105,
+      92
+    ],
+    "edition": "ACL Anthology",
+    "source": "https://aclanthology.org/P17-1152.pdf#page=3",
+    "original_index": "https://aclanthology.org/P17-1152/",
+    "source_sha256": "465daab05ef8eaf4eb32e95386fd9307224574be6501cd85cb47df8c56f5f033",
+    "png_sha256": "e5d7e206160ddb3e544b7864f5849f06c2ee61a1041d7bc2e7c6d8364ae42d5a",
+    "style": "02",
+    "style_name": "Layered architecture",
+    "topic": "Sequential and tree-based inference",
+    "note": "Read vertically through input encoding, local alignment and inference composition. Read horizontally to compare the sequence and tree variants as alternatives.",
+    "tags": [
+      "text",
+      "entailment",
+      "NLI",
+      "matching",
+      "LSTM",
+      "tree",
+      "inference"
+    ],
+    "reuse": {
+      "authors": [
+        "Qian Chen",
+        "Xiaodan Zhu",
+        "Zhenhua Ling",
+        "Si Wei",
+        "Hui Jiang",
+        "Diana Inkpen"
+      ],
+      "notice": "© 2017 Association for Computational Linguistics",
+      "record": "https://aclanthology.org/P17-1152/",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_evidence": "https://aclanthology.org/faq/copyright/",
+      "changes": "Cropped the figure from the cited PDF, omitted the surrounding text and caption, and rendered it as a PNG. The artwork is unchanged."
+    }
+  },
+  {
+    "id": "O16",
+    "key": "O16-fig2",
+    "file": "open-figures/O16-fig2-Position-aware-LSTM.png",
+    "model": "Position-aware LSTM",
+    "title": "Position-aware Attention and Supervised Data Improve Slot Filling",
+    "author": "Zhang et al.",
+    "venue": "EMNLP",
+    "year": 2017,
+    "page": 3,
+    "figure": 2,
+    "crop_pt": [
+      70.0,
+      49.0,
+      295.0,
+      316.0
+    ],
+    "dpi": 648,
+    "resolution": [
+      2025,
+      2403
+    ],
+    "margins_px": [
+      91,
+      126,
+      120,
+      88
+    ],
+    "edition": "ACL Anthology",
+    "source": "https://aclanthology.org/D17-1004.pdf#page=3",
+    "original_index": "https://aclanthology.org/D17-1004/",
+    "source_sha256": "5ed883827ef117dec5d03cd73dcd62695e5d153e49d2f772cf162167097a7a19",
+    "png_sha256": "f21852472602be3aad4f6724a24bc619f69881243245161e0996f16c257663d8",
+    "style": "02",
+    "style_name": "Layered architecture",
+    "topic": "Relative positions in attention",
+    "note": "Place entity-relative positions below the corresponding words. Follow each position to the weighted combination.",
+    "tags": [
+      "NLP",
+      "relation",
+      "extraction",
+      "entity",
+      "attention",
+      "position"
+    ],
+    "reuse": {
+      "authors": [
+        "Yuhao Zhang",
+        "Victor Zhong",
+        "Danqi Chen",
+        "Gabor Angeli",
+        "Christopher D. Manning"
+      ],
+      "notice": "© 2017 Association for Computational Linguistics",
+      "record": "https://aclanthology.org/D17-1004/",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_evidence": "https://aclanthology.org/faq/copyright/",
+      "changes": "Cropped the figure from the cited PDF, omitted the surrounding text and caption, and rendered it as a PNG. The artwork is unchanged."
+    }
+  },
+  {
+    "id": "O17",
+    "key": "O17-fig2a",
+    "file": "open-figures/O17-fig2a-Reflexion.png",
+    "model": "Reflexion",
+    "title": "Reflexion: Language Agents with Verbal Reinforcement Learning",
+    "author": "Shinn et al.",
+    "venue": "arXiv",
+    "year": 2023,
+    "page": 4,
+    "figure": "2a",
+    "crop_pt": [
+      101.0,
+      68.0,
+      304.0,
+      267.0
+    ],
+    "dpi": 720,
+    "resolution": [
+      2030,
+      1990
+    ],
+    "margins_px": [
+      93,
+      206,
+      83,
+      180
+    ],
+    "edition": "arXiv 2303.11366v4",
+    "source": "https://arxiv.org/pdf/2303.11366v4#page=4",
+    "original_index": "https://arxiv.org/abs/2303.11366v4",
+    "source_sha256": "6059b6f89fea9959bd3dab553fbb97756a3dfb1b15e3cbab2fbf3ab6664333bd",
+    "png_sha256": "5c8cb3169874570fbf55d2af1a34d67194bd2dc5ff56089f40aeb8acd2a5d5a8",
+    "style": "03",
+    "style_name": "Workflow panels",
+    "topic": "Environment and long-term memory",
+    "note": "Trace the outer loop from action to observation and reward. Follow evaluation into reflection and its write to long-term memory. This crop shows the agent diagram on the left.",
+    "tags": [
+      "agent",
+      "feedback",
+      "execution",
+      "reflection",
+      "evaluation",
+      "reinforcement",
+      "learning"
+    ],
+    "reuse": {
+      "authors": [
+        "Noah Shinn",
+        "Federico Cassano",
+        "Edward Berman",
+        "Ashwin Gopinath",
+        "Karthik Narasimhan",
+        "Shunyu Yao"
+      ],
+      "notice": "arXiv:2303.11366v4 · 2023",
+      "record": "https://arxiv.org/abs/2303.11366v4",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_evidence": "https://arxiv.org/abs/2303.11366v4",
+      "changes": "Cropped the left panel (Fig. 2a) from the cited PDF, omitted the surrounding text and caption, and rendered it as a PNG. The artwork is unchanged."
+    }
+  },
+  {
+    "id": "O18",
+    "key": "O18-fig2",
+    "file": "open-figures/O18-fig2-3D-Diffusion-Policy.png",
+    "model": "3D Diffusion Policy",
+    "title": "3D Diffusion Policy: Generalizable Visuomotor Policy Learning via Simple 3D Representations",
+    "author": "Ze et al.",
+    "venue": "arXiv",
+    "year": 2024,
+    "page": 4,
+    "figure": 2,
+    "crop_pt": [
+      45.0,
+      48.0,
+      566.0,
+      250.0
+    ],
+    "dpi": 288,
+    "resolution": [
+      2084,
+      808
+    ],
+    "margins_px": [
+      22,
+      53,
+      18,
+      25
+    ],
+    "edition": "arXiv 2403.03954v7",
+    "source": "https://arxiv.org/pdf/2403.03954v7#page=4",
+    "original_index": "https://arxiv.org/abs/2403.03954v7",
+    "source_sha256": "916ecb6011e5e311daa9a8ca53d0ec2d8f44f7d2034d9ba368de7102737d9682",
+    "png_sha256": "c308ecfbb1c4a80bed4c5023a2582ccf12abb5b60559178001b7c3ea2decc8aa",
+    "style": "03",
+    "style_name": "Workflow panels",
+    "topic": "Learning from demonstrations and acting online",
+    "note": "The upper row separates imitation learning from interaction. The lower row expands point cloud encoding and action denoising. Only the execution side closes the control loop.",
+    "tags": [
+      "robotics",
+      "point",
+      "cloud",
+      "control",
+      "manipulation",
+      "imitation",
+      "diffusion",
+      "DP3"
+    ],
+    "reuse": {
+      "authors": [
+        "Yanjie Ze",
+        "Gu Zhang",
+        "Kangning Zhang",
+        "Chenyuan Hu",
+        "Muhan Wang",
+        "Huazhe Xu"
+      ],
+      "notice": "arXiv:2403.03954v7 · 2024",
+      "record": "https://arxiv.org/abs/2403.03954v7",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_evidence": "https://arxiv.org/abs/2403.03954v7",
+      "changes": "Cropped the figure from the cited PDF, omitted the surrounding text and caption, and rendered it as a PNG. The artwork is unchanged."
+    }
+  },
+  {
+    "id": "O19",
+    "key": "O19-fig1",
+    "file": "open-figures/O19-fig1-Prefix-Tuning.png",
+    "model": "Prefix-Tuning",
+    "title": "Prefix-Tuning: Optimizing Continuous Prompts for Generation",
+    "author": "Li and Liang",
+    "venue": "ACL-IJCNLP",
+    "year": 2021,
+    "page": 1,
+    "figure": 1,
+    "crop_pt": [
+      305.0,
+      216.0,
+      532.0,
+      390.0
+    ],
+    "dpi": 648,
+    "resolution": [
+      2043,
+      1566
+    ],
+    "margins_px": [
+      44,
+      85,
+      97,
+      19
+    ],
+    "edition": "ACL Anthology",
+    "source": "https://aclanthology.org/2021.acl-long.353.pdf#page=1",
+    "original_index": "https://aclanthology.org/2021.acl-long.353/",
+    "source_sha256": "89b23665c4e377361bae6b3924b8670d69739669b8af0bafe9d64b6a2e2d9d87",
+    "png_sha256": "7ff3aacefda6441ae82d942d35cbc1d1db0d445fa20235f3946f376e6cf4e43f",
+    "style": "03",
+    "style_name": "Workflow panels",
+    "topic": "Fine-tuning and prefix-tuning",
+    "note": "Both examples show multiple tasks. Compare stored models and stored prefixes to identify which parameters change between tasks.",
+    "tags": [
+      "language",
+      "adaptation",
+      "PEFT",
+      "fine-tuning",
+      "prefix",
+      "weights"
+    ],
+    "reuse": {
+      "authors": [
+        "Xiang Lisa Li",
+        "Percy Liang"
+      ],
+      "notice": "© 2021 Association for Computational Linguistics",
+      "record": "https://aclanthology.org/2021.acl-long.353/",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_evidence": "https://aclanthology.org/faq/copyright/",
+      "changes": "Cropped the figure from the cited PDF, omitted the surrounding text and caption, and rendered it as a PNG. The artwork is unchanged."
+    }
+  },
+  {
+    "id": "O20",
+    "key": "O20-fig1",
+    "file": "open-figures/O20-fig1-SimCSE.png",
+    "model": "SimCSE",
+    "title": "SimCSE: Simple Contrastive Learning of Sentence Embeddings",
+    "author": "Gao et al.",
+    "venue": "EMNLP",
+    "year": 2021,
+    "page": 2,
+    "figure": 1,
+    "crop_pt": [
+      66.0,
+      49.0,
+      529.0,
+      225.0
+    ],
+    "dpi": 288,
+    "resolution": [
+      1852,
+      704
+    ],
+    "margins_px": [
+      39,
+      107,
+      38,
+      34
+    ],
+    "edition": "ACL Anthology",
+    "source": "https://aclanthology.org/2021.emnlp-main.552.pdf#page=2",
+    "original_index": "https://aclanthology.org/2021.emnlp-main.552/",
+    "source_sha256": "b6bb8b5d1356095a02aae8e5e41265fde03f8f02101972e338bad0b7715f12fc",
+    "png_sha256": "5935004306b6793b0b78e630efdc4cf073d03e127eb01eb8657bb93b3aa94d99",
+    "style": "03",
+    "style_name": "Workflow panels",
+    "topic": "Where positive pairs come from",
+    "note": "At left, one sentence is encoded twice. At right, entailment and contradiction supply examples. Compare the positions of positive and negative pairs.",
+    "tags": [
+      "NLP",
+      "contrastive",
+      "sentence",
+      "embeddings",
+      "dropout",
+      "entailment"
+    ],
+    "reuse": {
+      "authors": [
+        "Tianyu Gao",
+        "Xingcheng Yao",
+        "Danqi Chen"
+      ],
+      "notice": "© 2021 Association for Computational Linguistics",
+      "record": "https://aclanthology.org/2021.emnlp-main.552/",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_evidence": "https://aclanthology.org/faq/copyright/",
+      "changes": "Cropped the figure from the cited PDF, omitted the surrounding text and caption, and rendered it as a PNG. The artwork is unchanged."
+    }
+  },
+  {
+    "id": "O21",
+    "key": "O21-fig2",
+    "file": "open-figures/O21-fig2-CodeBERT.png",
+    "model": "CodeBERT",
+    "title": "CodeBERT: A Pre-Trained Model for Programming and Natural Languages",
+    "author": "Feng et al.",
+    "venue": "Findings of EMNLP",
+    "year": 2020,
+    "page": 4,
+    "figure": 2,
+    "crop_pt": [
+      70.0,
+      52.0,
+      531.0,
+      254.0
+    ],
+    "dpi": 288,
+    "resolution": [
+      1844,
+      808
+    ],
+    "margins_px": [
+      72,
+      44,
+      82,
+      32
+    ],
+    "edition": "ACL Anthology",
+    "source": "https://aclanthology.org/2020.findings-emnlp.139.pdf#page=4",
+    "original_index": "https://aclanthology.org/2020.findings-emnlp.139/",
+    "source_sha256": "c4a50d35b7053ebc5cfd584d255f8c24b7c3962749e1d5c8707e78959015f404",
+    "png_sha256": "8c7a36749a4d4127fb95d4fa45224b6d70157a775eb095204f60f7ab51719946",
+    "style": "03",
+    "style_name": "Workflow panels",
+    "topic": "Detect replacements across modalities",
+    "note": "Trace candidate replacements for language and code on separate paths. They meet in one discriminator that classifies each token as original or replaced.",
+    "tags": [
+      "NL",
+      "PL",
+      "programming",
+      "language",
+      "discriminator",
+      "token",
+      "detection"
+    ],
+    "reuse": {
+      "authors": [
+        "Zhangyin Feng",
+        "Daya Guo",
+        "Duyu Tang",
+        "Nan Duan",
+        "Xiaocheng Feng",
+        "Ming Gong",
+        "Linjun Shou",
+        "Bing Qin",
+        "Ting Liu",
+        "Daxin Jiang",
+        "Ming Zhou"
+      ],
+      "notice": "© 2020 Association for Computational Linguistics",
+      "record": "https://aclanthology.org/2020.findings-emnlp.139/",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_evidence": "https://aclanthology.org/faq/copyright/",
+      "changes": "Cropped the figure from the cited PDF, omitted the surrounding text and caption, and rendered it as a PNG. The artwork is unchanged.",
+      "authors_as_listed": [
+        "Zhangyin Feng",
+        "Daya Guo",
+        "Duyu Tang",
+        "Nan Duan",
+        "Xiaocheng Feng (冯骁骋)",
+        "Ming Gong",
+        "Linjun Shou",
+        "Bing Qin (秦兵)",
+        "Ting Liu",
+        "Daxin Jiang",
+        "Ming Zhou"
+      ]
+    }
+  },
+  {
+    "id": "O22",
+    "key": "O22-fig2",
+    "file": "open-figures/O22-fig2-PET-iPET.png",
+    "model": "PET and iPET",
+    "title": "Exploiting Cloze-Questions for Few-Shot Text Classification and Natural Language Inference",
+    "author": "Schick and Schütze",
+    "venue": "EACL",
+    "year": 2021,
+    "page": 4,
+    "figure": 2,
+    "crop_pt": [
+      68.0,
+      47.0,
+      530.0,
+      216.0
+    ],
+    "dpi": 288,
+    "resolution": [
+      1848,
+      676
+    ],
+    "margins_px": [
+      42,
+      77,
+      37,
+      15
+    ],
+    "edition": "ACL Anthology",
+    "source": "https://aclanthology.org/2021.eacl-main.20.pdf#page=4",
+    "original_index": "https://aclanthology.org/2021.eacl-main.20/",
+    "source_sha256": "b0df8be3becda041b0431df9152a796a9ea1155abc5b7eb77a17a1a0d6bfceda",
+    "png_sha256": "fc0f728376397bfb789c8e7f04dd773d61bbd24c997cc5f60749b64b31b1e5f1",
+    "style": "03",
+    "style_name": "Workflow panels",
+    "topic": "Iterative labeling and distillation",
+    "note": "Multiple prompts produce classifiers. Follow their pseudo-labels into the next round in the middle, then locate the distilled model.",
+    "tags": [
+      "prompt",
+      "classification",
+      "semi-supervised",
+      "pseudolabel",
+      "distillation"
+    ],
+    "reuse": {
+      "authors": [
+        "Timo Schick",
+        "Hinrich Schütze"
+      ],
+      "notice": "© 2021 Association for Computational Linguistics",
+      "record": "https://aclanthology.org/2021.eacl-main.20/",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_evidence": "https://aclanthology.org/faq/copyright/",
+      "changes": "Cropped the figure from the cited PDF, omitted the surrounding text and caption, and rendered it as a PNG. The artwork is unchanged."
+    }
+  },
+  {
+    "id": "O23",
+    "key": "O23-fig1",
+    "file": "open-figures/O23-fig1-Multi-Passage-QA.png",
+    "model": "Multi-Passage QA",
+    "title": "Multi-Passage Machine Reading Comprehension with Cross-Passage Answer Verification",
+    "author": "Wang et al.",
+    "venue": "ACL",
+    "year": 2018,
+    "page": 3,
+    "figure": 1,
+    "crop_pt": [
+      68.0,
+      47.0,
+      529.0,
+      306.0
+    ],
+    "dpi": 288,
+    "resolution": [
+      1844,
+      1036
+    ],
+    "margins_px": [
+      38,
+      82,
+      36,
+      35
+    ],
+    "edition": "ACL Anthology",
+    "source": "https://aclanthology.org/P18-1178.pdf#page=3",
+    "original_index": "https://aclanthology.org/P18-1178/",
+    "source_sha256": "b2f14bdca0f85a409dba558f3e7135d912b5d186d87b3d0c2bc4ff4e08bc720a",
+    "png_sha256": "6f366b10471b8f1a8a1bd9ba1892614ea76aa017d017b0b8d95baf8d4df18bd0",
+    "style": "03",
+    "style_name": "Workflow panels",
+    "topic": "Cross-check answers across passages",
+    "note": "Each column tracks one passage. Predictions of answer boundaries and content precede verification across passages.",
+    "tags": [
+      "reading",
+      "comprehension",
+      "question",
+      "answering",
+      "evidence",
+      "verification"
+    ],
+    "reuse": {
+      "authors": [
+        "Yizhong Wang",
+        "Kai Liu",
+        "Jing Liu",
+        "Wei He",
+        "Yajuan Lyu",
+        "Hua Wu",
+        "Sujian Li",
+        "Haifeng Wang"
+      ],
+      "notice": "© 2018 Association for Computational Linguistics",
+      "record": "https://aclanthology.org/P18-1178/",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_evidence": "https://aclanthology.org/faq/copyright/",
+      "changes": "Cropped the figure from the cited PDF, omitted the surrounding text and caption, and rendered it as a PNG. The artwork is unchanged.",
+      "authors_as_listed": [
+        "Yizhong Wang",
+        "Kai Liu",
+        "Jing Liu",
+        "Wei He",
+        "Yajuan Lyu",
+        "Hua Wu (吴华)",
+        "Sujian Li (李素建)",
+        "Haifeng Wang"
+      ]
+    }
+  },
+  {
+    "id": "O24",
+    "key": "O24-fig2",
+    "file": "open-figures/O24-fig2-TwASP.png",
+    "model": "TwASP",
+    "title": "Joint Chinese Word Segmentation and Part-of-speech Tagging via Two-way Attentions of Auto-analyzed Knowledge",
+    "author": "Tian et al.",
+    "venue": "ACL",
+    "year": 2020,
+    "page": 2,
+    "figure": 2,
+    "crop_pt": [
+      68.0,
+      46.0,
+      529.0,
+      276.0
+    ],
+    "dpi": 288,
+    "resolution": [
+      1844,
+      920
+    ],
+    "margins_px": [
+      40,
+      63,
+      40,
+      16
+    ],
+    "edition": "ACL Anthology",
+    "source": "https://aclanthology.org/2020.acl-main.735.pdf#page=2",
+    "original_index": "https://aclanthology.org/2020.acl-main.735/",
+    "source_sha256": "d597d7006d594bf1b53192ae272149eee41722a2b2b672e42af002ded651820d",
+    "png_sha256": "3cbdb6369a2f244fc53333333388618443a67a169159586f2078262c368c92ad",
+    "style": "03",
+    "style_name": "Workflow panels",
+    "topic": "Word segmentation and part-of-speech tagging",
+    "note": "Keep the Chinese sentence at the bottom fixed. Follow features and external knowledge to see how automatic analyses inform the joint prediction.",
+    "tags": [
+      "NLP",
+      "Chinese",
+      "segmentation",
+      "POS",
+      "tagging",
+      "knowledge"
+    ],
+    "reuse": {
+      "authors": [
+        "Yuanhe Tian",
+        "Yan Song",
+        "Xiang Ao",
+        "Fei Xia",
+        "Xiaojun Quan",
+        "Tong Zhang",
+        "Yonggang Wang"
+      ],
+      "notice": "© 2020 Association for Computational Linguistics",
+      "record": "https://aclanthology.org/2020.acl-main.735/",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_evidence": "https://aclanthology.org/faq/copyright/",
+      "changes": "Cropped the figure from the cited PDF, omitted the surrounding text and caption, and rendered it as a PNG. The artwork is unchanged."
+    }
+  },
+  {
+    "id": "O25",
+    "key": "O25-fig1",
+    "file": "open-figures/O25-fig1-Sentence-BERT.png",
+    "model": "Sentence-BERT",
+    "title": "Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks",
+    "author": "Reimers and Gurevych",
+    "venue": "EMNLP-IJCNLP",
+    "year": 2019,
+    "page": 3,
+    "figure": 1,
+    "crop_pt": [
+      70.0,
+      51.0,
+      294.0,
+      242.0
+    ],
+    "dpi": 648,
+    "resolution": [
+      2016,
+      1719
+    ],
+    "margins_px": [
+      362,
+      173,
+      373,
+      111
+    ],
+    "edition": "ACL Anthology",
+    "source": "https://aclanthology.org/D19-1410.pdf#page=3",
+    "original_index": "https://aclanthology.org/D19-1410/",
+    "source_sha256": "e2703128039850ba7e098bfc6c7d9f3f3e75e6318815c5dd90af71085b1d384e",
+    "png_sha256": "d3097cf894a569921daccc0190d5927557f52d47eeb5f793ce2cca367d0f8621",
+    "style": "04",
+    "style_name": "Monochrome line art",
+    "topic": "Shared encoding for sentence pairs",
+    "note": "Each sentence is encoded and pooled separately. The two vectors and their absolute elementwise difference enter the classifier. Mirrored branches reveal a shared structure.",
+    "tags": [
+      "language",
+      "sentence",
+      "embeddings",
+      "Siamese",
+      "pooling",
+      "classification",
+      "SBERT"
+    ],
+    "reuse": {
+      "authors": [
+        "Nils Reimers",
+        "Iryna Gurevych"
+      ],
+      "notice": "© 2019 Association for Computational Linguistics",
+      "record": "https://aclanthology.org/D19-1410/",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_evidence": "https://aclanthology.org/faq/copyright/",
+      "changes": "Cropped the figure from the cited PDF, omitted the surrounding text and caption, and rendered it as a PNG. The artwork is unchanged."
+    }
+  },
+  {
+    "id": "O26",
+    "key": "O26-fig1",
+    "file": "open-figures/O26-fig1-Relative-Position.png",
+    "model": "Relative Position",
+    "title": "Self-Attention with Relative Position Representations",
+    "author": "Shaw et al.",
+    "venue": "NAACL-HLT",
+    "year": 2018,
+    "page": 3,
+    "figure": 1,
+    "crop_pt": [
+      70.0,
+      48.0,
+      292.0,
+      160.0
+    ],
+    "dpi": 648,
+    "resolution": [
+      1998,
+      1008
+    ],
+    "margins_px": [
+      197,
+      214,
+      192,
+      151
+    ],
+    "edition": "ACL Anthology",
+    "source": "https://aclanthology.org/N18-2074.pdf#page=3",
+    "original_index": "https://aclanthology.org/N18-2074/",
+    "source_sha256": "f10b5d840c34d69e3d145dc20de8f668535dca23a95e0025200797956f268587",
+    "png_sha256": "9dfa9ab540bab704eba333b9e4d342dde46a50ba482ffd4c778fe03948c92ad5",
+    "style": "04",
+    "style_name": "Monochrome line art",
+    "topic": "Clip relative distances",
+    "note": "Follow edges outward from one token. Faraway labels share a distance representation, revealing how clipping works.",
+    "tags": [
+      "language",
+      "attention",
+      "relative",
+      "positions",
+      "distance",
+      "clipping"
+    ],
+    "reuse": {
+      "authors": [
+        "Peter Shaw",
+        "Jakob Uszkoreit",
+        "Ashish Vaswani"
+      ],
+      "notice": "© 2018 Association for Computational Linguistics",
+      "record": "https://aclanthology.org/N18-2074/",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_evidence": "https://aclanthology.org/faq/copyright/",
+      "changes": "Cropped the figure from the cited PDF, omitted the surrounding text and caption, and rendered it as a PNG. The artwork is unchanged."
+    }
+  },
+  {
+    "id": "O27",
+    "key": "O27-fig2",
+    "file": "open-figures/O27-fig2-Dialogue-Distillation.png",
+    "model": "Dialogue Distillation",
+    "title": "Dialogue Distillation: Open-Domain Dialogue Augmentation Using Unpaired Data",
+    "author": "Zhang et al.",
+    "venue": "EMNLP",
+    "year": 2020,
+    "page": 3,
+    "figure": 2,
+    "crop_pt": [
+      69.0,
+      47.0,
+      294.0,
+      278.0
+    ],
+    "dpi": 648,
+    "resolution": [
+      2025,
+      2079
+    ],
+    "margins_px": [
+      83,
+      164,
+      70,
+      29
+    ],
+    "edition": "ACL Anthology",
+    "source": "https://aclanthology.org/2020.emnlp-main.277.pdf#page=3",
+    "original_index": "https://aclanthology.org/2020.emnlp-main.277/",
+    "source_sha256": "8017dc5ec1479c8cdf1bddeb4c764a6834f340beec2005b1d527b296e03d2dc9",
+    "png_sha256": "7db052f72eb678ae8e558ae3001912f25ef57c06fba2e49493e8fa4d59190a4e",
+    "style": "04",
+    "style_name": "Monochrome line art",
+    "topic": "Rank and filter candidate pairs",
+    "note": "Follow the numbered candidates to the ranker. Low scores take the discard path. Only pairs that meet the threshold leave as samples.",
+    "tags": [
+      "dialogue",
+      "ranking",
+      "matching",
+      "threshold",
+      "data",
+      "filtering"
+    ],
+    "reuse": {
+      "authors": [
+        "Rongsheng Zhang",
+        "Yinhe Zheng",
+        "Jianzhi Shao",
+        "Xiaoxi Mao",
+        "Yadong Xi",
+        "Minlie Huang"
+      ],
+      "notice": "© 2020 Association for Computational Linguistics",
+      "record": "https://aclanthology.org/2020.emnlp-main.277/",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_evidence": "https://aclanthology.org/faq/copyright/",
+      "changes": "Cropped the figure from the cited PDF, omitted the surrounding text and caption, and rendered it as a PNG. The artwork is unchanged."
+    }
+  },
+  {
+    "id": "O28",
+    "key": "O28-fig2",
+    "file": "open-figures/O28-fig2-Prompt-Tuning.png",
+    "model": "Prompt Tuning",
+    "title": "The Power of Scale for Parameter-Efficient Prompt Tuning",
+    "author": "Lester et al.",
+    "venue": "EMNLP",
+    "year": 2021,
+    "page": 2,
+    "figure": 2,
+    "crop_pt": [
+      66.0,
+      50.0,
+      294.0,
+      187.0
+    ],
+    "dpi": 648,
+    "resolution": [
+      2052,
+      1233
+    ],
+    "margins_px": [
+      44,
+      192,
+      47,
+      67
+    ],
+    "edition": "ACL Anthology",
+    "source": "https://aclanthology.org/2021.emnlp-main.243.pdf#page=2",
+    "original_index": "https://aclanthology.org/2021.emnlp-main.243/",
+    "source_sha256": "d201f70a733b065d802b1adfa98ecac35c4633aa839dd7ef54d56c73d0fecf80",
+    "png_sha256": "3ab0981a2984667f5706e00369cb721d82e12dd754210777a3e1969614bb13bb",
+    "style": "03",
+    "style_name": "Workflow panels",
+    "topic": "How task parameters are stored",
+    "note": "The left side preserves one model per task. The right side routes different prompts through one frozen model. Compare parameter counts and where each batch goes.",
+    "tags": [
+      "prompt",
+      "tuning",
+      "PEFT",
+      "multitask",
+      "frozen",
+      "parameters",
+      "batching"
+    ],
+    "reuse": {
+      "authors": [
+        "Brian Lester",
+        "Rami Al-Rfou’",
+        "Noah Constant"
+      ],
+      "notice": "© 2021 Association for Computational Linguistics",
+      "record": "https://aclanthology.org/2021.emnlp-main.243/",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_evidence": "https://aclanthology.org/faq/copyright/",
+      "changes": "Cropped the figure from the cited PDF, omitted the surrounding text and caption, and rendered it as a PNG. The artwork is unchanged."
+    }
+  },
+  {
+    "id": "O29",
+    "key": "O29-fig2",
+    "file": "open-figures/O29-fig2-Mamba-2.png",
+    "model": "Mamba-2",
+    "title": "Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality",
+    "author": "Dao and Gu",
+    "venue": "arXiv",
+    "year": 2024,
+    "page": 9,
+    "figure": 2,
+    "crop_pt": [
+      64.0,
+      54.0,
+      570.0,
+      265.0
+    ],
+    "dpi": 288,
+    "resolution": [
+      2024,
+      844
+    ],
+    "margins_px": [
+      51,
+      77,
+      41,
+      23
+    ],
+    "edition": "arXiv 2405.21060v1",
+    "source": "https://arxiv.org/pdf/2405.21060v1#page=9",
+    "original_index": "https://arxiv.org/abs/2405.21060v1",
+    "source_sha256": "6fe16414fa471a5ab150cddcba5840d3a94e347e96992c50c12c1fb8b919479f",
+    "png_sha256": "02e0c7fd214410fbc29f6aa6dcfc6f2ab5abbe06fc544b127470e44dc4f17f94",
+    "style": "01",
+    "style_name": "Open layout",
+    "topic": "A matrix view of a state space model",
+    "note": "Follow the input sequence into the lower triangular matrix. Magnified entries trace contributions from historical positions to the current output.",
+    "tags": [
+      "Mamba2",
+      "SSM",
+      "SSD",
+      "sequence",
+      "matrix",
+      "state",
+      "space",
+      "duality"
+    ],
+    "reuse": {
+      "authors": [
+        "Tri Dao",
+        "Albert Gu"
+      ],
+      "notice": "arXiv:2405.21060v1 · 2024",
+      "record": "https://arxiv.org/abs/2405.21060v1",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_evidence": "https://arxiv.org/abs/2405.21060v1",
+      "changes": "Cropped the figure from the cited PDF, omitted the surrounding text and caption, and rendered it as a PNG. The artwork is unchanged."
+    }
+  },
+  {
+    "id": "O30",
+    "key": "O30-fig2-right",
+    "file": "open-figures/O30-fig2-right-BLIP-2.png",
+    "model": "BLIP-2",
+    "title": "BLIP-2: Bootstrapping Language-Image Pre-training with Frozen Image Encoders and Large Language Models",
+    "author": "Li et al.",
+    "venue": "arXiv",
+    "year": 2023,
+    "page": 3,
+    "figure": "2 (right)",
+    "crop_pt": [
+      351.0,
+      65.0,
+      549.0,
+      174.0
+    ],
+    "dpi": 720,
+    "resolution": [
+      1980,
+      1090
+    ],
+    "margins_px": [
+      89,
+      56,
+      77,
+      66
+    ],
+    "edition": "arXiv 2301.12597v3",
+    "source": "https://arxiv.org/pdf/2301.12597v3#page=3",
+    "original_index": "https://arxiv.org/abs/2301.12597v3",
+    "source_sha256": "6bc5d399d6127a64ace5167a2f0c00112a49725d2475d80322dbf0083f139e80",
+    "png_sha256": "a4c575764dce5c31595b15132b84f759cc8aa4cd1afad8adfcf7623a9a14c0a3",
+    "style": "04",
+    "style_name": "Monochrome line art",
+    "topic": "Three patterns of cross-modal visibility",
+    "note": "The right panel fixes query and text positions across attention masks for image–text matching, image-grounded generation and contrastive learning.",
+    "tags": [
+      "VLM",
+      "Q-Former",
+      "query",
+      "mask",
+      "multimodal",
+      "vision",
+      "language",
+      "contrastive"
+    ],
+    "reuse": {
+      "authors": [
+        "Junnan Li",
+        "Dongxu Li",
+        "Silvio Savarese",
+        "Steven Hoi"
+      ],
+      "notice": "arXiv:2301.12597v3 · 2023",
+      "record": "https://arxiv.org/abs/2301.12597v3",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_evidence": "https://arxiv.org/abs/2301.12597v3",
+      "changes": "Cropped the three masks on the right of Fig. 2 from the cited PDF, omitted the surrounding text and caption, and rendered it as a PNG. The artwork is unchanged."
+    }
+  }
+]

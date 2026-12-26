@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="256" viewBox="0 0 600 256" lang="en" role="img" aria-labelledby="title desc">
+<title id="title">R04 · Distinguish simulation from execution (schematic)</title>
+<desc id="desc">Past observations drive model-based search. A single selected action produces a new observation and reward. Based on Schrittwieser et al. · Nature 2020 · Fig. 1A–B.</desc>
+<defs>
+<marker id="arr-155a8e" viewBox="0 0 10 10" refX="9.2" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0.5 L10,5 L0,9.5 Z" fill="#155a8e"/></marker>
+<marker id="arr-45596b" viewBox="0 0 10 10" refX="9.2" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0.5 L10,5 L0,9.5 Z" fill="#45596b"/></marker>
+<marker id="arr-9c4a12" viewBox="0 0 10 10" refX="9.2" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0.5 L10,5 L0,9.5 Z" fill="#9c4a12"/></marker>
+<marker id="arr-087267" viewBox="0 0 10 10" refX="9.2" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0.5 L10,5 L0,9.5 Z" fill="#087267"/></marker>
+</defs>
+<g font-family="Liberation Sans, Arial, sans-serif">
+<rect x="0" y="0" width="600" height="256" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<g id="search">
+<rect x="11" y="46" width="108" height="57" rx="7" fill="#eef2f5" stroke="#45596b" stroke-width="2"/>
+<text x="65.0" y="81.32" text-anchor="middle" font-size="20" font-weight="580" fill="#1b2c3d">History</text>
+<rect x="150" y="11" width="241" height="133" rx="6" fill="#f4f8fc" stroke="#155a8e" stroke-width="1.8" stroke-dasharray="6 5"/>
+<polyline points="120,74 174,74" fill="none" stroke="#45596b" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-45596b)"/>
+<polyline points="186,74 246,40" fill="none" stroke="#155a8e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="246" cy="40" r="7" fill="#dcebf7" stroke="#155a8e" stroke-width="2"/>
+<polyline points="186,74 246,76" fill="none" stroke="#155a8e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="246" cy="76" r="7" fill="#dcebf7" stroke="#155a8e" stroke-width="2"/>
+<polyline points="186,74 246,112" fill="none" stroke="#155a8e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="246" cy="112" r="7" fill="#dcebf7" stroke="#155a8e" stroke-width="2"/>
+<polyline points="253,40 287,24" fill="none" stroke="#155a8e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="287" cy="24" r="5" fill="#155a8e" stroke="none" stroke-width="1.5"/>
+<polyline points="253,40 287,51" fill="none" stroke="#155a8e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="287" cy="51" r="5" fill="#155a8e" stroke="none" stroke-width="1.5"/>
+<polyline points="253,112 287,98" fill="none" stroke="#155a8e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="287" cy="98" r="5" fill="#155a8e" stroke="none" stroke-width="1.5"/>
+<polyline points="253,112 287,126" fill="none" stroke="#155a8e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="287" cy="126" r="5" fill="#155a8e" stroke="none" stroke-width="1.5"/>
+<circle cx="186" cy="74" r="9" fill="#155a8e" stroke="none" stroke-width="1.5"/>
+<text x="340" y="65.14" text-anchor="middle" font-size="18" font-weight="590" fill="#155a8e">Model</text>
+<text x="340" y="92.14" text-anchor="middle" font-size="18" font-weight="590" fill="#155a8e">rollouts</text>
+<polyline points="392,74 426,74" fill="none" stroke="#155a8e" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-155a8e)"/>
+<rect x="429" y="47" width="154" height="55" rx="7" fill="#fff0d8" stroke="#9c4a12" stroke-width="2"/>
+<text x="506.0" y="80.98" text-anchor="middle" font-size="19" font-weight="580" fill="#1b2c3d">Pick action</text>
+</g>
+<g id="interaction">
+<polyline points="505,103 505,173" fill="none" stroke="#087267" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-087267)"/>
+<text x="550" y="142.8" text-anchor="middle" font-size="17" font-weight="520" fill="#087267">Act</text>
+<rect x="429" y="176" width="154" height="50" rx="7" fill="#d7f1eb" stroke="#087267" stroke-width="2"/>
+<text x="506.0" y="208.16" text-anchor="middle" font-size="21" font-weight="580" fill="#1b2c3d">World</text>
+<polyline points="428,201 65,201 65,107" fill="none" stroke="#087267" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-087267)"/>
+<text x="254" y="233.48" text-anchor="middle" font-size="19" font-weight="600" fill="#087267">Observation and reward</text>
+</g>
+</g></svg>

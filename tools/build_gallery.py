@@ -4,17 +4,17 @@ import json
 import re
 from pathlib import Path
 
-SKILL = Path(__file__).resolve().parents[1] / 'ai-method-figures'
+SKILL = Path(__file__).resolve().parents[1]
 REF = SKILL / 'references'
 ASSETS = SKILL / 'assets'
 FIELDS = ('key', 'id', 'model', 'figure', 'page', 'source', 'edition', 'author',
           'venue', 'year', 'file', 'style', 'topic', 'title', 'note', 'sketch',
           'sketch_caption', 'tags', 'reuse')
-STYLES = ('开放式论文图', '分层架构图', '分区流程图', '黑白线稿')
+STYLES = ('Open layout', 'Layered architecture', 'Workflow panels', 'Monochrome line art')
 
 
 def name(r):
-    return f"{r['model']} 图 {r['figure']}"
+    return f"{r['model']} · Fig. {r['figure']}"
 
 
 def group(rows):
@@ -25,13 +25,13 @@ def group(rows):
 def selection(rows):
     """A compact matrix of the new collection. Every preview links to its full credit."""
     out = [
-        f'# 方法图选集 · {len(rows)} 幅', '',
-        f'本辑从 {len({r["title"] for r in rows})} 篇论文各选一幅方法图。'
-        '点击图片或图名查看高清图、完整作者名单、原页和许可依据。点击作者查看论文。', '',
-        '各图均为 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。'
-        '从标注版本的 PDF 裁出图或子图，省略图注并渲染为 PNG。'
-        '转载时请保留[逐图署名及改动说明](../../references/open-figures.md)。', '',
-        ' · '.join(f'[{title}](#{title.replace(" ", "-")})' for title, _ in group(rows)), '',
+        f'# Method figures at a glance · {len(rows)} examples', '',
+        f'One figure from each of {len({r["title"] for r in rows})} papers. Select an image or its title '
+        'to see the full-size figure, author list, source page and license evidence. Author links lead to papers.', '',
+        'All images here use [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). '
+        'Figures or panels were cropped from the cited PDFs and rendered as PNGs without their captions. '
+        'Keep the [full credits and change notes](../../references/open-figures.md) when sharing.', '',
+        ' · '.join(f'[{title}](#{title.lower().replace(" ", "-")})' for title, _ in group(rows)), '',
     ]
     for title, entries in group(rows):
         out.extend([f'## {title}', ''])
@@ -57,24 +57,28 @@ def selection(rows):
 
 def credits(rows):
     out = [
-        '# 开放许可的论文方法图', '',
-        f'这里收录 **{len(rows)} 幅**带有明确许可依据的图。'
-        '点击图片可放大。每幅图下方都列出作者、版本、具体页码、许可与加工说明。', '',
-        '[选集速览](../assets/open-figures/README.md) · [全部论文与图号](paper-figures.md) · '
-        '[自绘结构示意](gallery.md) · [本地浏览器](../assets/papers.html)', '',
-        '使用时请保留作者、作品、来源、版权说明与 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) '
-        '链接，并说明裁切、翻译等改动。[许可全文](https://creativecommons.org/licenses/by/4.0/legalcode)包含免责条款。'
-        '该许可仅覆盖列出的作品及相应权利人有权许可的部分。其他论文、数据集和本项目代码的授权单独判断。', '',
-        '本页按具体版本核查。[ACL 的说明](https://aclanthology.org/faq/copyright/)适用于 2016 年起的 ACL 自有材料。'
-        'JMLR 以文章首页为准。arXiv 以具体版本页面的 **view license** 为准，'
-        '[普通 arXiv 分发许可](https://arxiv.org/licenses/nonexclusive-distrib/1.0/license.html)本身不足以确认公众转载权。', '',
-        ' · '.join(f'[{title}](#{title.replace(" ", "-")})' for title, _ in group(rows)), '',
+        '# Openly licensed figures', '',
+        f'Enlarge any of these **{len(rows)} figures** by selecting the image. Each entry gives the authors, '
+        'edition, PDF page, license evidence and changes made to the source.', '',
+        '[Contact sheet](../assets/open-figures/README.md) · [All paper figures](paper-figures.md) · '
+        '[Original schematics](gallery.md) · [Offline browser](../assets/papers.html)', '',
+        'When sharing a figure, retain the authors, work, source, copyright notice and '
+        '[CC BY 4.0 link](https://creativecommons.org/licenses/by/4.0/). Describe any cropping, translation or other '
+        'changes. The [legal text](https://creativecommons.org/licenses/by/4.0/legalcode) includes disclaimers. '
+        'These licenses cover only the material the respective rights holders can license. '
+        'Check other papers, datasets and project code separately.', '',
+        'Evidence is edition-specific. The [ACL copyright statement](https://aclanthology.org/faq/copyright/) '
+        'covers ACL-owned material from 2016 onward. For JMLR, see the first page of the article. '
+        'For arXiv, check **View license** on the linked version. The '
+        '[standard arXiv distribution license](https://arxiv.org/licenses/nonexclusive-distrib/1.0/license.html) '
+        'alone does not establish public redistribution rights.', '',
+        ' · '.join(f'[{title}](#{title.lower().replace(" ", "-")})' for title, _ in group(rows)), '',
     ]
     for title, entries in group(rows):
         out.extend([f'## {title}', ''])
         for r in entries:
             info = r['reuse']
-            alt = name(r) + '，' + r['topic']
+            alt = name(r) + ', ' + r['topic']
             img = '../assets/' + r['file']
             out.extend([
                 f'<a id="{r["key"].lower()}"></a>', '',
@@ -83,8 +87,8 @@ def credits(rows):
                 r['note'], '',
                 f'**{", ".join(info["authors"])}**<br>',
                 f'[{r["title"]}]({info["record"]}) · {info["notice"]}<br>',
-                f'[{r["edition"]} · 第 {r["page"]} 页 · 图 {r["figure"]}]({r["source"]}) · '
-                f'[{info["license"]}]({info["license_url"]}) · [许可依据]({info["license_evidence"]})<br>',
+                f'[{r["edition"]} · p. {r["page"]} · Fig. {r["figure"]}]({r["source"]}) · '
+                f'[{info["license"]}]({info["license_url"]}) · [License evidence]({info["license_evidence"]})<br>',
                 info['changes'], '',
             ])
     return '\n'.join(out)
@@ -94,17 +98,20 @@ def index(rows):
     public = sum(bool(r.get('reuse')) for r in rows)
     papers = len({r['title'].casefold() for r in rows})
     out = [
-        '# 论文方法图与构图索引', '',
-        f'共 **{papers} 篇论文，{len(rows)} 幅图**。其中 [**{public} 幅附图和完整署名**](open-figures.md)，'
-        '其余提供具体版本的 PDF 页码链接。点击示例名称打开附有署名的图或论文原页。', '',
-        '[浏览器文件](../assets/papers.html) · [自绘结构索引](gallery.md) · [图号、裁切范围与来源记录](paper-figures.json)', '',
-        '请将浏览器文件连同其所在目录下载后打开。它可按主题、风格和许可筛选。'
-        '条目中的页码从 PDF 首页起算。作者版本与会议版可能不同，图号与许可均以所列版本为准。', '',
-        '“仅链接”表示本项目没有打包该图。部分预印本许可虽允许分享，插图内的照片、数据集样例或摘录还涉及独立来源。'
-        '同一论文中的不同图片分别判断。`file` 标示可用的本地路径，只有含有 `reuse` 的条目随公开版分发。', '',
+        '# Index of paper figures', '',
+        f'**{len(rows)} figures from {papers} papers** · [**{public} images with full credits**](open-figures.md). '
+        'Choose an example to see its credited image or open the corresponding PDF page.', '',
+        '[Offline browser](../assets/papers.html) · [Schematic index](gallery.md) · '
+        '[Figure numbers, crops and sources](paper-figures.json)', '',
+        'Open the browser from a local copy of the entire directory to filter by topic, style and license. '
+        'Count pages from the first PDF page. Figure numbers and licenses refer to the linked edition. '
+        'An author version may differ from the proceedings.', '',
+        '“Link only” means the public package omits that image. Photos, dataset samples and excerpts within a paper '
+        'may have separate rights. Review each figure individually. The `file` field points to a possible local copy. '
+        'Only records with `reuse` include a paper image in the public package.', '',
     ]
     for title, entries in group(rows):
-        out.extend([f'## {title}', '', '| 图例 | 版本与原页 | 共享方式 | 可以借鉴的画法 |',
+        out.extend([f'## {title}', '', '| Example | Paper and page | Access | What to look for |',
                     '|---|---|---|---|'])
         for r in entries:
             open_copy = bool(r.get('reuse'))
@@ -112,7 +119,7 @@ def index(rows):
             note = r['note'].replace('|', '&#124;')
             venue = f"{r['venue']} {r['year']}"
             out.append(f'| [{name(r)}]({target}) | [{venue} · p.{r["page"]}]({r["source"]}) | '
-                       f'{"CC BY 4.0" if open_copy else "仅链接"} | {note} |')
+                       f'{"CC BY 4.0" if open_copy else "Link only"} | {note} |')
         out.append('')
     return '\n'.join(out)
 

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="256" viewBox="0 0 600 256" lang="en" role="img" aria-labelledby="title desc">
+<title id="title">T02 · Sample one clip at two rates (schematic)</title>
+<desc id="desc">The fast stream sends lateral features to the slow stream. Both contribute to classification. Based on Feichtenhofer et al. · ICCV 2019 · Fig. 1.</desc>
+<defs>
+<marker id="arr-155a8e" viewBox="0 0 10 10" refX="9.2" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0.5 L10,5 L0,9.5 Z" fill="#155a8e"/></marker>
+<marker id="arr-45596b" viewBox="0 0 10 10" refX="9.2" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0.5 L10,5 L0,9.5 Z" fill="#45596b"/></marker>
+<marker id="arr-9c4a12" viewBox="0 0 10 10" refX="9.2" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0.5 L10,5 L0,9.5 Z" fill="#9c4a12"/></marker>
+<marker id="arr-087267" viewBox="0 0 10 10" refX="9.2" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0.5 L10,5 L0,9.5 Z" fill="#087267"/></marker>
+</defs>
+<g font-family="Liberation Sans, Arial, sans-serif">
+<rect x="0" y="0" width="600" height="256" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<g id="sampling">
+<text x="60" y="74.16" text-anchor="middle" font-size="21" font-weight="520" fill="#155a8e">Slow</text>
+<text x="60" y="171.16" text-anchor="middle" font-size="21" font-weight="520" fill="#087267">Fast</text>
+<polyline points="112,30 366,30" fill="none" stroke="#45596b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="112,24 112,36" fill="none" stroke="#45596b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="366,24 366,36" fill="none" stroke="#45596b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="239" y="20.8" text-anchor="middle" font-size="17" font-weight="520" fill="#1b2c3d">Same interval</text>
+<polyline points="112,67 366,67" fill="none" stroke="#8096a8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="112.0" cy="67" r="8" fill="#155a8e" stroke="none" stroke-width="1.5"/>
+<circle cx="239.0" cy="67" r="8" fill="#155a8e" stroke="none" stroke-width="1.5"/>
+<circle cx="366.0" cy="67" r="8" fill="#155a8e" stroke="none" stroke-width="1.5"/>
+<polyline points="375,67 407,67" fill="none" stroke="#45596b" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-45596b)"/>
+<polyline points="112,164 366,164" fill="none" stroke="#8096a8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="112.0" cy="164" r="8" fill="#087267" stroke="none" stroke-width="1.5"/>
+<circle cx="143.75" cy="164" r="8" fill="#087267" stroke="none" stroke-width="1.5"/>
+<circle cx="175.5" cy="164" r="8" fill="#087267" stroke="none" stroke-width="1.5"/>
+<circle cx="207.25" cy="164" r="8" fill="#087267" stroke="none" stroke-width="1.5"/>
+<circle cx="239.0" cy="164" r="8" fill="#087267" stroke="none" stroke-width="1.5"/>
+<circle cx="270.75" cy="164" r="8" fill="#087267" stroke="none" stroke-width="1.5"/>
+<circle cx="302.5" cy="164" r="8" fill="#087267" stroke="none" stroke-width="1.5"/>
+<circle cx="334.25" cy="164" r="8" fill="#087267" stroke="none" stroke-width="1.5"/>
+<circle cx="366.0" cy="164" r="8" fill="#087267" stroke="none" stroke-width="1.5"/>
+<polyline points="375,164 407,164" fill="none" stroke="#45596b" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-45596b)"/>
+</g>
+<g id="lateral-fusion">
+<rect x="410" y="43" width="85" height="48" rx="7" fill="#dcebf7" stroke="#155a8e" stroke-width="2"/>
+<text x="452.5" y="73.48" text-anchor="middle" font-size="17" font-weight="580" fill="#1b2c3d">Features</text>
+<rect x="410" y="140" width="85" height="48" rx="7" fill="#d7f1eb" stroke="#087267" stroke-width="2"/>
+<text x="452.5" y="170.48" text-anchor="middle" font-size="17" font-weight="580" fill="#1b2c3d">Features</text>
+<polyline points="451,139 451,94" fill="none" stroke="#087267" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-087267)"/>
+<text x="410" y="120.8" text-anchor="middle" font-size="17" font-weight="520" fill="#087267">Lateral</text>
+<polyline points="496,67 518,67 518,94 539,94" fill="none" stroke="#45596b" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-45596b)"/>
+<polyline points="496,164 518,164 518,138 539,138" fill="none" stroke="#45596b" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-45596b)"/>
+<rect x="542" y="74" width="46" height="84" rx="7" fill="#fff0d8" stroke="#9c4a12" stroke-width="2"/>
+<text x="565.0" y="122.8" text-anchor="middle" font-size="16" font-weight="580" fill="#1b2c3d">Class</text>
+
+<text x="300" y="230.8" text-anchor="middle" font-size="17" font-weight="520" fill="#45596b">Spacing shows sampling rate. Counts are illustrative.</text>
+</g>
+</g></svg>

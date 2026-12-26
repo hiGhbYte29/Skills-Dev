@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="256" viewBox="0 0 600 256" lang="en" role="img" aria-labelledby="title desc">
+<title id="title">S04 · Separate containment from navigation (schematic)</title>
+<desc id="desc">A semantic search narrows from floor to room to object. A location link identifies a reachable point on a route through stairs. Based on Werby et al. · RSS 2024 · Fig. 2, 5.</desc>
+<defs>
+<marker id="arr-155a8e" viewBox="0 0 10 10" refX="9.2" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0.5 L10,5 L0,9.5 Z" fill="#155a8e"/></marker>
+<marker id="arr-45596b" viewBox="0 0 10 10" refX="9.2" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0.5 L10,5 L0,9.5 Z" fill="#45596b"/></marker>
+<marker id="arr-9c4a12" viewBox="0 0 10 10" refX="9.2" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0.5 L10,5 L0,9.5 Z" fill="#9c4a12"/></marker>
+<marker id="arr-087267" viewBox="0 0 10 10" refX="9.2" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0.5 L10,5 L0,9.5 Z" fill="#087267"/></marker>
+</defs>
+<g font-family="Liberation Sans, Arial, sans-serif">
+<rect x="0" y="0" width="600" height="256" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<g id="semantic-ownership">
+<text x="55" y="60.82" text-anchor="middle" font-size="20" font-weight="690" fill="#155a8e">Tree</text>
+<rect x="103" y="30" width="116" height="48" rx="7" fill="#dcebf7" stroke="#155a8e" stroke-width="2"/>
+<text x="161.0" y="60.82" text-anchor="middle" font-size="20" font-weight="580" fill="#1b2c3d">Floor</text>
+<rect x="281" y="30" width="116" height="48" rx="7" fill="#dcebf7" stroke="#155a8e" stroke-width="2"/>
+<text x="339.0" y="60.82" text-anchor="middle" font-size="20" font-weight="580" fill="#1b2c3d">Room</text>
+<rect x="460" y="30" width="116" height="48" rx="7" fill="#dcebf7" stroke="#155a8e" stroke-width="2"/>
+<text x="518.0" y="60.82" text-anchor="middle" font-size="20" font-weight="580" fill="#1b2c3d">Object</text>
+<polyline points="219,54 281,54" fill="none" stroke="#155a8e" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="397,54 459,54" fill="none" stroke="#155a8e" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="518,79 518,151" fill="none" stroke="#45596b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 5"/>
+<text x="457" y="125.14" text-anchor="middle" font-size="18" font-weight="520" fill="#45596b">Location link</text>
+</g>
+<g id="navigable-path">
+<text x="55" y="187.82" text-anchor="middle" font-size="20" font-weight="690" fill="#087267">Route</text>
+<polyline points="133,197 234,197 319,181 376,159 507,159" fill="none" stroke="#087267" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-087267)"/>
+<circle cx="133" cy="197" r="7" fill="#d7f1eb" stroke="#087267" stroke-width="2.5"/>
+<circle cx="234" cy="197" r="7" fill="#d7f1eb" stroke="#087267" stroke-width="2.5"/>
+<circle cx="319" cy="181" r="7" fill="#d7f1eb" stroke="#087267" stroke-width="2.5"/>
+<circle cx="376" cy="159" r="7" fill="#d7f1eb" stroke="#087267" stroke-width="2.5"/>
+<circle cx="518" cy="159" r="7" fill="#d7f1eb" stroke="#087267" stroke-width="2.5"/>
+<text x="133" y="229.14" text-anchor="middle" font-size="18" font-weight="520" fill="#1b2c3d">Start</text>
+<text x="317" y="217.14" text-anchor="middle" font-size="18" font-weight="520" fill="#1b2c3d">Stairs</text>
+<text x="518" y="196.14" text-anchor="middle" font-size="18" font-weight="520" fill="#1b2c3d">Goal</text>
+</g>
+</g></svg>

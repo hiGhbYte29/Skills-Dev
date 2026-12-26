@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="256" viewBox="0 0 600 256" lang="en" role="img" aria-labelledby="title desc">
+<title id="title">L02 · Match features at target positions (schematic)</title>
+<desc id="desc">Predict features from context and position. Compare with full-image features at the same positions using L2. EMA updates the target encoder. Based on Assran et al. · CVPR 2023 · Fig. 3, 4.</desc>
+<defs>
+<marker id="arr-155a8e" viewBox="0 0 10 10" refX="9.2" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0.5 L10,5 L0,9.5 Z" fill="#155a8e"/></marker>
+<marker id="arr-45596b" viewBox="0 0 10 10" refX="9.2" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0.5 L10,5 L0,9.5 Z" fill="#45596b"/></marker>
+<marker id="arr-9c4a12" viewBox="0 0 10 10" refX="9.2" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0.5 L10,5 L0,9.5 Z" fill="#9c4a12"/></marker>
+<marker id="arr-087267" viewBox="0 0 10 10" refX="9.2" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0.5 L10,5 L0,9.5 Z" fill="#087267"/></marker>
+</defs>
+<g font-family="Liberation Sans, Arial, sans-serif">
+<rect x="0" y="0" width="600" height="256" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<g id="context">
+<rect x="8" y="36" width="97" height="50" rx="7" fill="#eef2f5" stroke="#45596b" stroke-width="2"/>
+<text x="56.5" y="67.48" text-anchor="middle" font-size="19" font-weight="580" fill="#1b2c3d">Visible</text>
+<polyline points="106,61 131,61" fill="none" stroke="#45596b" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-45596b)"/>
+<rect x="134" y="33" width="133" height="56" rx="7" fill="#dcebf7" stroke="#155a8e" stroke-width="2"/>
+<text x="200.5" y="67.82" text-anchor="middle" font-size="20" font-weight="580" fill="#1b2c3d">Context</text>
+<polyline points="268,69 320,69" fill="none" stroke="#45596b" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-45596b)"/>
+<rect x="323" y="49" width="119" height="44" rx="7" fill="#dcebf7" stroke="#155a8e" stroke-width="2"/>
+<text x="382.5" y="77.82" text-anchor="middle" font-size="20" font-weight="580" fill="#1b2c3d">Predict</text>
+<text x="382" y="22.8" text-anchor="middle" font-size="17" font-weight="520" fill="#155a8e">Target IDs</text>
+<polyline points="382,30 382,46" fill="none" stroke="#155a8e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-155a8e)"/>
+<polyline points="443,71 532,71 532,99" fill="none" stroke="#45596b" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-45596b)"/>
+</g>
+<g id="target">
+<rect x="8" y="166" width="97" height="50" rx="7" fill="#eef2f5" stroke="#45596b" stroke-width="2"/>
+<text x="56.5" y="197.48" text-anchor="middle" font-size="19" font-weight="580" fill="#1b2c3d">Full</text>
+<polyline points="106,191 131,191" fill="none" stroke="#45596b" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-45596b)"/>
+<rect x="134" y="163" width="133" height="56" rx="7" fill="#d7f1eb" stroke="#087267" stroke-width="2"/>
+<text x="200.5" y="197.82" text-anchor="middle" font-size="20" font-weight="580" fill="#1b2c3d">Target</text>
+<polyline points="268,191 320,191" fill="none" stroke="#45596b" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-45596b)"/>
+<rect x="323" y="166" width="119" height="50" rx="7" fill="#d7f1eb" stroke="#087267" stroke-width="2"/>
+<text x="382.5" y="197.82" text-anchor="middle" font-size="20" font-weight="580" fill="#1b2c3d">Select</text>
+<polyline points="443,191 532,191 532,156" fill="none" stroke="#087267" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-087267)"/>
+<text x="490" y="220.8" text-anchor="middle" font-size="17" font-weight="520" fill="#087267">Stop grad.</text>
+</g>
+<g id="target-parameters-and-loss">
+<polyline points="199,90 199,160" fill="none" stroke="#9c4a12" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5" marker-end="url(#arr-9c4a12)"/>
+<text x="231" y="131.14" text-anchor="middle" font-size="18" font-weight="520" fill="#9c4a12">EMA</text>
+<rect x="482" y="102" width="100" height="51" rx="7" fill="#fff0d8" stroke="#9c4a12" stroke-width="2"/>
+<text x="532.0" y="133.98" text-anchor="middle" font-size="19" font-weight="580" fill="#1b2c3d">L2 loss</text>
+</g>
+</g></svg>

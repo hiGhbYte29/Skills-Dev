@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="256" viewBox="0 0 600 256" lang="en" role="img" aria-labelledby="title desc">
+<title id="title">R02 · Close the loop from map to action (schematic)</title>
+<desc id="desc">Sensors update the map and pose. A global policy sets a goal, a planner produces a subgoal and local action brings a new observation. Based on Chaplot et al. · ICLR 2020 · Fig. 1, 2.</desc>
+<defs>
+<marker id="arr-155a8e" viewBox="0 0 10 10" refX="9.2" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0.5 L10,5 L0,9.5 Z" fill="#155a8e"/></marker>
+<marker id="arr-45596b" viewBox="0 0 10 10" refX="9.2" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0.5 L10,5 L0,9.5 Z" fill="#45596b"/></marker>
+<marker id="arr-9c4a12" viewBox="0 0 10 10" refX="9.2" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0.5 L10,5 L0,9.5 Z" fill="#9c4a12"/></marker>
+<marker id="arr-087267" viewBox="0 0 10 10" refX="9.2" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0.5 L10,5 L0,9.5 Z" fill="#087267"/></marker>
+</defs>
+<g font-family="Liberation Sans, Arial, sans-serif">
+<rect x="0" y="0" width="600" height="256" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<g id="planning">
+<rect x="11" y="35" width="120" height="57" rx="7" fill="#eef2f5" stroke="#45596b" stroke-width="2"/>
+<text x="71.0" y="58.48" text-anchor="middle" font-size="19" font-weight="580" fill="#1b2c3d">Input</text>
+<text x="71.0" y="81.47" text-anchor="middle" font-size="19" font-weight="580" fill="#1b2c3d">Sensors</text>
+<polyline points="132,63 156,63" fill="none" stroke="#45596b" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-45596b)"/>
+<rect x="159" y="35" width="112" height="57" rx="7" fill="#dcebf7" stroke="#155a8e" stroke-width="2"/>
+<text x="215.0" y="58.48" text-anchor="middle" font-size="19" font-weight="580" fill="#1b2c3d">Update</text>
+<text x="215.0" y="81.47" text-anchor="middle" font-size="19" font-weight="580" fill="#1b2c3d">map, pose</text>
+<polyline points="272,63 322,63" fill="none" stroke="#45596b" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-45596b)"/>
+<rect x="325" y="35" width="102" height="57" rx="7" fill="#dcebf7" stroke="#155a8e" stroke-width="2"/>
+<text x="376.0" y="69.98" text-anchor="middle" font-size="19" font-weight="580" fill="#1b2c3d">Far goal</text>
+<polyline points="428,63 478,63" fill="none" stroke="#45596b" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-45596b)"/>
+<rect x="481" y="35" width="105" height="57" rx="7" fill="#dcebf7" stroke="#155a8e" stroke-width="2"/>
+<text x="533.5" y="69.98" text-anchor="middle" font-size="19" font-weight="580" fill="#1b2c3d">Subgoal</text>
+<text x="298" y="21.8" text-anchor="middle" font-size="17" font-weight="520" fill="#155a8e">Global policy</text>
+<text x="454" y="21.8" text-anchor="middle" font-size="17" font-weight="520" fill="#155a8e">Planner</text>
+</g>
+<g id="act-and-observe">
+<polyline points="534,93 534,161" fill="none" stroke="#45596b" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-45596b)"/>
+<rect x="477" y="164" width="112" height="53" rx="7" fill="#d7f1eb" stroke="#087267" stroke-width="2"/>
+<text x="533.0" y="197.32" text-anchor="middle" font-size="17" font-weight="580" fill="#1b2c3d">Local policy</text>
+<polyline points="71,93 71,126 508,126 508,161" fill="none" stroke="#155a8e" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-155a8e)"/>
+<text x="280" y="118.14" text-anchor="middle" font-size="18" font-weight="520" fill="#155a8e">Observation</text>
+<polyline points="476,190 353,190" fill="none" stroke="#087267" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-087267)"/>
+<text x="415" y="178.14" text-anchor="middle" font-size="18" font-weight="520" fill="#087267">Act</text>
+<rect x="235" y="164" width="115" height="53" rx="7" fill="#eef2f5" stroke="#45596b" stroke-width="2"/>
+<text x="292.5" y="197.66" text-anchor="middle" font-size="21" font-weight="580" fill="#1b2c3d">World</text>
+<polyline points="234,190 39,190 39,95" fill="none" stroke="#087267" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-087267)"/>
+<text x="133" y="219.48" text-anchor="middle" font-size="19" font-weight="520" fill="#087267">New input</text>
+</g>
+</g></svg>

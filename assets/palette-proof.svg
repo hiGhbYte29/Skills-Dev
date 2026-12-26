@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180mm" height="134mm" viewBox="0 0 1800 1340" font-family="Liberation Sans, Arial, sans-serif" xml:lang="en" role="img" aria-labelledby="title description">
+<title id="title">Color vision and print proofs</title>
+<desc id="description">The same three steps under five viewing conditions. The closest pair of primary colors appears at the right of each row.</desc>
+<rect x="0" y="0" width="1800" height="1340" fill="#FFFFFF" stroke="none" stroke-width="0" rx="0"/>
+<g id="heading" transform="translate(0 0)">
+<text x="43" y="75" font-size="49" fill="#182737" font-weight="700" text-anchor="start">Color vision and print proofs</text>
+<text x="1755" y="72" font-size="30" fill="#445364" font-weight="700" text-anchor="end">180 mm wide    /    Worked example</text>
+<text x="43" y="136" font-size="27" fill="#445364" font-weight="400" text-anchor="start">Follow the dot, square and diamond in each row. The closest colors on the right need separate labels.</text>
+<line x1="43" y1="184" x2="1757" y2="184" stroke="#BCC6CE" stroke-width="2"/>
+<text x="43" y="242" font-size="28" fill="#182737" font-weight="700" text-anchor="start">Condition</text>
+<text x="373" y="242" font-size="28" fill="#182737" font-weight="700" text-anchor="middle" font-family="DejaVu Sans Mono, Consolas, monospace">P036</text>
+<text x="762" y="242" font-size="28" fill="#182737" font-weight="700" text-anchor="middle" font-family="DejaVu Sans Mono, Consolas, monospace">P056</text>
+<text x="1151" y="242" font-size="28" fill="#182737" font-weight="700" text-anchor="middle" font-family="DejaVu Sans Mono, Consolas, monospace">P045</text>
+<text x="1555" y="242" font-size="28" fill="#182737" font-weight="700" text-anchor="middle">Closest colors</text>
+</g>
+<g id="normal" transform="translate(0 282)">
+<text x="43" y="50" font-size="28" fill="#182737" font-weight="700" text-anchor="start">Original</text>
+<text x="43" y="99" font-size="25" fill="#445364" font-weight="400" text-anchor="start">sRGB</text>
+<g id="normal-P036" transform="translate(238 12)">
+<rect x="0" y="0" width="270" height="100" fill="#D7F2ED" stroke="#237469" stroke-width="3.4" rx="5"/>
+<circle cx="48" cy="50" r="21" fill="#138678" stroke="none" stroke-width="0"/>
+<text x="93" y="61" font-size="31" fill="#182737" font-weight="700" text-anchor="start">History</text>
+</g>
+<line x1="520" y1="62" x2="600" y2="62" stroke="#003F86" stroke-width="3.5"/>
+<path d="M597 53 L615 62 L597 71 Z" fill="#003F86" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<g id="normal-P056" transform="translate(627 12)">
+<rect x="0" y="0" width="270" height="100" fill="#DCEAFF" stroke="#3E608E" stroke-width="3.4" rx="5"/>
+<rect x="28" y="30" width="40" height="40" fill="#234C83" stroke="none" stroke-width="0" rx="0"/>
+<text x="93" y="61" font-size="31" fill="#182737" font-weight="700" text-anchor="start">Forward</text>
+</g>
+<line x1="909" y1="62" x2="989" y2="62" stroke="#003F86" stroke-width="3.5"/>
+<path d="M986 53 L1004 62 L986 71 Z" fill="#003F86" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<g id="normal-P045" transform="translate(1016 12)">
+<rect x="0" y="0" width="270" height="100" fill="#FFECD6" stroke="#986416" stroke-width="3.4" rx="5"/>
+<path d="M48 25 l25 25 l-25 25 l-25 -25 Z" fill="#E9A347" stroke="#754900" stroke-width="3.25" stroke-linejoin="round"/>
+<text x="93" y="61" font-size="31" fill="#182737" font-weight="700" text-anchor="start">Predicted</text>
+</g>
+<rect x="1385" y="6" width="158" height="70" fill="#FDBC11" stroke="none" stroke-width="0" rx="0"/>
+<text x="1464" y="116" font-size="26" fill="#182737" font-weight="400" text-anchor="middle" font-family="DejaVu Sans Mono, Consolas, monospace">P020</text>
+<rect x="1567" y="6" width="158" height="70" fill="#CFD13B" stroke="none" stroke-width="0" rx="0"/>
+<text x="1646" y="116" font-size="26" fill="#182737" font-weight="400" text-anchor="middle" font-family="DejaVu Sans Mono, Consolas, monospace">P025</text>
+<line x1="43" y1="150" x2="1757" y2="150" stroke="#BCC6CE" stroke-width="2"/>
+</g>
+<g id="gray" transform="translate(0 459)">
+<text x="43" y="50" font-size="28" fill="#182737" font-weight="700" text-anchor="start">Grayscale</text>
+<text x="43" y="99" font-size="25" fill="#445364" font-weight="400" text-anchor="start">Luminance</text>
+<g id="gray-P036" transform="translate(238 12)">
+<rect x="0" y="0" width="270" height="100" fill="#ECECEC" stroke="#686868" stroke-width="3.4" rx="5"/>
+<circle cx="48" cy="50" r="21" fill="#777777" stroke="none" stroke-width="0"/>
+<text x="93" y="61" font-size="31" fill="#262626" font-weight="700" text-anchor="start">History</text>
+</g>
+<line x1="520" y1="62" x2="600" y2="62" stroke="#414141" stroke-width="3.5"/>
+<path d="M597 53 L615 62 L597 71 Z" fill="#414141" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<g id="gray-P056" transform="translate(627 12)">
+<rect x="0" y="0" width="270" height="100" fill="#E9E9E9" stroke="#5F5F5F" stroke-width="3.4" rx="5"/>
+<rect x="28" y="30" width="40" height="40" fill="#4C4C4C" stroke="none" stroke-width="0" rx="0"/>
+<text x="93" y="61" font-size="31" fill="#262626" font-weight="700" text-anchor="start">Forward</text>
+</g>
+<line x1="909" y1="62" x2="989" y2="62" stroke="#414141" stroke-width="3.5"/>
+<path d="M986 53 L1004 62 L986 71 Z" fill="#414141" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<g id="gray-P045" transform="translate(1016 12)">
+<rect x="0" y="0" width="270" height="100" fill="#EFEFEF" stroke="#6F6F6F" stroke-width="3.4" rx="5"/>
+<path d="M48 25 l25 25 l-25 25 l-25 -25 Z" fill="#B1B1B1" stroke="#535353" stroke-width="3.25" stroke-linejoin="round"/>
+<text x="93" y="61" font-size="31" fill="#262626" font-weight="700" text-anchor="start">Predicted</text>
+</g>
+<rect x="1385" y="6" width="158" height="70" fill="#EAEAEA" stroke="none" stroke-width="0" rx="0"/>
+<text x="1464" y="116" font-size="26" fill="#182737" font-weight="400" text-anchor="middle" font-family="DejaVu Sans Mono, Consolas, monospace">P024</text>
+<rect x="1567" y="6" width="158" height="70" fill="#EBEBEB" stroke="none" stroke-width="0" rx="0"/>
+<text x="1646" y="116" font-size="26" fill="#182737" font-weight="400" text-anchor="middle" font-family="DejaVu Sans Mono, Consolas, monospace">P098</text>
+<line x1="43" y1="150" x2="1757" y2="150" stroke="#BCC6CE" stroke-width="2"/>
+</g>
+<g id="protan" transform="translate(0 636)">
+<text x="43" y="50" font-size="28" fill="#182737" font-weight="700" text-anchor="start">Protan</text>
+<text x="43" y="99" font-size="25" fill="#445364" font-weight="400" text-anchor="start">L cones</text>
+<g id="protan-P036" transform="translate(238 12)">
+<rect x="0" y="0" width="270" height="100" fill="#EFEFED" stroke="#6F6D69" stroke-width="3.4" rx="5"/>
+<circle cx="48" cy="50" r="21" fill="#7F7D77" stroke="none" stroke-width="0"/>
+<text x="93" y="61" font-size="31" fill="#212838" font-weight="700" text-anchor="start">History</text>
+</g>
+<line x1="520" y1="62" x2="600" y2="62" stroke="#0B4789" stroke-width="3.5"/>
+<path d="M597 53 L615 62 L597 71 Z" fill="#0B4789" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<g id="protan-P056" transform="translate(627 12)">
+<rect x="0" y="0" width="270" height="100" fill="#E3EBFF" stroke="#4D6390" stroke-width="3.4" rx="5"/>
+<rect x="28" y="30" width="40" height="40" fill="#325185" stroke="none" stroke-width="0" rx="0"/>
+<text x="93" y="61" font-size="31" fill="#212838" font-weight="700" text-anchor="start">Forward</text>
+</g>
+<line x1="909" y1="62" x2="989" y2="62" stroke="#0B4789" stroke-width="3.5"/>
+<path d="M986 53 L1004 62 L986 71 Z" fill="#0B4789" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<g id="protan-P045" transform="translate(1016 12)">
+<rect x="0" y="0" width="270" height="100" fill="#F3ECD5" stroke="#766704" stroke-width="3.4" rx="5"/>
+<path d="M48 25 l25 25 l-25 25 l-25 -25 Z" fill="#BBA73C" stroke="#584C00" stroke-width="3.25" stroke-linejoin="round"/>
+<text x="93" y="61" font-size="31" fill="#212838" font-weight="700" text-anchor="start">Predicted</text>
+</g>
+<rect x="1385" y="6" width="158" height="70" fill="#E3C700" stroke="none" stroke-width="0" rx="0"/>
+<text x="1464" y="116" font-size="26" fill="#182737" font-weight="400" text-anchor="middle" font-family="DejaVu Sans Mono, Consolas, monospace">P022</text>
+<rect x="1567" y="6" width="158" height="70" fill="#E2C81E" stroke="none" stroke-width="0" rx="0"/>
+<text x="1646" y="116" font-size="26" fill="#182737" font-weight="400" text-anchor="middle" font-family="DejaVu Sans Mono, Consolas, monospace">P025</text>
+<line x1="43" y1="150" x2="1757" y2="150" stroke="#BCC6CE" stroke-width="2"/>
+</g>
+<g id="deutan" transform="translate(0 813)">
+<text x="43" y="50" font-size="28" fill="#182737" font-weight="700" text-anchor="start">Deutan</text>
+<text x="43" y="99" font-size="25" fill="#445364" font-weight="400" text-anchor="start">M cones</text>
+<g id="deutan-P036" transform="translate(238 12)">
+<rect x="0" y="0" width="270" height="100" fill="#EAEBED" stroke="#63656A" stroke-width="3.4" rx="5"/>
+<circle cx="48" cy="50" r="21" fill="#717379" stroke="none" stroke-width="0"/>
+<text x="93" y="61" font-size="31" fill="#1D2437" font-weight="700" text-anchor="start">History</text>
+</g>
+<line x1="520" y1="62" x2="600" y2="62" stroke="#003C85" stroke-width="3.5"/>
+<path d="M597 53 L615 62 L597 71 Z" fill="#003C85" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<g id="deutan-P056" transform="translate(627 12)">
+<rect x="0" y="0" width="270" height="100" fill="#E0E7FF" stroke="#435B8D" stroke-width="3.4" rx="5"/>
+<rect x="28" y="30" width="40" height="40" fill="#234882" stroke="none" stroke-width="0" rx="0"/>
+<text x="93" y="61" font-size="31" fill="#1D2437" font-weight="700" text-anchor="start">Forward</text>
+</g>
+<line x1="909" y1="62" x2="989" y2="62" stroke="#003C85" stroke-width="3.5"/>
+<path d="M986 53 L1004 62 L986 71 Z" fill="#003C85" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<g id="deutan-P045" transform="translate(1016 12)">
+<rect x="0" y="0" width="270" height="100" fill="#F8F1D6" stroke="#827419" stroke-width="3.4" rx="5"/>
+<path d="M48 25 l25 25 l-25 25 l-25 -25 Z" fill="#CBB849" stroke="#625702" stroke-width="3.25" stroke-linejoin="round"/>
+<text x="93" y="61" font-size="31" fill="#1D2437" font-weight="700" text-anchor="start">Predicted</text>
+</g>
+<rect x="1385" y="6" width="158" height="70" fill="#E6CD21" stroke="none" stroke-width="0" rx="0"/>
+<text x="1464" y="116" font-size="26" fill="#182737" font-weight="400" text-anchor="middle" font-family="DejaVu Sans Mono, Consolas, monospace">P020</text>
+<rect x="1567" y="6" width="158" height="70" fill="#E7CF32" stroke="none" stroke-width="0" rx="0"/>
+<text x="1646" y="116" font-size="26" fill="#182737" font-weight="400" text-anchor="middle" font-family="DejaVu Sans Mono, Consolas, monospace">P023</text>
+<line x1="43" y1="150" x2="1757" y2="150" stroke="#BCC6CE" stroke-width="2"/>
+</g>
+<g id="tritan" transform="translate(0 990)">
+<text x="43" y="50" font-size="28" fill="#182737" font-weight="700" text-anchor="start">Tritan</text>
+<text x="43" y="99" font-size="25" fill="#445364" font-weight="400" text-anchor="start">S cones</text>
+<g id="tritan-P036" transform="translate(238 12)">
+<rect x="0" y="0" width="270" height="100" fill="#D0F3F0" stroke="#007671" stroke-width="3.4" rx="5"/>
+<circle cx="48" cy="50" r="21" fill="#008982" stroke="none" stroke-width="0"/>
+<text x="93" y="61" font-size="31" fill="#0A2B2C" font-weight="700" text-anchor="start">History</text>
+</g>
+<line x1="520" y1="62" x2="600" y2="62" stroke="#00515C" stroke-width="3.5"/>
+<path d="M597 53 L615 62 L597 71 Z" fill="#00515C" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<g id="tritan-P056" transform="translate(627 12)">
+<rect x="0" y="0" width="270" height="100" fill="#D4EEF1" stroke="#0A6A70" stroke-width="3.4" rx="5"/>
+<rect x="28" y="30" width="40" height="40" fill="#005961" stroke="none" stroke-width="0" rx="0"/>
+<text x="93" y="61" font-size="31" fill="#0A2B2C" font-weight="700" text-anchor="start">Forward</text>
+</g>
+<line x1="909" y1="62" x2="989" y2="62" stroke="#00515C" stroke-width="3.5"/>
+<path d="M986 53 L1004 62 L986 71 Z" fill="#00515C" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<g id="tritan-P045" transform="translate(1016 12)">
+<rect x="0" y="0" width="270" height="100" fill="#FFE7E6" stroke="#A65756" stroke-width="3.4" rx="5"/>
+<path d="M48 25 l25 25 l-25 25 l-25 -25 Z" fill="#FD928F" stroke="#813E3D" stroke-width="3.25" stroke-linejoin="round"/>
+<text x="93" y="61" font-size="31" fill="#0A2B2C" font-weight="700" text-anchor="start">Predicted</text>
+</g>
+<rect x="1385" y="6" width="158" height="70" fill="#00FDEB" stroke="none" stroke-width="0" rx="0"/>
+<text x="1464" y="116" font-size="26" fill="#182737" font-weight="400" text-anchor="middle" font-family="DejaVu Sans Mono, Consolas, monospace">P072</text>
+<rect x="1567" y="6" width="158" height="70" fill="#00F8F2" stroke="none" stroke-width="0" rx="0"/>
+<text x="1646" y="116" font-size="26" fill="#182737" font-weight="400" text-anchor="middle" font-family="DejaVu Sans Mono, Consolas, monospace">P096</text>
+<line x1="43" y1="150" x2="1757" y2="150" stroke="#BCC6CE" stroke-width="2"/>
+</g>
+<g id="notes" transform="translate(0 0)">
+<text x="43" y="1205" font-size="28" fill="#182737" font-weight="700" text-anchor="start">Notes</text>
+<text x="204" y="1205" font-size="27" fill="#445364" font-weight="400" text-anchor="start">The dark diamond outline and label identify predictions. Pale fills look similar in gray, so use them for grouping.</text>
+<text x="204" y="1260" font-size="25" fill="#445364" font-weight="400" text-anchor="start">The last three rows use the highest tabulated severity from Machado et al. Readers, displays and paper can differ.</text>
+<text x="204" y="1312" font-size="25" fill="#445364" font-weight="400" text-anchor="start">Look up the paired IDs in palette.csv. See the palette guide for color distances and contrast measurements.</text>
+</g>
+</svg>

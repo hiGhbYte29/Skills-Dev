@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="180mm" height="99mm" viewBox="0 0 1520 836">
-<title>AI Method Figures · 分区流程图</title>
-<desc>Codex 对照 SKILL.md 和参考图库，结合原始材料与风格要求规划信息流。figure_styles.py 和 diagram.py 用原生图元生成可编辑 SVG。publish.py 检查引用、转曲并渲染。Codex 复核语义和缩印表现，有问题就回到源图修订。</desc>
+<title>AI Method Figures · Workflow panels</title>
+<desc>Codex uses SKILL.md, the reference library and the requested style to plan the information flow. figure_styles.py and diagram.py build an editable SVG from vector primitives. publish.py checks references, outlines text and renders the figure. Codex verifies the meaning and print proof, then revises the source if necessary.</desc>
 <defs>
 <marker id="head-67429C-10" viewBox="0 0 16 16" markerWidth="10" markerHeight="10" refX="15" refY="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L16 8 L0 16 L3 8 Z" fill="#67429C"/></marker>
 <marker id="head-135C94-10" viewBox="0 0 16 16" markerWidth="10" markerHeight="10" refX="15" refY="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L16 8 L0 16 L3 8 Z" fill="#135C94"/></marker>
@@ -9,85 +9,85 @@
 <marker id="head-67429C-15" viewBox="0 0 16 16" markerWidth="15" markerHeight="15" refX="15" refY="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L16 8 L0 16 L3 8 Z" fill="#67429C"/></marker>
 </defs>
 <rect width="1520" height="836" fill="#FFFFFF"/>
-<metadata data-figure-style="panels">分区流程图</metadata>
-<g id="panel-001" data-role="panel" inkscape:label="A   提供材料"><title>A   提供材料</title>
+<metadata data-figure-style="panels">Workflow panels</metadata>
+<g id="panel-001" data-role="panel" inkscape:label="A   Supply inputs"><title>A   Supply inputs</title>
 <rect x="31" y="30" width="569" height="335" rx="15" fill="#F2F7F6" stroke="#7FB0AA" stroke-width="2.1"/>
-<text id="label-002" data-role="label" x="59" y="93.96" font-family="Noto Sans CJK SC, sans-serif" font-size="36" font-weight="700" fill="#09675B" text-anchor="start" xml:space="preserve">A   提供材料</text>
-<text id="label-003" data-role="label" x="572" y="91" font-family="Noto Sans CJK SC, sans-serif" font-size="25" font-weight="400" fill="#455969" text-anchor="end" xml:space="preserve">用户与对话</text>
+<text id="label-002" data-role="label" x="59" y="93.24" font-family="Liberation Sans, sans-serif" font-size="36" font-weight="700" fill="#09675B" text-anchor="start" xml:space="preserve">A   Supply inputs</text>
+<text id="label-003" data-role="label" x="572" y="90.5" font-family="Liberation Sans, sans-serif" font-size="25" font-weight="400" fill="#455969" text-anchor="end" xml:space="preserve">User and Codex</text>
 <polyline points="59,122 572,122" fill="none" stroke="#B0CECB" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
 </g>
-<g id="panel-004" data-role="panel" inkscape:label="B   规划与绘制"><title>B   规划与绘制</title>
+<g id="panel-004" data-role="panel" inkscape:label="B   Plan and draw"><title>B   Plan and draw</title>
 <rect x="683" y="30" width="806" height="335" rx="15" fill="#F3F7F9" stroke="#84AAC7" stroke-width="2.1"/>
-<text id="label-005" data-role="label" x="711" y="93.96" font-family="Noto Sans CJK SC, sans-serif" font-size="36" font-weight="700" fill="#135C94" text-anchor="start" xml:space="preserve">B   规划与绘制</text>
-<text id="label-006" data-role="label" x="1461" y="91" font-family="Noto Sans CJK SC, sans-serif" font-size="25" font-weight="400" fill="#455969" text-anchor="end" xml:space="preserve">Codex 与绘图脚本</text>
+<text id="label-005" data-role="label" x="711" y="93.24" font-family="Liberation Sans, sans-serif" font-size="36" font-weight="700" fill="#135C94" text-anchor="start" xml:space="preserve">B   Plan and draw</text>
+<text id="label-006" data-role="label" x="1461" y="90.5" font-family="Liberation Sans, sans-serif" font-size="25" font-weight="400" fill="#455969" text-anchor="end" xml:space="preserve">Codex and scripts</text>
 <polyline points="711,122 1461,122" fill="none" stroke="#B3CBDD" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
 </g>
-<g id="panel-007" data-role="panel" inkscape:label="C   发布与复核"><title>C   发布与复核</title>
+<g id="panel-007" data-role="panel" inkscape:label="C   Publish and review"><title>C   Publish and review</title>
 <rect x="683" y="457" width="806" height="345" rx="15" fill="#F7F5FA" stroke="#B09DCC" stroke-width="2.1"/>
-<text id="label-008" data-role="label" x="711" y="520.96" font-family="Noto Sans CJK SC, sans-serif" font-size="36" font-weight="700" fill="#67429C" text-anchor="start" xml:space="preserve">C   发布与复核</text>
-<text id="label-009" data-role="label" x="1461" y="518" font-family="Noto Sans CJK SC, sans-serif" font-size="25" font-weight="400" fill="#455969" text-anchor="end" xml:space="preserve">脚本检查与读图</text>
+<text id="label-008" data-role="label" x="711" y="520.24" font-family="Liberation Sans, sans-serif" font-size="36" font-weight="700" fill="#67429C" text-anchor="start" xml:space="preserve">C   Publish and review</text>
+<text id="label-009" data-role="label" x="1461" y="517.5" font-family="Liberation Sans, sans-serif" font-size="25" font-weight="400" fill="#455969" text-anchor="end" xml:space="preserve">Checks and inspection</text>
 <polyline points="711,549 1461,549" fill="none" stroke="#CEC3DF" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
 </g>
-<g id="panel-010" data-role="panel" inkscape:label="D   交付文件"><title>D   交付文件</title>
+<g id="panel-010" data-role="panel" inkscape:label="D   Deliver files"><title>D   Deliver files</title>
 <rect x="31" y="457" width="569" height="345" rx="15" fill="#FAF5F4" stroke="#C99E8C" stroke-width="2.1"/>
-<text id="label-011" data-role="label" x="59" y="520.96" font-family="Noto Sans CJK SC, sans-serif" font-size="36" font-weight="700" fill="#974422" text-anchor="start" xml:space="preserve">D   交付文件</text>
-<text id="label-012" data-role="label" x="572" y="518" font-family="Noto Sans CJK SC, sans-serif" font-size="25" font-weight="400" fill="#455969" text-anchor="end" xml:space="preserve">三种用途</text>
+<text id="label-011" data-role="label" x="59" y="520.24" font-family="Liberation Sans, sans-serif" font-size="36" font-weight="700" fill="#974422" text-anchor="start" xml:space="preserve">D   Deliver files</text>
+<text id="label-012" data-role="label" x="572" y="517.5" font-family="Liberation Sans, sans-serif" font-size="25" font-weight="400" fill="#455969" text-anchor="end" xml:space="preserve">Three uses</text>
 <polyline points="59,549 572,549" fill="none" stroke="#DEC3B8" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
 </g>
-<g id="request" data-role="node" inkscape:label="取证与选择"><title>取证与选择</title>
-<g id="node-013" data-role="node" inkscape:label="文稿里的双分支草图" transform="translate(72 162) scale(0.94)"><title>文稿里的双分支草图</title>
+<g id="request" data-role="node" inkscape:label="Collect evidence and select a style"><title>Collect evidence and select a style</title>
+<g id="node-013" data-role="node" inkscape:label="Two-branch sketch in a manuscript" transform="translate(72 162) scale(0.94)"><title>Two-branch sketch in a manuscript</title>
 <polygon points="0,0 145,0 174,29 174,162 0,162" fill="#FFFFFF" stroke="#455969" stroke-width="2.2" stroke-linejoin="round"/>
 <polygon points="145,0 145,29 174,29" fill="#E1E4E7" stroke="#455969" stroke-width="2.2" stroke-linejoin="round"/>
 <polyline points="17,20 77,20" fill="none" stroke="#455969" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
 <polyline points="17,36 127,36" fill="none" stroke="#9CA7B0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
 <polyline points="17,48 97,48" fill="none" stroke="#9CA7B0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
 <rect x="20" y="90" width="38" height="32" rx="0" fill="#F0F2F3" stroke="#455969" stroke-width="2"/>
-<polyline id="link-014" data-role="edge" inkscape:label="示意分支" points="58,106 83,106 83,78 113,78" fill="none" stroke="#67429C" stroke-width="2" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#head-67429C-10)"><title>示意分支</title></polyline>
+<polyline id="link-014" data-role="edge" inkscape:label="Example branch" points="58,106 83,106 83,78 113,78" fill="none" stroke="#67429C" stroke-width="2" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#head-67429C-10)"><title>Example branch</title></polyline>
 <rect x="120" y="65" width="34" height="26" rx="0" fill="#EDE8F3" stroke="#67429C" stroke-width="2"/>
-<polyline id="link-015" data-role="edge" inkscape:label="示意分支" points="58,106 83,106 83,134 113,134" fill="none" stroke="#135C94" stroke-width="2" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#head-135C94-10)"><title>示意分支</title></polyline>
+<polyline id="link-015" data-role="edge" inkscape:label="Example branch" points="58,106 83,106 83,134 113,134" fill="none" stroke="#135C94" stroke-width="2" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#head-135C94-10)"><title>Example branch</title></polyline>
 <rect x="120" y="121" width="34" height="26" rx="0" fill="#E3EBF2" stroke="#135C94" stroke-width="2"/>
 <circle cx="83" cy="106" r="3.7" fill="#455969" stroke="none" stroke-width="2"/>
 </g>
 <text id="label-016" data-role="label" x="272" y="179.88" font-family="Liberation Sans, sans-serif" font-size="32" font-weight="700" fill="#09675B" text-anchor="start" xml:space="preserve">read_input.py</text>
-<text id="label-017" data-role="label" x="272" y="223.36" font-family="Noto Sans CJK SC, sans-serif" font-size="26" font-weight="400" fill="#182737" text-anchor="start" xml:space="preserve">读取论文、文字或草图</text>
-<text id="label-018" data-role="label" x="272" y="283.44" font-family="Noto Sans CJK SC, sans-serif" font-size="29" font-weight="700" fill="#09675B" text-anchor="start" xml:space="preserve">选择风格</text>
-<text id="label-019" data-role="label" x="272" y="327" font-family="Noto Sans CJK SC, sans-serif" font-size="25" font-weight="400" fill="#455969" text-anchor="start" xml:space="preserve">未指定时先询问</text>
+<text id="label-017" data-role="label" x="272" y="222.84" font-family="Liberation Sans, sans-serif" font-size="26" font-weight="400" fill="#182737" text-anchor="start" xml:space="preserve">Read text or a sketch</text>
+<text id="label-018" data-role="label" x="272" y="282.86" font-family="Liberation Sans, sans-serif" font-size="29" font-weight="700" fill="#09675B" text-anchor="start" xml:space="preserve">Choose a style</text>
+<text id="label-019" data-role="label" x="272" y="326.5" font-family="Liberation Sans, sans-serif" font-size="25" font-weight="400" fill="#455969" text-anchor="start" xml:space="preserve">Ask if unspecified</text>
 </g>
-<polyline id="link-020" data-role="edge" inkscape:label="材料和样式要求" points="600,215 682,215" fill="none" stroke="#09675B" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#head-09675B-15)"><title>材料和样式要求</title></polyline>
-<g id="authoring" data-role="node" inkscape:label="设计和矢量绘制"><title>设计和矢量绘制</title>
+<polyline id="link-020" data-role="edge" inkscape:label="Material and style" points="600,215 682,215" fill="none" stroke="#09675B" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#head-09675B-15)"><title>Material and style</title></polyline>
+<g id="authoring" data-role="node" inkscape:label="Design and vector drawing"><title>Design and vector drawing</title>
 <text id="label-021" data-role="label" x="721" y="188.26" font-family="Liberation Sans, sans-serif" font-size="39" font-weight="700" fill="#135C94" text-anchor="start" xml:space="preserve">Codex</text>
-<text id="label-022" data-role="label" x="722" y="239.72" font-family="Noto Sans CJK SC, sans-serif" font-size="27" font-weight="400" fill="#182737" text-anchor="start" xml:space="preserve">结合 SKILL.md 与图库</text>
-<text id="label-023" data-role="label" x="722" y="288.36" font-family="Noto Sans CJK SC, sans-serif" font-size="26" font-weight="400" fill="#455969" text-anchor="start" xml:space="preserve">梳理依赖，安排布局</text>
-<polyline id="link-024" data-role="edge" inkscape:label="绘图方案" points="1023,228 1113,228" fill="none" stroke="#135C94" stroke-width="3.25" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#head-135C94-15)"><title>绘图方案</title></polyline>
+<text id="label-022" data-role="label" x="722" y="239.18" font-family="Liberation Sans, sans-serif" font-size="27" font-weight="400" fill="#182737" text-anchor="start" xml:space="preserve">SKILL.md and gallery</text>
+<text id="label-023" data-role="label" x="722" y="287.84" font-family="Liberation Sans, sans-serif" font-size="26" font-weight="400" fill="#455969" text-anchor="start" xml:space="preserve">Trace paths, set layout</text>
+<polyline id="link-024" data-role="edge" inkscape:label="Drawing plan" points="1023,228 1113,228" fill="none" stroke="#135C94" stroke-width="3.25" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#head-135C94-15)"><title>Drawing plan</title></polyline>
 <text id="label-025" data-role="label" x="1144" y="182.54" font-family="Liberation Sans, sans-serif" font-size="31" font-weight="700" fill="#135C94" text-anchor="start" xml:space="preserve">figure_styles.py</text>
-<text id="label-026" data-role="label" x="1144" y="222" font-family="Noto Sans CJK SC, sans-serif" font-size="25" font-weight="400" fill="#455969" text-anchor="start" xml:space="preserve">字体、线型与配色</text>
+<text id="label-026" data-role="label" x="1144" y="221.5" font-family="Liberation Sans, sans-serif" font-size="25" font-weight="400" fill="#455969" text-anchor="start" xml:space="preserve">Type, strokes and color</text>
 <text id="label-027" data-role="label" x="1144" y="280.54" font-family="Liberation Sans, sans-serif" font-size="31" font-weight="700" fill="#135C94" text-anchor="start" xml:space="preserve">diagram.py</text>
-<text id="label-028" data-role="label" x="1144" y="319" font-family="Noto Sans CJK SC, sans-serif" font-size="25" font-weight="400" fill="#455969" text-anchor="start" xml:space="preserve">可编辑图元与连线</text>
+<text id="label-028" data-role="label" x="1144" y="318.5" font-family="Liberation Sans, sans-serif" font-size="25" font-weight="400" fill="#455969" text-anchor="start" xml:space="preserve">Editable groups and edges</text>
 </g>
-<polyline id="link-029" data-role="edge" inkscape:label="可编辑 SVG" points="1387,365 1387,456" fill="none" stroke="#135C94" stroke-width="3.25" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#head-135C94-15)"><title>可编辑 SVG</title></polyline>
+<polyline id="link-029" data-role="edge" inkscape:label="Editable SVG" points="1387,365 1387,456" fill="none" stroke="#135C94" stroke-width="3.25" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#head-135C94-15)"><title>Editable SVG</title></polyline>
 <text id="label-030" data-role="label" x="1354" y="418.18" font-family="Liberation Sans, sans-serif" font-size="27" font-weight="700" fill="#135C94" text-anchor="end" xml:space="preserve">figure.editable.svg</text>
-<polyline id="link-031" data-role="edge" inkscape:label="有误则回到构图" points="803,457 803,366" fill="none" stroke="#67429C" stroke-width="3" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#head-67429C-15)" stroke-dasharray="10 7"><title>有误则回到构图</title></polyline>
-<text id="label-032" data-role="label" x="835" y="419" font-family="Noto Sans CJK SC, sans-serif" font-size="25" font-weight="700" fill="#67429C" text-anchor="start" xml:space="preserve">有误则修订</text>
-<g id="checks" data-role="node" inkscape:label="复核内容"><title>复核内容</title>
+<polyline id="link-031" data-role="edge" inkscape:label="Return to layout if necessary" points="803,457 803,366" fill="none" stroke="#67429C" stroke-width="3" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#head-67429C-15)" stroke-dasharray="10 7"><title>Return to layout if necessary</title></polyline>
+<text id="label-032" data-role="label" x="835" y="418.5" font-family="Liberation Sans, sans-serif" font-size="25" font-weight="700" fill="#67429C" text-anchor="start" xml:space="preserve">Revise</text>
+<g id="checks" data-role="node" inkscape:label="Review content"><title>Review content</title>
 <text id="label-033" data-role="label" x="895" y="619.9" font-family="Liberation Sans, sans-serif" font-size="35" font-weight="700" fill="#67429C" text-anchor="middle" xml:space="preserve">Codex</text>
-<text id="label-034" data-role="label" x="895" y="676.72" font-family="Noto Sans CJK SC, sans-serif" font-size="27" font-weight="400" fill="#182737" text-anchor="middle" xml:space="preserve">按原文复查箭头</text>
-<text id="label-035" data-role="label" x="895" y="730" font-family="Noto Sans CJK SC, sans-serif" font-size="25" font-weight="400" fill="#455969" text-anchor="middle" xml:space="preserve">缩印后检查可读性</text>
-<polyline id="link-036" data-role="edge" inkscape:label="输出用于复核的校样" points="1160,664 1065,664" fill="none" stroke="#67429C" stroke-width="3.25" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#head-67429C-15)"><title>输出用于复核的校样</title></polyline>
+<text id="label-034" data-role="label" x="895" y="676.18" font-family="Liberation Sans, sans-serif" font-size="27" font-weight="400" fill="#182737" text-anchor="middle" xml:space="preserve">Verify each arrow</text>
+<text id="label-035" data-role="label" x="895" y="729.5" font-family="Liberation Sans, sans-serif" font-size="25" font-weight="400" fill="#455969" text-anchor="middle" xml:space="preserve">Read at print size</text>
+<polyline id="link-036" data-role="edge" inkscape:label="Supply proofs for review" points="1160,664 1065,664" fill="none" stroke="#67429C" stroke-width="3.25" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#head-67429C-15)"><title>Supply proofs for review</title></polyline>
 <text id="label-037" data-role="label" x="1308" y="619.56" font-family="Liberation Sans, sans-serif" font-size="34" font-weight="700" fill="#67429C" text-anchor="middle" xml:space="preserve">publish.py</text>
-<text id="label-038" data-role="label" x="1308" y="675.72" font-family="Noto Sans CJK SC, sans-serif" font-size="27" font-weight="400" fill="#182737" text-anchor="middle" xml:space="preserve">检查引用与转曲</text>
-<text id="label-039" data-role="label" x="1308" y="730" font-family="Noto Sans CJK SC, sans-serif" font-size="25" font-weight="400" fill="#455969" text-anchor="middle" xml:space="preserve">导出发布图和校样</text>
+<text id="label-038" data-role="label" x="1308" y="675.18" font-family="Liberation Sans, sans-serif" font-size="27" font-weight="400" fill="#182737" text-anchor="middle" xml:space="preserve">Check links and outline</text>
+<text id="label-039" data-role="label" x="1308" y="729.5" font-family="Liberation Sans, sans-serif" font-size="25" font-weight="400" fill="#455969" text-anchor="middle" xml:space="preserve">Export image and proofs</text>
 </g>
-<polyline id="link-040" data-role="edge" inkscape:label="通过复核" points="683,664 602,664" fill="none" stroke="#67429C" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#head-67429C-15)"><title>通过复核</title></polyline>
-<text id="label-041" data-role="label" x="641" y="635.64" font-family="Noto Sans CJK SC, sans-serif" font-size="24" font-weight="700" fill="#67429C" text-anchor="middle" xml:space="preserve">通过</text>
-<g id="delivery" data-role="node" inkscape:label="交付"><title>交付</title>
+<polyline id="link-040" data-role="edge" inkscape:label="Review passed" points="683,664 602,664" fill="none" stroke="#67429C" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#head-67429C-15)"><title>Review passed</title></polyline>
+<text id="label-041" data-role="label" x="641" y="635.16" font-family="Liberation Sans, sans-serif" font-size="24" font-weight="700" fill="#67429C" text-anchor="middle" xml:space="preserve">Pass</text>
+<g id="delivery" data-role="node" inkscape:label="Deliverables"><title>Deliverables</title>
 <circle cx="77" cy="603" r="6" fill="#974422" stroke="none" stroke-width="2"/>
 <text id="label-042" data-role="label" x="103" y="613.2" font-family="Liberation Sans, sans-serif" font-size="30" font-weight="700" fill="#182737" text-anchor="start" xml:space="preserve">figure.editable.svg</text>
-<text id="label-043" data-role="label" x="562" y="612.36" font-family="Noto Sans CJK SC, sans-serif" font-size="26" font-weight="400" fill="#974422" text-anchor="end" xml:space="preserve">继续改图</text>
+<text id="label-043" data-role="label" x="562" y="611.84" font-family="Liberation Sans, sans-serif" font-size="26" font-weight="400" fill="#974422" text-anchor="end" xml:space="preserve">Edit</text>
 <circle cx="77" cy="673" r="6" fill="#974422" stroke="none" stroke-width="2"/>
 <text id="label-044" data-role="label" x="103" y="683.2" font-family="Liberation Sans, sans-serif" font-size="30" font-weight="700" fill="#182737" text-anchor="start" xml:space="preserve">figure.svg</text>
-<text id="label-045" data-role="label" x="562" y="682.36" font-family="Noto Sans CJK SC, sans-serif" font-size="26" font-weight="400" fill="#974422" text-anchor="end" xml:space="preserve">矢量排版</text>
+<text id="label-045" data-role="label" x="562" y="681.84" font-family="Liberation Sans, sans-serif" font-size="26" font-weight="400" fill="#974422" text-anchor="end" xml:space="preserve">Typeset</text>
 <circle cx="77" cy="743" r="6" fill="#974422" stroke="none" stroke-width="2"/>
 <text id="label-046" data-role="label" x="103" y="753.2" font-family="Liberation Sans, sans-serif" font-size="30" font-weight="700" fill="#182737" text-anchor="start" xml:space="preserve">figure.png</text>
-<text id="label-047" data-role="label" x="562" y="752.36" font-family="Noto Sans CJK SC, sans-serif" font-size="26" font-weight="400" fill="#974422" text-anchor="end" xml:space="preserve">插入文稿</text>
+<text id="label-047" data-role="label" x="562" y="751.84" font-family="Liberation Sans, sans-serif" font-size="26" font-weight="400" fill="#974422" text-anchor="end" xml:space="preserve">Insert</text>
 </g>
 </svg>

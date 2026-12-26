@@ -1,0 +1,1137 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180mm" height="248mm" viewBox="0 0 1800 2480" font-family="Liberation Sans, Arial, sans-serif" xml:lang="en" role="img" aria-labelledby="title description">
+<title id="title">Palette index for AI method figures</title>
+<desc id="description">Each cell shows a primary, fill, stroke, accent and text color, followed by the primary HEX value and a suggested partner.</desc>
+<rect x="0" y="0" width="1800" height="2480" fill="#FFFFFF" stroke="none" stroke-width="0" rx="0"/>
+<g id="heading" transform="translate(0 0)">
+<text x="43" y="72" font-size="49" fill="#182737" font-weight="700" text-anchor="start">Color for method figures</text>
+<text x="1756" y="70" font-size="31" fill="#445364" font-weight="700" text-anchor="end">100 palettes    /    sRGB</text>
+<text x="44" y="126" font-size="27" fill="#445364" font-weight="400" text-anchor="start">Primary at left, accent in the diamond. The second line gives the HEX value and a pairing.</text>
+<text x="1755" y="126" font-size="26" fill="#445364" font-weight="400" text-anchor="end">R increases rightward, G downward.</text>
+</g>
+<g id="blue-0" transform="translate(0 185)">
+<text x="44" y="0" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P001–P025</text>
+<line x1="224" y1="-10" x2="1471" y2="-10" stroke="#BCC6CE" stroke-width="2"/>
+<text x="1755" y="0" font-size="26" fill="#445364" font-weight="400" text-anchor="end">Blue channel   0–63</text>
+<g id="P001" transform="translate(43 21)">
+<title>P001   Reference input   Primary #19191F   Fill #E5E5E7   Stroke #54545A   Accent #373740   Text #182737   Use P001 with a square for reference input. Use P045 with a diamond for prediction.</title>
+<rect x="0" y="0" width="330" height="87" fill="#E5E5E7" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#19191F" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#54545A" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P001</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Input</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#373740" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#19191F</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P045</text>
+</g>
+<g id="P002" transform="translate(389 21)">
+<title>P002   Retry   Primary #4D191F   Fill #F7E1E1   Stroke #78494C   Accent #691D28   Text #182737   Use P002 with a return arrow for retry. Use P091 with a solid arrow for forward pass.</title>
+<rect x="0" y="0" width="330" height="87" fill="#F7E1E1" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#4D191F" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#78494C" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P002</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Retry</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#691D28" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#4D191F</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P091</text>
+</g>
+<g id="P003" transform="translate(735 21)">
+<title>P003   Retry   Primary #78121F   Fill #FFDFDE   Stroke #903F41   Accent #7C001A   Text #182737   Use P003 with a return arrow for retry. Use P091 with a solid arrow for forward pass.</title>
+<rect x="0" y="0" width="330" height="87" fill="#FFDFDE" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#78121F" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#903F41" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P003</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Retry</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#7C001A" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#78121F</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P091</text>
+</g>
+<g id="P004" transform="translate(1081 21)">
+<title>P004   Retry   Primary #AD191F   Fill #FFE2DF   Stroke #964540   Accent #87000E   Text #182737   Use P004 with a return arrow for retry. Use P092 with a solid arrow for forward pass.</title>
+<rect x="0" y="0" width="330" height="87" fill="#FFE2DF" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#AD191F" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#964540" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P004</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Retry</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#87000E" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#AD191F</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P092</text>
+</g>
+<g id="P005" transform="translate(1427 21)">
+<title>P005   Retry   Primary #D60B3C   Fill #FFE4E3   Stroke #9B484C   Accent #8C0023   Text #182737   Use P005 with a return arrow for retry. Use P094 with a solid arrow for forward pass.</title>
+<rect x="0" y="0" width="330" height="87" fill="#FFE4E3" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#D60B3C" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#9B484C" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P005</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Retry</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#8C0023" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#D60B3C</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P094</text>
+</g>
+<g id="P006" transform="translate(43 122)">
+<title>P006   Observation   Primary #213E1F   Fill #E0EBDF   Stroke #496247   Accent #1F491C   Text #182737   Use P006 with a dot for observation. Use P045 with a diamond for prediction.</title>
+<rect x="0" y="0" width="330" height="87" fill="#E0EBDF" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#213E1F" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#496247" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P006</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Observed</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#1F491C" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#213E1F</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P045</text>
+</g>
+<g id="P007" transform="translate(389 122)">
+<title>P007   Selected position   Primary #4D4D1F   Fill #E9EADB   Stroke #60613C   Accent #464500   Text #182737   Use P007 with a double ring for selected position. Use P048 with a dot for observation.</title>
+<rect x="0" y="0" width="330" height="87" fill="#E9EADB" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#4D4D1F" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#60613C" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P007</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Selected</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#464500" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#4D4D1F</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P048</text>
+</g>
+<g id="P008" transform="translate(735 122)">
+<title>P008   Prediction   Primary #804D1F   Fill #F9E6D8   Stroke #815634   Accent #683600   Text #182737   Use P008 with a diamond for prediction. Use P048 with a dot for observation.</title>
+<rect x="0" y="0" width="330" height="87" fill="#F9E6D8" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#804D1F" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#815634" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P008</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Predicted</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#683600" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#804D1F</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P048</text>
+</g>
+<g id="P009" transform="translate(1081 122)">
+<title>P009   Prediction   Primary #BB4503   Fill #FFE5DB   Stroke #984D2F   Accent #7C2A00   Text #182737   Use P009 with a diamond for prediction. Use P047 with a dot for observation.</title>
+<rect x="0" y="0" width="330" height="87" fill="#FFE5DB" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#BB4503" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#984D2F" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P009</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Predicted</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#7C2A00" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#BB4503</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P047</text>
+</g>
+<g id="P010" transform="translate(1427 122)">
+<title>P010   Retry   Primary #F53616   Fill #FFE6E1   Stroke #9F4E40   Accent #901400   Text #182737   Use P010 with a return arrow for retry. Use P026 with a solid arrow for forward pass.</title>
+<rect x="0" y="0" width="330" height="87" fill="#FFE6E1" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#F53616" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#9F4E40" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P010</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Retry</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#901400" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#F53616</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P026</text>
+</g>
+<g id="P011" transform="translate(43 223)">
+<title>P011   Observation   Primary #126933   Fill #D9F1DD   Stroke #327043   Accent #005324   Text #182737   Use P011 with a dot for observation. Use P045 with a diamond for prediction.</title>
+<rect x="0" y="0" width="330" height="87" fill="#D9F1DD" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#126933" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#327043" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P011</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Observed</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#005324" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#126933</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P045</text>
+</g>
+<g id="P012" transform="translate(389 223)">
+<title>P012   Observation   Primary #3E8016   Fill #DEF2D7   Stroke #45722F   Accent #245600   Text #182737   Use P012 with a dot for observation. Use P026 with a solid arrow for forward pass.</title>
+<rect x="0" y="0" width="330" height="87" fill="#DEF2D7" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#3E8016" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#45722F" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P012</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Observed</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#245600" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#3E8016</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P026</text>
+</g>
+<g id="P013" transform="translate(735 223)">
+<title>P013   Selected position   Primary #808327   Fill #ECEFD4   Stroke #696C26   Accent #4D4F00   Text #182737   Use P013 with a double ring for selected position. Use P026 with a solid arrow for forward pass.</title>
+<rect x="0" y="0" width="330" height="87" fill="#ECEFD4" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#808327" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#696C26" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P013</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Selected</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#4D4F00" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#808327</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P026</text>
+</g>
+<g id="P014" transform="translate(1081 223)">
+<title>P014   Prediction   Primary #A46903   Fill #FCE8D1   Stroke #8A5B17   Accent #674000   Text #182737   Use P014 with a diamond for prediction. Use P047 with a dot for observation.</title>
+<rect x="0" y="0" width="330" height="87" fill="#FCE8D1" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#A46903" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#8A5B17" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P014</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Predicted</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#674000" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#A46903</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P047</text>
+</g>
+<g id="P015" transform="translate(1427 223)">
+<title>P015   Prediction   Primary #D57813   Fill #FFE9D8   Stroke #99591D   Accent #763E00   Text #182737   Use P015 with a diamond for prediction. Use P026 with a solid arrow for forward pass.</title>
+<rect x="0" y="0" width="330" height="87" fill="#FFE9D8" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#D57813" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#99591D" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P015</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Predicted</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#763E00" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#D57813</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P026</text>
+</g>
+<g id="P016" transform="translate(43 324)">
+<title>P016   Observation   Primary #13BD03   Fill #DFF6DC   Stroke #447C3F   Accent #046200   Text #182737   Use P016 with a dot for observation. Use P056 with a solid arrow for forward pass.</title>
+<rect x="0" y="0" width="330" height="87" fill="#DFF6DC" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#13BD03" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#447C3F" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P016</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Observed</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#046200" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#13BD03</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P056</text>
+</g>
+<g id="P017" transform="translate(389 324)">
+<title>P017   Observation   Primary #5C9C03   Fill #E2F3D7   Stroke #50762E   Accent #325900   Text #182737   Use P017 with a dot for observation. Use P031 with a solid arrow for forward pass.</title>
+<rect x="0" y="0" width="330" height="87" fill="#E2F3D7" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#5C9C03" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#50762E" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P017</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Observed</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#325900" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#5C9C03</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P031</text>
+</g>
+<g id="P018" transform="translate(735 324)">
+<title>P018   Observation   Primary #8EC303   Fill #E7F5D7   Stroke #5F7B2D   Accent #425E00   Text #182737   Use P018 with a dot for observation. Use P056 with a solid arrow for forward pass.</title>
+<rect x="0" y="0" width="330" height="87" fill="#E7F5D7" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#8EC303" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#5F7B2D" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P018</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Observed</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#425E00" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#8EC303</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P056</text>
+</g>
+<g id="P019" transform="translate(1081 324)">
+<title>P019   Selected position   Primary #C0A807   Fill #F5F0D0   Stroke #7F6F06   Accent #5F5200   Text #182737   Use P019 with a double ring for selected position. Use P056 with a solid arrow for forward pass.</title>
+<rect x="0" y="0" width="330" height="87" fill="#F5F0D0" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#C0A807" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#7F6F06" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P019</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Selected</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#5F5200" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#C0A807</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P056</text>
+</g>
+<g id="P020" transform="translate(1427 324)">
+<title>P020   Prediction   Primary #FDBC11   Fill #FEEFD1   Stroke #936D10   Accent #715200   Text #182737   Use P020 with a diamond for prediction. Use P056 with a solid arrow for forward pass.</title>
+<rect x="0" y="0" width="330" height="87" fill="#FEEFD1" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#FDBC11" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#936D10" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P020</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Predicted</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#715200" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#FDBC11</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P056</text>
+</g>
+<g id="P021" transform="translate(43 425)">
+<title>P021   Observation   Primary #1FFD27   Fill #E1F9DF   Stroke #4C8648   Accent #006D05   Text #182737   Use P021 with a dot for observation. Use P056 with a solid arrow for forward pass.</title>
+<rect x="0" y="0" width="330" height="87" fill="#E1F9DF" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#1FFD27" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#4C8648" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P021</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Observed</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#006D05" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#1FFD27</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P056</text>
+</g>
+<g id="P022" transform="translate(389 425)">
+<title>P022   Observation   Primary #36DD03   Fill #E1F7DD   Stroke #4A8142   Accent #136700   Text #182737   Use P022 with a dot for observation. Use P056 with a solid arrow for forward pass.</title>
+<rect x="0" y="0" width="330" height="87" fill="#E1F7DD" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#36DD03" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#4A8142" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P022</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Observed</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#136700" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#36DD03</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P056</text>
+</g>
+<g id="P023" transform="translate(735 425)">
+<title>P023   Observation   Primary #97E703   Fill #E7F7DA   Stroke #5E8137   Accent #3F6500   Text #182737   Use P023 with a dot for observation. Use P056 with a solid arrow for forward pass.</title>
+<rect x="0" y="0" width="330" height="87" fill="#E7F7DA" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#97E703" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#5E8137" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P023</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Observed</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#3F6500" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#97E703</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P056</text>
+</g>
+<g id="P024" transform="translate(1081 425)">
+<title>P024   Observation   Primary #C4FD0C   Fill #ECF7D9   Stroke #6A8334   Accent #4E6700   Text #182737   Use P024 with a dot for observation. Use P056 with a solid arrow for forward pass.</title>
+<rect x="0" y="0" width="330" height="87" fill="#ECF7D9" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#C4FD0C" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#6A8334" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P024</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Observed</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#4E6700" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#C4FD0C</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P056</text>
+</g>
+<g id="P025" transform="translate(1427 425)">
+<title>P025   Selected position   Primary #CFD13B   Fill #F1F4D3   Stroke #78791E   Accent #5B5C00   Text #182737   Use P025 with a double ring for selected position. Use P056 with a solid arrow for forward pass.</title>
+<rect x="0" y="0" width="330" height="87" fill="#F1F4D3" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#CFD13B" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#78791E" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P025</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Selected</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#5B5C00" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#CFD13B</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P056</text>
+</g>
+</g>
+<g id="blue-1" transform="translate(0 735)">
+<text x="44" y="0" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P026–P050</text>
+<line x1="224" y1="-10" x2="1471" y2="-10" stroke="#BCC6CE" stroke-width="2"/>
+<text x="1755" y="0" font-size="26" fill="#445364" font-weight="400" text-anchor="end">Blue channel   64–127</text>
+<g id="P026" transform="translate(43 21)">
+<title>P026   Forward pass   Primary #191960   Fill #DFE5FF   Stroke #47518E   Accent #28268E   Text #182737   Use P026 with a solid arrow for forward pass. Use P045 with a diamond for prediction.</title>
+<rect x="0" y="0" width="330" height="87" fill="#DFE5FF" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#191960" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#47518E" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P026</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Forward</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#28268E" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#191960</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P045</text>
+</g>
+<g id="P027" transform="translate(389 21)">
+<title>P027   Feature fusion   Primary #4D1960   Fill #F2E0F9   Stroke #704681   Accent #5E0978   Text #182737   Use P027 with a junction for feature fusion. Use P066 with a triangle for conditioning input.</title>
+<rect x="0" y="0" width="330" height="87" fill="#F2E0F9" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#4D1960" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#704681" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P027</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Fusion</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#5E0978" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#4D1960</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P066</text>
+</g>
+<g id="P028" transform="translate(735 21)">
+<title>P028   Supervision   Primary #801960   Fill #FEDEF0   Stroke #88426E   Accent #760057   Text #182737   Use P028 with a dashed arrow for supervision. Use P045 with a diamond for prediction.</title>
+<rect x="0" y="0" width="330" height="87" fill="#FEDEF0" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#801960" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#88426E" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P028</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Training</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#760057" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#801960</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P045</text>
+</g>
+<g id="P029" transform="translate(1081 21)">
+<title>P029   Supervision   Primary #B31260   Fill #FFE2E9   Stroke #944560   Accent #830043   Text #182737   Use P029 with a dashed arrow for supervision. Use P045 with a diamond for prediction.</title>
+<rect x="0" y="0" width="330" height="87" fill="#FFE2E9" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#B31260" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#944560" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P029</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Training</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#830043" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#B31260</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P045</text>
+</g>
+<g id="P030" transform="translate(1427 21)">
+<title>P030   Supervision   Primary #DE197C   Fill #FFE4EC   Stroke #984A66   Accent #8B004A   Text #182737   Use P030 with a dashed arrow for supervision. Use P020 with a diamond for prediction.</title>
+<rect x="0" y="0" width="330" height="87" fill="#FFE4EC" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#DE197C" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#984A66" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P030</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Training</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#8B004A" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#DE197C</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P020</text>
+</g>
+<g id="P031" transform="translate(43 122)">
+<title>P031   Forward pass   Primary #193E56   Fill #DDEAF3   Stroke #415F74   Accent #054365   Text #182737   Use P031 with a solid arrow for forward pass. Use P045 with a diamond for prediction.</title>
+<rect x="0" y="0" width="330" height="87" fill="#DDEAF3" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#193E56" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#415F74" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P031</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Forward</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#054365" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#193E56</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P045</text>
+</g>
+<g id="P032" transform="translate(389 122)">
+<title>P032   Reference input   Primary #5C3E4C   Fill #F1E5EA   Stroke #6F5561   Accent #5B3346   Text #182737   Use P032 with a square for reference input. Use P045 with a diamond for prediction.</title>
+<rect x="0" y="0" width="330" height="87" fill="#F1E5EA" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#5C3E4C" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#6F5561" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P032</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Input</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#5B3346" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#5C3E4C</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P045</text>
+</g>
+<g id="P033" transform="translate(735 122)">
+<title>P033   Supervision   Primary #804D60   Fill #F8E4EA   Stroke #7E5463   Accent #6D2B47   Text #182737   Use P033 with a dashed arrow for supervision. Use P045 with a diamond for prediction.</title>
+<rect x="0" y="0" width="330" height="87" fill="#F8E4EA" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#804D60" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#7E5463" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P033</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Training</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#6D2B47" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#804D60</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P045</text>
+</g>
+<g id="P034" transform="translate(1081 122)">
+<title>P034   Supervision   Primary #B34D60   Fill #FFE4E6   Stroke #994856   Accent #8B0033   Text #182737   Use P034 with a dashed arrow for supervision. Use P094 with a solid arrow for forward pass.</title>
+<rect x="0" y="0" width="330" height="87" fill="#FFE4E6" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#B34D60" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#994856" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P034</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Training</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#8B0033" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#B34D60</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P094</text>
+</g>
+<g id="P035" transform="translate(1427 122)">
+<title>P035   Retry   Primary #DE5C6A   Fill #FFE6E7   Stroke #9F4D54   Accent #94002B   Text #182737   Use P035 with a return arrow for retry. Use P026 with a solid arrow for forward pass.</title>
+<rect x="0" y="0" width="330" height="87" fill="#FFE6E7" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#DE5C6A" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#9F4D54" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P035</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Retry</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#94002B" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#DE5C6A</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P026</text>
+</g>
+<g id="P036" transform="translate(43 223)">
+<title>P036   History   Primary #138678   Fill #D7F2ED   Stroke #237469   Accent #00564C   Text #182737   Use P036 with a dot for history. Use P045 with a diamond for prediction.</title>
+<rect x="0" y="0" width="330" height="87" fill="#D7F2ED" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#138678" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#237469" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P036</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">History</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#00564C" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#138678</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P045</text>
+</g>
+<g id="P037" transform="translate(389 223)">
+<title>P037   Observation   Primary #5C694C   Fill #E7ECE2   Stroke #5C6750   Accent #3D4D26   Text #182737   Use P037 with a dot for observation. Use P020 with a diamond for prediction.</title>
+<rect x="0" y="0" width="330" height="87" fill="#E7ECE2" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#5C694C" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#5C6750" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P037</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Observed</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#3D4D26" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#5C694C</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P020</text>
+</g>
+<g id="P038" transform="translate(735 223)">
+<title>P038   Reference input   Primary #7A7F69   Fill #EBEDE5   Stroke #656958   Accent #484E32   Text #182737   Use P038 with a square for reference input. Use P026 with a solid arrow for forward pass.</title>
+<rect x="0" y="0" width="330" height="87" fill="#EBEDE5" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#7A7F69" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#656958" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P038</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Input</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#484E32" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#7A7F69</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P026</text>
+</g>
+<g id="P039" transform="translate(1081 223)">
+<title>P039   Prediction   Primary #B37860   Fill #FDE8DF   Stroke #8A5C4A   Accent #7D3310   Text #182737   Use P039 with a diamond for prediction. Use P026 with a solid arrow for forward pass.</title>
+<rect x="0" y="0" width="330" height="87" fill="#FDE8DF" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#B37860" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#8A5C4A" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P039</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Predicted</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#7D3310" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#B37860</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P026</text>
+</g>
+<g id="P040" transform="translate(1427 223)">
+<title>P040   Retry   Primary #FD815F   Fill #FFE9E3   Stroke #A4553F   Accent #932600   Text #182737   Use P040 with a return arrow for retry. Use P056 with a solid arrow for forward pass.</title>
+<rect x="0" y="0" width="330" height="87" fill="#FFE9E3" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#FD815F" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#A4553F" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P040</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Retry</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#932600" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#FD815F</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P056</text>
+</g>
+<g id="P041" transform="translate(43 324)">
+<title>P041   Observation   Primary #299C68   Fill #D7F5E3   Stroke #227B52   Accent #005C38   Text #182737   Use P041 with a dot for observation. Use P026 with a solid arrow for forward pass.</title>
+<rect x="0" y="0" width="330" height="87" fill="#D7F5E3" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#299C68" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#227B52" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P041</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Observed</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#005C38" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#299C68</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P026</text>
+</g>
+<g id="P042" transform="translate(389 324)">
+<title>P042   Observation   Primary #5CB37C   Fill #DCF6E3   Stroke #397D53   Accent #006134   Text #182737   Use P042 with a dot for observation. Use P056 with a solid arrow for forward pass.</title>
+<rect x="0" y="0" width="330" height="87" fill="#DCF6E3" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#5CB37C" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#397D53" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P042</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Observed</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#006134" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#5CB37C</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P056</text>
+</g>
+<g id="P043" transform="translate(735 324)">
+<title>P043   Selected position   Primary #979C4C   Fill #EDF0D8   Stroke #6D7032   Accent #515400   Text #182737   Use P043 with a double ring for selected position. Use P056 with a solid arrow for forward pass.</title>
+<rect x="0" y="0" width="330" height="87" fill="#EDF0D8" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#979C4C" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#6D7032" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P043</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Selected</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#515400" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#979C4C</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P056</text>
+</g>
+<g id="P044" transform="translate(1081 324)">
+<title>P044   Selected position   Primary #B1B17C   Fill #F0F0E0   Stroke #72724A   Accent #595600   Text #182737   Use P044 with a double ring for selected position. Use P056 with a solid arrow for forward pass.</title>
+<rect x="0" y="0" width="330" height="87" fill="#F0F0E0" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#B1B17C" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#72724A" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P044</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Selected</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#595600" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#B1B17C</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P056</text>
+</g>
+<g id="P045" transform="translate(1427 324)">
+<title>P045   Prediction   Primary #E9A347   Fill #FFECD6   Stroke #986416   Accent #754900   Text #182737   Use P045 with a diamond for prediction. Use P056 with a solid arrow for forward pass.</title>
+<rect x="0" y="0" width="330" height="87" fill="#FFECD6" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#E9A347" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#986416" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P045</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Predicted</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#754900" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#E9A347</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P056</text>
+</g>
+<g id="P046" transform="translate(43 425)">
+<title>P046   Observation   Primary #29D06B   Fill #DCF8E1   Stroke #37814D   Accent #00652E   Text #182737   Use P046 with a dot for observation. Use P056 with a solid arrow for forward pass.</title>
+<rect x="0" y="0" width="330" height="87" fill="#DCF8E1" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#29D06B" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#37814D" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P046</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Observed</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#00652E" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#29D06B</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P056</text>
+</g>
+<g id="P047" transform="translate(389 425)">
+<title>P047   Observation   Primary #36EE7C   Fill #DDF9E2   Stroke #3C8651   Accent #006A30   Text #182737   Use P047 with a dot for observation. Use P056 with a solid arrow for forward pass.</title>
+<rect x="0" y="0" width="330" height="87" fill="#DDF9E2" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#36EE7C" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#3C8651" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P047</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Observed</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#006A30" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#36EE7C</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P056</text>
+</g>
+<g id="P048" transform="translate(735 425)">
+<title>P048   Observation   Primary #91D578   Fill #E3F7DC   Stroke #51813F   Accent #286700   Text #182737   Use P048 with a dot for observation. Use P056 with a solid arrow for forward pass.</title>
+<rect x="0" y="0" width="330" height="87" fill="#E3F7DC" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#91D578" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#51813F" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P048</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Observed</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#286700" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#91D578</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P056</text>
+</g>
+<g id="P049" transform="translate(1081 425)">
+<title>P049   Observation   Primary #B3F07C   Fill #E7F8DB   Stroke #5E843B   Accent #3E6800   Text #182737   Use P049 with a dot for observation. Use P056 with a solid arrow for forward pass.</title>
+<rect x="0" y="0" width="330" height="87" fill="#E7F8DB" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#B3F07C" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#5E843B" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P049</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Observed</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#3E6800" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#B3F07C</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P056</text>
+</g>
+<g id="P050" transform="translate(1427 425)">
+<title>P050   Selected position   Primary #FDDE60   Fill #FAF2D3   Stroke #8C7617   Accent #6C5A00   Text #182737   Use P050 with a double ring for selected position. Use P056 with a solid arrow for forward pass.</title>
+<rect x="0" y="0" width="330" height="87" fill="#FAF2D3" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#FDDE60" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#8C7617" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P050</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Selected</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#6C5A00" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#FDDE60</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P056</text>
+</g>
+</g>
+<g id="blue-2" transform="translate(0 1285)">
+<text x="44" y="0" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P051–P075</text>
+<line x1="224" y1="-10" x2="1471" y2="-10" stroke="#BCC6CE" stroke-width="2"/>
+<text x="1755" y="0" font-size="26" fill="#445364" font-weight="400" text-anchor="end">Blue channel   128–191</text>
+<g id="P051" transform="translate(43 21)">
+<title>P051   Forward pass   Primary #191296   Fill #DEE7FF   Stroke #425597   Accent #202B95   Text #182737   Use P051 with a solid arrow for forward pass. Use P045 with a diamond for prediction.</title>
+<rect x="0" y="0" width="330" height="87" fill="#DEE7FF" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#191296" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#425597" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P051</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Forward</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#202B95" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#191296</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P045</text>
+</g>
+<g id="P052" transform="translate(389 21)">
+<title>P052   Feature fusion   Primary #4D19A0   Fill #E8E5FF   Stroke #5F5095   Accent #472091   Text #182737   Use P052 with a junction for feature fusion. Use P097 with a triangle for conditioning input.</title>
+<rect x="0" y="0" width="330" height="87" fill="#E8E5FF" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#4D19A0" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#5F5095" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P052</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Fusion</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#472091" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#4D19A0</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P097</text>
+</g>
+<g id="P053" transform="translate(735 21)">
+<title>P053   Feature fusion   Primary #801996   Fill #F6E1FC   Stroke #7B4987   Accent #68117A   Text #182737   Use P053 with a junction for feature fusion. Use P097 with a triangle for conditioning input.</title>
+<rect x="0" y="0" width="330" height="87" fill="#F6E1FC" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#801996" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#7B4987" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P053</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Fusion</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#68117A" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#801996</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P097</text>
+</g>
+<g id="P054" transform="translate(1081 21)">
+<title>P054   Supervision   Primary #AB1296   Fill #FEE1F6   Stroke #89497C   Accent #790869   Text #182737   Use P054 with a dashed arrow for supervision. Use P045 with a diamond for prediction.</title>
+<rect x="0" y="0" width="330" height="87" fill="#FEE1F6" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#AB1296" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#89497C" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P054</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Training</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#790869" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#AB1296</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P045</text>
+</g>
+<g id="P055" transform="translate(1427 21)">
+<title>P055   Supervision   Primary #DE19B3   Fill #FFE3F4   Stroke #914D7C   Accent #820F68   Text #182737   Use P055 with a dashed arrow for supervision. Use P026 with a solid arrow for forward pass.</title>
+<rect x="0" y="0" width="330" height="87" fill="#FFE3F4" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#DE19B3" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#914D7C" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P055</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Training</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#820F68" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#DE19B3</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P026</text>
+</g>
+<g id="P056" transform="translate(43 122)">
+<title>P056   Forward pass   Primary #234C83   Fill #DCEAFF   Stroke #3E608E   Accent #003F86   Text #182737   Use P056 with a solid arrow for forward pass. Use P045 with a diamond for prediction.</title>
+<rect x="0" y="0" width="330" height="87" fill="#DCEAFF" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#234C83" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#3E608E" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P056</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Forward</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#003F86" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#234C83</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P045</text>
+</g>
+<g id="P057" transform="translate(389 122)">
+<title>P057   Feature fusion   Primary #5545A9   Fill #E7E7FF   Stroke #5C569C   Accent #432998   Text #182737   Use P057 with a junction for feature fusion. Use P097 with a triangle for conditioning input.</title>
+<rect x="0" y="0" width="330" height="87" fill="#E7E7FF" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#5545A9" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#5C569C" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P057</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Fusion</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#432998" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#5545A9</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P097</text>
+</g>
+<g id="P058" transform="translate(735 122)">
+<title>P058   Feature fusion   Primary #804DA0   Fill #F3E4FF   Stroke #775091   Accent #631C88   Text #182737   Use P058 with a junction for feature fusion. Use P097 with a triangle for conditioning input.</title>
+<rect x="0" y="0" width="330" height="87" fill="#F3E4FF" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#804DA0" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#775091" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P058</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Fusion</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#631C88" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#804DA0</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P097</text>
+</g>
+<g id="P059" transform="translate(1081 122)">
+<title>P059   Supervision   Primary #B34DA0   Fill #FFE2F7   Stroke #8D4C7F   Accent #7D106D   Text #182737   Use P059 with a dashed arrow for supervision. Use P045 with a diamond for prediction.</title>
+<rect x="0" y="0" width="330" height="87" fill="#FFE2F7" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#B34DA0" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#8D4C7F" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P059</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Training</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#7D106D" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#B34DA0</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P045</text>
+</g>
+<g id="P060" transform="translate(1427 122)">
+<title>P060   Supervision   Primary #E7549F   Fill #FFE5EF   Stroke #9A4E71   Accent #8D0A58   Text #182737   Use P060 with a dashed arrow for supervision. Use P026 with a solid arrow for forward pass.</title>
+<rect x="0" y="0" width="330" height="87" fill="#FFE5EF" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#E7549F" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#9A4E71" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P060</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Training</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#8D0A58" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#E7549F</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P026</text>
+</g>
+<g id="P061" transform="translate(43 223)">
+<title>P061   Forward pass   Primary #12698C   Fill #D8EEFB   Stroke #2D6A86   Accent #004D69   Text #182737   Use P061 with a solid arrow for forward pass. Use P045 with a diamond for prediction.</title>
+<rect x="0" y="0" width="330" height="87" fill="#D8EEFB" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#12698C" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#2D6A86" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P061</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Forward</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#004D69" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#12698C</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P045</text>
+</g>
+<g id="P062" transform="translate(389 223)">
+<title>P062   Forward pass   Primary #4E80A8   Fill #DEEEFC   Stroke #446B8B   Accent #004F7D   Text #182737   Use P062 with a solid arrow for forward pass. Use P020 with a diamond for prediction.</title>
+<rect x="0" y="0" width="330" height="87" fill="#DEEEFC" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#4E80A8" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#446B8B" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P062</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Forward</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#004F7D" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#4E80A8</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P020</text>
+</g>
+<g id="P063" transform="translate(735 223)">
+<title>P063   Supervision   Primary #88698C   Fill #F2E7F4   Stroke #755C78   Accent #603865   Text #182737   Use P063 with a dashed arrow for supervision. Use P026 with a solid arrow for forward pass.</title>
+<rect x="0" y="0" width="330" height="87" fill="#F2E7F4" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#88698C" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#755C78" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P063</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Training</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#603865" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#88698C</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P026</text>
+</g>
+<g id="P064" transform="translate(1081 223)">
+<title>P064   Supervision   Primary #B380A9   Fill #F9E7F5   Stroke #845C7C   Accent #723368   Text #182737   Use P064 with a dashed arrow for supervision. Use P026 with a solid arrow for forward pass.</title>
+<rect x="0" y="0" width="330" height="87" fill="#F9E7F5" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#B380A9" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#845C7C" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P064</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Training</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#723368" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#B380A9</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P026</text>
+</g>
+<g id="P065" transform="translate(1427 223)">
+<title>P065   Supervision   Primary #E47EAA   Fill #FFE7F0   Stroke #9E5072   Accent #910F58   Text #182737   Use P065 with a dashed arrow for supervision. Use P026 with a solid arrow for forward pass.</title>
+<rect x="0" y="0" width="330" height="87" fill="#FFE7F0" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#E47EAA" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#9E5072" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P065</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Training</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#910F58" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#E47EAA</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P026</text>
+</g>
+<g id="P066" transform="translate(43 324)">
+<title>P066   Conditioning input   Primary #319CA0   Fill #D7F3F4   Stroke #24777A   Accent #00595C   Text #182737   Use P066 with a triangle for conditioning input. Use P026 with a solid arrow for forward pass.</title>
+<rect x="0" y="0" width="330" height="87" fill="#D7F3F4" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#319CA0" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#24777A" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P066</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Condition</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#00595C" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#319CA0</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P026</text>
+</g>
+<g id="P067" transform="translate(389 324)">
+<title>P067   Conditioning input   Primary #5CB3BC   Fill #DBF4F6   Stroke #357A80   Accent #005D64   Text #182737   Use P067 with a triangle for conditioning input. Use P056 with a solid arrow for forward pass.</title>
+<rect x="0" y="0" width="330" height="87" fill="#DBF4F6" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#5CB3BC" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#357A80" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P067</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Condition</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#005D64" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#5CB3BC</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P056</text>
+</g>
+<g id="P068" transform="translate(735 324)">
+<title>P068   Reference input   Primary #979C96   Fill #ECEEEC   Stroke #6A6D69   Accent #4C524B   Text #182737   Use P068 with a square for reference input. Use P056 with a solid arrow for forward pass.</title>
+<rect x="0" y="0" width="330" height="87" fill="#ECEEEC" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#979C96" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#6A6D69" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P068</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Input</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#4C524B" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#979C96</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P056</text>
+</g>
+<g id="P069" transform="translate(1081 324)">
+<title>P069   Reference input   Primary #B3B3BC   Fill #EFEFF2   Stroke #707077   Accent #53535E   Text #182737   Use P069 with a square for reference input. Use P056 with a solid arrow for forward pass.</title>
+<rect x="0" y="0" width="330" height="87" fill="#EFEFF2" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#B3B3BC" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#707077" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P069</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Input</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#53535E" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#B3B3BC</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P056</text>
+</g>
+<g id="P070" transform="translate(1427 324)">
+<title>P070   Retry   Primary #EEAB9F   Fill #FFEBE7   Stroke #95645B   Accent #893A2E   Text #182737   Use P070 with a return arrow for retry. Use P056 with a solid arrow for forward pass.</title>
+<rect x="0" y="0" width="330" height="87" fill="#FFEBE7" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#EEAB9F" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#95645B" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P070</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Retry</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#893A2E" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#EEAB9F</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P056</text>
+</g>
+<g id="P071" transform="translate(43 425)">
+<title>P071   History   Primary #12D0AA   Fill #D4F9EC   Stroke #00846A   Accent #00634F   Text #182737   Use P071 with a dot for history. Use P056 with a solid arrow for forward pass.</title>
+<rect x="0" y="0" width="330" height="87" fill="#D4F9EC" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#12D0AA" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#00846A" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P071</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">History</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#00634F" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#12D0AA</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P056</text>
+</g>
+<g id="P072" transform="translate(389 425)">
+<title>P072   History   Primary #5EFDBC   Fill #D9FBE9   Stroke #268B64   Accent #006C49   Text #182737   Use P072 with a dot for history. Use P056 with a solid arrow for forward pass.</title>
+<rect x="0" y="0" width="330" height="87" fill="#D9FBE9" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#5EFDBC" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#268B64" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P072</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">History</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#006C49" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#5EFDBC</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P056</text>
+</g>
+<g id="P073" transform="translate(735 425)">
+<title>P073   History   Primary #83DEBC   Fill #DDF8EC   Stroke #3C836A   Accent #00684D   Text #182737   Use P073 with a dot for history. Use P056 with a solid arrow for forward pass.</title>
+<rect x="0" y="0" width="330" height="87" fill="#DDF8EC" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#83DEBC" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#3C836A" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P073</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">History</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#00684D" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#83DEBC</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P056</text>
+</g>
+<g id="P074" transform="translate(1081 425)">
+<title>P074   Selected position   Primary #CACFA0   Fill #F0F2E3   Stroke #747854   Accent #595D1D   Text #182737   Use P074 with a double ring for selected position. Use P056 with a solid arrow for forward pass.</title>
+<rect x="0" y="0" width="330" height="87" fill="#F0F2E3" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#CACFA0" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#747854" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P074</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Selected</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#595D1D" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#CACFA0</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P056</text>
+</g>
+<g id="P075" transform="translate(1427 425)">
+<title>P075   Observation   Primary #D7EDB1   Fill #EEF5E3   Stroke #6F7F53   Accent #4F660E   Text #182737   Use P075 with a dot for observation. Use P056 with a solid arrow for forward pass.</title>
+<rect x="0" y="0" width="330" height="87" fill="#EEF5E3" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#D7EDB1" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#6F7F53" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P075</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Observed</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#4F660E" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#D7EDB1</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P056</text>
+</g>
+</g>
+<g id="blue-3" transform="translate(0 1835)">
+<text x="44" y="0" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P076–P100</text>
+<line x1="224" y1="-10" x2="1471" y2="-10" stroke="#BCC6CE" stroke-width="2"/>
+<text x="1755" y="0" font-size="26" fill="#445364" font-weight="400" text-anchor="end">Blue channel   192–255</text>
+<g id="P076" transform="translate(43 21)">
+<title>P076   Forward pass   Primary #0A0ACC   Fill #DEE9FF   Stroke #3E5A9B   Accent #133399   Text #182737   Use P076 with a solid arrow for forward pass. Use P045 with a diamond for prediction.</title>
+<rect x="0" y="0" width="330" height="87" fill="#DEE9FF" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#0A0ACC" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#3E5A9B" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P076</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Forward</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#133399" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#0A0ACC</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P045</text>
+</g>
+<g id="P077" transform="translate(389 21)">
+<title>P077   Feature fusion   Primary #4D19E2   Fill #E5E8FF   Stroke #56589D   Accent #3A2D9B   Text #182737   Use P077 with a junction for feature fusion. Use P097 with a triangle for conditioning input.</title>
+<rect x="0" y="0" width="330" height="87" fill="#E5E8FF" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#4D19E2" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#56589D" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P077</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Fusion</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#3A2D9B" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#4D19E2</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P097</text>
+</g>
+<g id="P078" transform="translate(735 21)">
+<title>P078   Feature fusion   Primary #8019D6   Fill #EEE5FF   Stroke #6E5297   Accent #582190   Text #182737   Use P078 with a junction for feature fusion. Use P097 with a triangle for conditioning input.</title>
+<rect x="0" y="0" width="330" height="87" fill="#EEE5FF" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#8019D6" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#6E5297" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P078</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Fusion</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#582190" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#8019D6</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P097</text>
+</g>
+<g id="P079" transform="translate(1081 21)">
+<title>P079   Supervision   Primary #BB12CC   Fill #FAE3FC   Stroke #844F8A   Accent #73187D   Text #182737   Use P079 with a dashed arrow for supervision. Use P045 with a diamond for prediction.</title>
+<rect x="0" y="0" width="330" height="87" fill="#FAE3FC" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#BB12CC" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#844F8A" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P079</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Training</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#73187D" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#BB12CC</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P045</text>
+</g>
+<g id="P080" transform="translate(1427 21)">
+<title>P080   Feature fusion   Primary #D721FC   Fill #FAE5FF   Stroke #865492   Accent #742086   Text #182737   Use P080 with a junction for feature fusion. Use P049 with a dot for observation.</title>
+<rect x="0" y="0" width="330" height="87" fill="#FAE5FF" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#D721FC" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#865492" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P080</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Fusion</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#742086" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#D721FC</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P049</text>
+</g>
+<g id="P081" transform="translate(43 122)">
+<title>P081   Forward pass   Primary #1245C3   Fill #DFEAFF   Stroke #3F5E9E   Accent #0E379C   Text #182737   Use P081 with a solid arrow for forward pass. Use P045 with a diamond for prediction.</title>
+<rect x="0" y="0" width="330" height="87" fill="#DFEAFF" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#1245C3" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#3F5E9E" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P081</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Forward</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#0E379C" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#1245C3</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P045</text>
+</g>
+<g id="P082" transform="translate(389 122)">
+<title>P082   Forward pass   Primary #4D55E9   Fill #E5EAFF   Stroke #515EA3   Accent #3136A1   Text #182737   Use P082 with a solid arrow for forward pass. Use P045 with a diamond for prediction.</title>
+<rect x="0" y="0" width="330" height="87" fill="#E5EAFF" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#4D55E9" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#515EA3" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P082</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Forward</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#3136A1" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#4D55E9</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P045</text>
+</g>
+<g id="P083" transform="translate(735 122)">
+<title>P083   Feature fusion   Primary #8055D6   Fill #ECE8FF   Stroke #6B579E   Accent #542A99   Text #182737   Use P083 with a junction for feature fusion. Use P097 with a triangle for conditioning input.</title>
+<rect x="0" y="0" width="330" height="87" fill="#ECE8FF" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#8055D6" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#6B579E" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P083</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Fusion</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#542A99" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#8055D6</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P097</text>
+</g>
+<g id="P084" transform="translate(1081 122)">
+<title>P084   Feature fusion   Primary #B355E0   Fill #F6E6FF   Stroke #7F5496   Accent #6C228C   Text #182737   Use P084 with a junction for feature fusion. Use P096 with a triangle for conditioning input.</title>
+<rect x="0" y="0" width="330" height="87" fill="#F6E6FF" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#B355E0" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#7F5496" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P084</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Fusion</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#6C228C" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#B355E0</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P096</text>
+</g>
+<g id="P085" transform="translate(1427 122)">
+<title>P085   Supervision   Primary #E555E0   Fill #FFE4FC   Stroke #8F538B   Accent #7F1D7C   Text #182737   Use P085 with a dashed arrow for supervision. Use P031 with a solid arrow for forward pass.</title>
+<rect x="0" y="0" width="330" height="87" fill="#FFE4FC" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#E555E0" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#8F538B" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P085</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Training</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#7F1D7C" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#E555E0</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P031</text>
+</g>
+<g id="P086" transform="translate(43 223)">
+<title>P086   Forward pass   Primary #2169C3   Fill #DEECFF   Stroke #3765A2   Accent #004590   Text #182737   Use P086 with a solid arrow for forward pass. Use P045 with a diamond for prediction.</title>
+<rect x="0" y="0" width="330" height="87" fill="#DEECFF" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#2169C3" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#3765A2" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P086</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Forward</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#004590" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#2169C3</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P045</text>
+</g>
+<g id="P087" transform="translate(389 223)">
+<title>P087   Forward pass   Primary #4580F3   Fill #E3EDFF   Stroke #4567A8   Accent #1042A7   Text #182737   Use P087 with a solid arrow for forward pass. Use P028 with a dashed arrow for supervision.</title>
+<rect x="0" y="0" width="330" height="87" fill="#E3EDFF" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#4580F3" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#4567A8" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P087</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Forward</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#1042A7" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#4580F3</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P028</text>
+</g>
+<g id="P088" transform="translate(735 223)">
+<title>P088   Feature fusion   Primary #8078CC   Fill #EAEAFF   Stroke #655EA0   Accent #4B32A2   Text #182737   Use P088 with a junction for feature fusion. Use P096 with a triangle for conditioning input.</title>
+<rect x="0" y="0" width="330" height="87" fill="#EAEAFF" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#8078CC" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#655EA0" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P088</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Fusion</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#4B32A2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#8078CC</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P096</text>
+</g>
+<g id="P089" transform="translate(1081 223)">
+<title>P089   Feature fusion   Primary #B380F3   Fill #F2EAFF   Stroke #7A5CA1   Accent #642D9B   Text #182737   Use P089 with a junction for feature fusion. Use P006 with a dot for observation.</title>
+<rect x="0" y="0" width="330" height="87" fill="#F2EAFF" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#B380F3" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#7A5CA1" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P089</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Fusion</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#642D9B" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#B380F3</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P006</text>
+</g>
+<g id="P090" transform="translate(1427 223)">
+<title>P090   Supervision   Primary #E688EA   Fill #FEE6FF   Stroke #905893   Accent #802485   Text #182737   Use P090 with a dashed arrow for supervision. Use P031 with a solid arrow for forward pass.</title>
+<rect x="0" y="0" width="330" height="87" fill="#FEE6FF" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#E688EA" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#905893" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P090</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Training</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#802485" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#E688EA</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P031</text>
+</g>
+<g id="P091" transform="translate(43 324)">
+<title>P091   Forward pass   Primary #0A9CE0   Fill #DCF1FF   Stroke #1772A3   Accent #00547C   Text #182737   Use P091 with a solid arrow for forward pass. Use P028 with a dashed arrow for supervision.</title>
+<rect x="0" y="0" width="330" height="87" fill="#DCF1FF" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#0A9CE0" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#1772A3" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P091</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Forward</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#00547C" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#0A9CE0</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P028</text>
+</g>
+<g id="P092" transform="translate(389 324)">
+<title>P092   Forward pass   Primary #55B3FC   Fill #E1F1FF   Stroke #2D74AA   Accent #00578B   Text #182737   Use P092 with a solid arrow for forward pass. Use P008 with a diamond for prediction.</title>
+<rect x="0" y="0" width="330" height="87" fill="#E1F1FF" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#55B3FC" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#2D74AA" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P092</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Forward</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#00578B" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#55B3FC</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P008</text>
+</g>
+<g id="P093" transform="translate(735 324)">
+<title>P093   Forward pass   Primary #8F9CD6   Fill #E9EDFF   Stroke #606A97   Accent #3E4990   Text #182737   Use P093 with a solid arrow for forward pass. Use P028 with a dashed arrow for supervision.</title>
+<rect x="0" y="0" width="330" height="87" fill="#E9EDFF" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#8F9CD6" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#606A97" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P093</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Forward</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#3E4990" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#8F9CD6</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P028</text>
+</g>
+<g id="P094" transform="translate(1081 324)">
+<title>P094   Forward pass   Primary #ABBBFC   Fill #EBEFFF   Stroke #646FA0   Accent #414D9C   Text #182737   Use P094 with a solid arrow for forward pass. Use P008 with a diamond for prediction.</title>
+<rect x="0" y="0" width="330" height="87" fill="#EBEFFF" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#ABBBFC" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#646FA0" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P094</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Forward</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#414D9C" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#ABBBFC</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P008</text>
+</g>
+<g id="P095" transform="translate(1427 324)">
+<title>P095   Supervision   Primary #E6B3E0   Fill #FBEAF9   Stroke #8B6587   Accent #793D75   Text #182737   Use P095 with a dashed arrow for supervision. Use P056 with a solid arrow for forward pass.</title>
+<rect x="0" y="0" width="330" height="87" fill="#FBEAF9" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#E6B3E0" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#8B6587" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P095</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Training</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#793D75" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#E6B3E0</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P056</text>
+</g>
+<g id="P096" transform="translate(43 425)">
+<title>P096   Conditioning input   Primary #19EEFC   Fill #D1FAFD   Stroke #00868E   Accent #00666C   Text #182737   Use P096 with a triangle for conditioning input. Use P056 with a solid arrow for forward pass.</title>
+<rect x="0" y="0" width="330" height="87" fill="#D1FAFD" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#19EEFC" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#00868E" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P096</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Condition</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#00666C" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#19EEFC</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P056</text>
+</g>
+<g id="P097" transform="translate(389 425)">
+<title>P097   Conditioning input   Primary #4DCFE9   Fill #D5F7FF   Stroke #038094   Accent #006070   Text #182737   Use P097 with a triangle for conditioning input. Use P056 with a solid arrow for forward pass.</title>
+<rect x="0" y="0" width="330" height="87" fill="#D5F7FF" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#4DCFE9" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#038094" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P097</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Condition</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#006070" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#4DCFE9</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P056</text>
+</g>
+<g id="P098" transform="translate(735 425)">
+<title>P098   History   Primary #97FDF3   Fill #DDF9F6   Stroke #368881   Accent #006B65   Text #182737   Use P098 with a dot for history. Use P056 with a solid arrow for forward pass.</title>
+<rect x="0" y="0" width="330" height="87" fill="#DDF9F6" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#97FDF3" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#368881" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P098</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">History</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#006B65" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#97FDF3</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P056</text>
+</g>
+<g id="P099" transform="translate(1081 425)">
+<title>P099   Conditioning input   Primary #ABDEF3   Fill #E5F4FB   Stroke #567C8C   Accent #14637C   Text #182737   Use P099 with a triangle for conditioning input. Use P056 with a solid arrow for forward pass.</title>
+<rect x="0" y="0" width="330" height="87" fill="#E5F4FB" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#ABDEF3" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#567C8C" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P099</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Condition</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#14637C" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#ABDEF3</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P056</text>
+</g>
+<g id="P100" transform="translate(1427 425)">
+<title>P100   Reference input   Primary #EED7D6   Fill #F7F0EF   Stroke #837372   Accent #6D5353   Text #182737   Use P100 with a square for reference input. Use P056 with a solid arrow for forward pass.</title>
+<rect x="0" y="0" width="330" height="87" fill="#F7F0EF" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="73" height="87" fill="#EED7D6" stroke="none" stroke-width="0" rx="0"/>
+<rect x="0" y="0" width="330" height="87" fill="none" stroke="#837372" stroke-width="3.4" rx="0"/>
+<text x="90" y="35" font-size="27" fill="#182737" font-weight="700" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">P100</text>
+<text x="170" y="35" font-size="24" fill="#182737" font-weight="500" text-anchor="start">Input</text>
+<path d="M305 15 l11 11 l-11 11 l-11 -11 Z" fill="#6D5353" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="90" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace">#EED7D6</text>
+<text x="315" y="71" font-size="25" fill="#182737" font-weight="400" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace">+P056</text>
+</g>
+</g>
+<line x1="43" y1="2370" x2="1757" y2="2370" stroke="#BCC6CE" stroke-width="2"/>
+<g id="usage" transform="translate(0 0)">
+<text x="43" y="2416" font-size="28" fill="#182737" font-weight="700" text-anchor="start">Example</text>
+<text x="201" y="2416" font-size="27" fill="#445364" font-weight="400" text-anchor="start">Start with P056 for the forward pass and P045 for predictions. Add P036 to show history.</text>
+<text x="201" y="2460" font-size="27" fill="#445364" font-weight="400" text-anchor="start">Label marks and vary their shapes. Use strokes or accents for arrows. See palette.csv for exact values.</text>
+</g>
+</svg>

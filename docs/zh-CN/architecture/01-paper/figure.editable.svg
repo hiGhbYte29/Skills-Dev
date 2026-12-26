@@ -1,0 +1,308 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="180mm" height="75.19737mm" viewBox="0 0 1520 635">
+<title>AI Method Figures · 开放式论文图</title>
+<desc>Codex 对照 SKILL.md 和参考图库，结合原始材料与风格要求规划信息流。figure_styles.py 和 diagram.py 用原生图元生成可编辑 SVG。publish.py 检查引用、转曲并渲染。Codex 复核语义和缩印表现，有问题就回到源图修订。</desc>
+<defs>
+<marker id="head-A3382B-10" viewBox="0 0 16 16" markerWidth="10" markerHeight="10" refX="15" refY="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L16 8 L0 16 L3 8 Z" fill="#A3382B"/></marker>
+<marker id="head-15588C-10" viewBox="0 0 16 16" markerWidth="10" markerHeight="10" refX="15" refY="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L16 8 L0 16 L3 8 Z" fill="#15588C"/></marker>
+<marker id="head-1A1D20-13" viewBox="0 0 16 16" markerWidth="13" markerHeight="13" refX="15" refY="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L16 8 L0 16 L3 8 Z" fill="#1A1D20"/></marker>
+<marker id="head-444C53-13" viewBox="0 0 16 16" markerWidth="13" markerHeight="13" refX="15" refY="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L16 8 L0 16 L3 8 Z" fill="#444C53"/></marker>
+<marker id="head-A3382B-13" viewBox="0 0 16 16" markerWidth="13" markerHeight="13" refX="15" refY="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L16 8 L0 16 L3 8 Z" fill="#A3382B"/></marker>
+<marker id="head-A3382B-12" viewBox="0 0 16 16" markerWidth="12" markerHeight="12" refX="15" refY="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L16 8 L0 16 L3 8 Z" fill="#A3382B"/></marker>
+<marker id="head-15588C-13" viewBox="0 0 16 16" markerWidth="13" markerHeight="13" refX="15" refY="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L16 8 L0 16 L3 8 Z" fill="#15588C"/></marker>
+<marker id="head-15588C-12" viewBox="0 0 16 16" markerWidth="12" markerHeight="12" refX="15" refY="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L16 8 L0 16 L3 8 Z" fill="#15588C"/></marker>
+<marker id="head-484848-13" viewBox="0 0 16 16" markerWidth="13" markerHeight="13" refX="15" refY="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L16 8 L0 16 L3 8 Z" fill="#484848"/></marker>
+<marker id="head-484848-12" viewBox="0 0 16 16" markerWidth="12" markerHeight="12" refX="15" refY="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L16 8 L0 16 L3 8 Z" fill="#484848"/></marker>
+<marker id="head-151515-13" viewBox="0 0 16 16" markerWidth="13" markerHeight="13" refX="15" refY="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L16 8 L0 16 L3 8 Z" fill="#151515"/></marker>
+<marker id="head-151515-12" viewBox="0 0 16 16" markerWidth="12" markerHeight="12" refX="15" refY="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L16 8 L0 16 L3 8 Z" fill="#151515"/></marker>
+</defs>
+<rect width="1520" height="635" fill="#FFFFFF"/>
+<metadata data-figure-style="paper">Open layout</metadata>
+<g id="inputs" data-role="node" inkscape:label="输入与对话"><title>输入与对话</title>
+<text id="label-001" data-role="label" x="165" y="66.96" font-family="Noto Serif CJK SC, serif" font-size="36" font-weight="700" fill="#1A1D20" text-anchor="middle" xml:space="preserve">论文与草图</text>
+<g id="node-002" data-role="node" inkscape:label="文稿里的双分支草图" transform="translate(78 110) scale(1)"><title>文稿里的双分支草图</title>
+<polygon points="0,0 145,0 174,29 174,162 0,162" fill="#FFFFFF" stroke="#444C53" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="145,0 145,29 174,29" fill="#E1E2E3" stroke="#444C53" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="17,20 77,20" fill="none" stroke="#444C53" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="17,36 127,36" fill="none" stroke="#9CA0A4" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="17,48 97,48" fill="none" stroke="#9CA0A4" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="20" y="90" width="38" height="32" rx="0" fill="#F0F1F1" stroke="#444C53" stroke-width="2"/>
+<polyline id="link-003" data-role="edge" inkscape:label="示意分支" points="58,106 83,106 83,78 113,78" fill="none" stroke="#A3382B" stroke-width="2" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#head-A3382B-10)"><title>示意分支</title></polyline>
+<rect x="120" y="65" width="34" height="26" rx="0" fill="#F4E7E6" stroke="#A3382B" stroke-width="2"/>
+<polyline id="link-004" data-role="edge" inkscape:label="示意分支" points="58,106 83,106 83,134 113,134" fill="none" stroke="#15588C" stroke-width="2" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#head-15588C-10)"><title>示意分支</title></polyline>
+<rect x="120" y="121" width="34" height="26" rx="0" fill="#E3EBF1" stroke="#15588C" stroke-width="2"/>
+<circle cx="83" cy="106" r="3.7" fill="#444C53" stroke="none" stroke-width="2"/>
+</g>
+<text id="label-005" data-role="label" x="165" y="331.05" font-family="Times New Roman, Liberation Serif, serif" font-size="34" font-weight="700" fill="#1A1D20" text-anchor="middle" xml:space="preserve">read_input.py</text>
+<text id="label-006" data-role="label" x="165" y="376.72" font-family="Noto Serif CJK SC, serif" font-size="27" font-weight="400" fill="#444C53" text-anchor="middle" xml:space="preserve">定位段落和原图</text>
+<text id="label-007" data-role="label" x="165" y="480.88" font-family="Noto Serif CJK SC, serif" font-size="33" font-weight="700" fill="#A3382B" text-anchor="middle" xml:space="preserve">风格选择</text>
+<text id="label-008" data-role="label" x="69" y="535.375" font-family="Times New Roman, Liberation Serif, serif" font-size="35" font-weight="700" fill="#A3382B" text-anchor="middle" xml:space="preserve">01</text>
+<text id="label-009" data-role="label" x="133" y="535.375" font-family="Times New Roman, Liberation Serif, serif" font-size="35" font-weight="400" fill="#444C53" text-anchor="middle" xml:space="preserve">02</text>
+<text id="label-010" data-role="label" x="197" y="535.375" font-family="Times New Roman, Liberation Serif, serif" font-size="35" font-weight="400" fill="#444C53" text-anchor="middle" xml:space="preserve">03</text>
+<text id="label-011" data-role="label" x="261" y="535.375" font-family="Times New Roman, Liberation Serif, serif" font-size="35" font-weight="400" fill="#444C53" text-anchor="middle" xml:space="preserve">04</text>
+<polyline points="52,554 86,554" fill="none" stroke="#A3382B" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text id="label-012" data-role="label" x="165" y="599" font-family="Noto Serif CJK SC, serif" font-size="25" font-weight="400" fill="#444C53" text-anchor="middle" xml:space="preserve">未指定时先询问</text>
+</g>
+<path d="M323 104 q12.0 0 12.0 30.0 V289.5 q0 30.0 12.0 30.0 q-12.0 0 -12.0 30.0 V505.0 q0 30.0 -12.0 30.0" stroke="#444C53" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline id="link-013" data-role="edge" inkscape:label="材料与风格约束" points="354,320 401,320" fill="none" stroke="#1A1D20" stroke-width="2.65" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#head-1A1D20-13)"><title>材料与风格约束</title></polyline>
+<g id="design" data-role="node" inkscape:label="按规则进行构图"><title>按规则进行构图</title>
+<text id="label-014" data-role="label" x="563" y="67.325" font-family="Times New Roman, Liberation Serif, serif" font-size="41" font-weight="700" fill="#1A1D20" text-anchor="middle" xml:space="preserve">SKILL.md</text>
+<text id="label-015" data-role="label" x="563" y="123.36" font-family="Noto Serif CJK SC, serif" font-size="26" font-weight="400" fill="#444C53" text-anchor="middle" xml:space="preserve">绘图与检查规则</text>
+<polyline id="link-016" data-role="edge" inkscape:label="指引绘图" points="563,151 563,212" fill="none" stroke="#444C53" stroke-width="2.65" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#head-444C53-13)"><title>指引绘图</title></polyline>
+<text id="label-017" data-role="label" x="563" y="280.875" font-family="Times New Roman, Liberation Serif, serif" font-size="55" font-weight="700" fill="#1A1D20" text-anchor="middle" xml:space="preserve">Codex</text>
+<text id="label-018" data-role="label" x="563" y="337.6" font-family="Noto Serif CJK SC, serif" font-size="35" font-weight="700" fill="#1A1D20" text-anchor="middle" xml:space="preserve">梳理信息流</text>
+<text id="label-019" data-role="label" x="563" y="395.08" font-family="Noto Serif CJK SC, serif" font-size="28" font-weight="400" fill="#444C53" text-anchor="middle" xml:space="preserve">选参考图，定布局</text>
+<polyline id="link-020" data-role="edge" inkscape:label="参考构图和配色" points="563,496 563,433" fill="none" stroke="#444C53" stroke-width="2.65" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#head-444C53-13)"><title>参考构图和配色</title></polyline>
+<text id="label-021" data-role="label" x="563" y="546.725" font-family="Times New Roman, Liberation Serif, serif" font-size="33" font-weight="700" fill="#15588C" text-anchor="middle" xml:space="preserve">references/ + assets/</text>
+<text id="label-022" data-role="label" x="563" y="597" font-family="Noto Serif CJK SC, serif" font-size="25" font-weight="400" fill="#444C53" text-anchor="middle" xml:space="preserve">论文索引、构图与色卡</text>
+</g>
+<polyline id="link-023" data-role="edge" inkscape:label="布局和图元" points="730,320 806,320" fill="none" stroke="#1A1D20" stroke-width="2.65" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#head-1A1D20-13)"><title>布局和图元</title></polyline>
+<g id="svg-source" data-role="node" inkscape:label="构建矢量源图"><title>构建矢量源图</title>
+<text id="label-024" data-role="label" x="960" y="66.6" font-family="Noto Serif CJK SC, serif" font-size="35" font-weight="700" fill="#1A1D20" text-anchor="middle" xml:space="preserve">原生 SVG 绘制</text>
+<text id="label-025" data-role="label" x="960" y="130.725" font-family="Times New Roman, Liberation Serif, serif" font-size="33" font-weight="700" fill="#A3382B" text-anchor="middle" xml:space="preserve">figure_styles.py</text>
+<text id="label-026" data-role="label" x="960" y="172.36" font-family="Noto Serif CJK SC, serif" font-size="26" font-weight="400" fill="#444C53" text-anchor="middle" xml:space="preserve">字体、配色与线型</text>
+<g id="node-027" data-role="node" inkscape:label="双分支示意，选中上支" transform="translate(822 222) scale(0.97)"><title>双分支示意，选中上支</title>
+<g id="node-028" data-role="node" inkscape:label="共享特征"><title>共享特征</title>
+<g id="sheet-029" data-role="sheet" inkscape:label="共享特征 3"><title>共享特征 3</title>
+<polygon points="21.76,56.8564 63.58,68.7751 68,66.9187 26.18,55" fill="#D6D8D9" stroke="#80858A" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="63.58,68.7751 68,66.9187 68,136.7036 63.58,138.56" fill="#555C62" stroke="#80858A" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="21.76,56.8564 63.58,68.7751 63.58,138.56 21.76,126.6413" fill="#A0A4A7" stroke="#80858A" stroke-width="0.95" stroke-linejoin="round"/>
+<polyline points="21.76,68.48722 63.58,80.40592" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="21.76,80.11803 63.58,92.03673" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="21.76,91.74885 63.58,103.66755" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="21.76,103.37967 63.58,115.29837" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="21.76,115.01048 63.58,126.92918" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="32.215,59.83608 32.215,129.62098" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="42.67,62.81575 42.67,132.60065" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="53.125,65.79542 53.125,135.58033" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g id="sheet-030" data-role="sheet" inkscape:label="共享特征 2"><title>共享特征 2</title>
+<polygon points="10.88,59.5764 52.7,71.4951 57.12,69.6387 15.3,57.72" fill="#E1E2E3" stroke="#80858A" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="52.7,71.4951 57.12,69.6387 57.12,139.4236 52.7,141.28" fill="#686E74" stroke="#80858A" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="10.88,59.5764 52.7,71.4951 52.7,141.28 10.88,129.3613" fill="#B5B8BB" stroke="#80858A" stroke-width="0.95" stroke-linejoin="round"/>
+<polyline points="10.88,71.20722 52.7,83.12592" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="10.88,82.83803 52.7,94.75673" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="10.88,94.46885 52.7,106.38755" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="10.88,106.09967 52.7,118.01837" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="10.88,117.73048 52.7,129.64918" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="21.335,62.55607 21.335,132.34098" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="31.79,65.53575 31.79,135.32065" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="42.245,68.51542 42.245,138.30032" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g id="sheet-031" data-role="sheet" inkscape:label="共享特征 1"><title>共享特征 1</title>
+<polygon points="0,62.2964 41.82,74.2151 46.24,72.3587 4.42,60.44" fill="#ECEDEE" stroke="#80858A" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="41.82,74.2151 46.24,72.3587 46.24,142.1436 41.82,144" fill="#7A8085" stroke="#80858A" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="0,62.2964 41.82,74.2151 41.82,144 0,132.0813" fill="#CBCDCF" stroke="#80858A" stroke-width="0.95" stroke-linejoin="round"/>
+<polyline points="0,73.92722 41.82,85.84592" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="0,85.55803 41.82,97.47673" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="0,97.18885 41.82,109.10755" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="0,108.81967 41.82,120.73837" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="0,120.45048 41.82,132.36918" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="10.455,65.27607 10.455,135.06097" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="20.91,68.25575 20.91,138.04065" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="31.365,71.23542 31.365,141.02033" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+</g>
+<polyline points="76,100 105,100" fill="none" stroke="#444C53" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline id="link-032" data-role="edge" inkscape:label="共享编码到预测支路 1" points="105,100 105,43 145,43" fill="none" stroke="#A3382B" stroke-width="2.9" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#head-A3382B-13)"><title>共享编码到预测支路 1</title></polyline>
+<g id="node-033" data-role="node" inkscape:label="支路特征"><title>支路特征</title>
+<g id="sheet-034" data-role="sheet" inkscape:label="支路特征 2"><title>支路特征 2</title>
+<polygon points="173.24,8.5561 208.295,18.54678 212,16.99067 176.945,7" fill="#EBD3D0" stroke="#C0786F" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="208.295,18.54678 212,16.99067 212,72.8839 208.295,74.44" fill="#AB4A3E" stroke="#C0786F" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="173.24,8.5561 208.295,18.54678 208.295,74.44 173.24,64.44933" fill="#D09A93" stroke="#C0786F" stroke-width="0.95" stroke-linejoin="round"/>
+<polyline points="173.24,17.87164 208.295,27.86231" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="173.24,27.18717 208.295,37.17785" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="173.24,36.50271 208.295,46.49339" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="173.24,45.81825 208.295,55.80893" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="173.24,55.13379 208.295,65.12446" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="182.00375,11.05377 182.00375,66.94699" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="190.7675,13.55144 190.7675,69.44466" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="199.53125,16.04911 199.53125,71.94233" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g id="sheet-035" data-role="sheet" inkscape:label="支路特征 1"><title>支路特征 1</title>
+<polygon points="155,13.1161 190.055,23.10677 193.76,21.55067 158.705,11.56" fill="#F6EBEA" stroke="#C0786F" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="190.055,23.10677 193.76,21.55067 193.76,77.4439 190.055,79" fill="#BE7268" stroke="#C0786F" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="155,13.1161 190.055,23.10677 190.055,79 155,69.00933" fill="#E5C7C4" stroke="#C0786F" stroke-width="0.95" stroke-linejoin="round"/>
+<polyline points="155,22.43164 190.055,32.42231" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="155,31.74717 190.055,41.73785" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="155,41.06271 190.055,51.05339" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="155,50.37825 190.055,60.36892" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="155,59.69379 190.055,69.68446" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="163.76375,15.61377 163.76375,71.50699" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="172.5275,18.11144 172.5275,74.00466" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="181.29125,20.60911 181.29125,76.50233" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+</g>
+<polyline id="link-036" data-role="edge" inkscape:label="读出结果 1" points="220,43 251,43" fill="none" stroke="#A3382B" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#head-A3382B-12)"><title>读出结果 1</title></polyline>
+<rect x="261" y="11.5" width="24" height="11" rx="0" fill="#E4C5C2" stroke="none" stroke-width="2"/>
+<rect x="261" y="24.5" width="24" height="11" rx="0" fill="#B8665C" stroke="none" stroke-width="2"/>
+<rect x="261" y="37.5" width="24" height="11" rx="0" fill="#A3382B" stroke="none" stroke-width="2"/>
+<rect x="261" y="50.5" width="24" height="11" rx="0" fill="#C58279" stroke="none" stroke-width="2"/>
+<rect x="261" y="63.5" width="24" height="11" rx="0" fill="#D8ABA6" stroke="none" stroke-width="2"/>
+<polyline id="link-037" data-role="edge" inkscape:label="共享编码到预测支路 2" points="105,100 105,157 145,157" fill="none" stroke="#15588C" stroke-width="2.9" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#head-15588C-13)"><title>共享编码到预测支路 2</title></polyline>
+<g id="node-038" data-role="node" inkscape:label="支路特征"><title>支路特征</title>
+<g id="sheet-039" data-role="sheet" inkscape:label="支路特征 2"><title>支路特征 2</title>
+<polygon points="173.24,122.5561 208.295,132.54677 212,130.99068 176.945,121" fill="#CCDAE6" stroke="#608DB1" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="208.295,132.54677 212,130.99068 212,186.8839 208.295,188.44" fill="#2A6796" stroke="#608DB1" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="173.24,122.5561 208.295,132.54677 208.295,188.44 173.24,178.44932" fill="#88AAC4" stroke="#608DB1" stroke-width="0.95" stroke-linejoin="round"/>
+<polyline points="173.24,131.87164 208.295,141.86231" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="173.24,141.18717 208.295,151.17785" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="173.24,150.50271 208.295,160.49339" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="173.24,159.81825 208.295,169.80892" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="173.24,169.13379 208.295,179.12446" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="182.00375,125.05377 182.00375,180.94699" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="190.7675,127.55144 190.7675,183.44466" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="199.53125,130.04911 199.53125,185.94233" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g id="sheet-040" data-role="sheet" inkscape:label="支路特征 1"><title>支路特征 1</title>
+<polygon points="155,127.1161 190.055,137.10677 193.76,135.55068 158.705,125.56" fill="#E8EEF4" stroke="#608DB1" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="190.055,137.10677 193.76,135.55068 193.76,191.4439 190.055,193" fill="#5988AD" stroke="#608DB1" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="155,127.1161 190.055,137.10677 190.055,193 155,183.00932" fill="#BDD0DF" stroke="#608DB1" stroke-width="0.95" stroke-linejoin="round"/>
+<polyline points="155,136.43164 190.055,146.42231" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="155,145.74717 190.055,155.73785" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="155,155.06271 190.055,165.05339" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="155,164.37825 190.055,174.36892" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="155,173.69379 190.055,183.68446" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="163.76375,129.61377 163.76375,185.50699" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="172.5275,132.11144 172.5275,188.00466" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="181.29125,134.60911 181.29125,190.50233" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+</g>
+<polyline id="link-041" data-role="edge" inkscape:label="读出结果 2" points="220,157 251,157" fill="none" stroke="#15588C" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#head-15588C-12)"><title>读出结果 2</title></polyline>
+<rect x="261" y="132.5" width="24" height="15" rx="0" fill="#BBCFDE" stroke="none" stroke-width="2"/>
+<rect x="261" y="149.5" width="24" height="15" rx="0" fill="#4B7EA6" stroke="none" stroke-width="2"/>
+<rect x="261" y="166.5" width="24" height="15" rx="0" fill="#15588C" stroke="none" stroke-width="2"/>
+<circle cx="105" cy="100" r="5.5" fill="#444C53" stroke="none" stroke-width="2"/>
+<rect x="149" y="0" width="69" height="86" rx="0" fill="none" stroke="#A3382B" stroke-width="1.5"/>
+<rect x="145" y="-4" width="8" height="8" rx="0" fill="#FFFFFF" stroke="#A3382B" stroke-width="1.5"/>
+<rect x="145" y="82" width="8" height="8" rx="0" fill="#FFFFFF" stroke="#A3382B" stroke-width="1.5"/>
+<rect x="214" y="-4" width="8" height="8" rx="0" fill="#FFFFFF" stroke="#A3382B" stroke-width="1.5"/>
+<rect x="214" y="82" width="8" height="8" rx="0" fill="#FFFFFF" stroke="#A3382B" stroke-width="1.5"/>
+</g>
+<text id="label-042" data-role="label" x="960" y="479.725" font-family="Times New Roman, Liberation Serif, serif" font-size="33" font-weight="700" fill="#15588C" text-anchor="middle" xml:space="preserve">diagram.py</text>
+<text id="label-043" data-role="label" x="960" y="521.36" font-family="Noto Serif CJK SC, serif" font-size="26" font-weight="400" fill="#444C53" text-anchor="middle" xml:space="preserve">分组、标注与连线</text>
+<text id="label-044" data-role="label" x="960" y="575.4" font-family="Times New Roman, Liberation Serif, serif" font-size="32" font-weight="700" fill="#1A1D20" text-anchor="middle" xml:space="preserve">figure.editable.svg</text>
+</g>
+<polyline id="link-045" data-role="edge" inkscape:label="可编辑源图" points="1117,320 1177,320" fill="none" stroke="#1A1D20" stroke-width="2.65" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#head-1A1D20-13)"><title>可编辑源图</title></polyline>
+<g id="proof" data-role="node" inkscape:label="发布与缩印"><title>发布与缩印</title>
+<text id="label-046" data-role="label" x="1335" y="66.96" font-family="Noto Serif CJK SC, serif" font-size="36" font-weight="700" fill="#1A1D20" text-anchor="middle" xml:space="preserve">发布与复核</text>
+<text id="label-047" data-role="label" x="1335" y="130.725" font-family="Times New Roman, Liberation Serif, serif" font-size="33" font-weight="700" fill="#15588C" text-anchor="middle" xml:space="preserve">publish.py</text>
+<text id="label-048" data-role="label" x="1335" y="172.36" font-family="Noto Serif CJK SC, serif" font-size="26" font-weight="400" fill="#444C53" text-anchor="middle" xml:space="preserve">检查、转曲与渲染</text>
+<g id="node-049" data-role="node" inkscape:label="同一张图的灰度校样" transform="translate(1197 222) scale(0.97)"><title>同一张图的灰度校样</title>
+<g id="node-050" data-role="node" inkscape:label="共享特征"><title>共享特征</title>
+<g id="sheet-051" data-role="sheet" inkscape:label="共享特征 3"><title>共享特征 3</title>
+<polygon points="21.76,56.8564 63.58,68.7751 68,66.9187 26.18,55" fill="#CDCDCE" stroke="#636567" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="63.58,68.7751 68,66.9187 68,136.7036 63.58,138.56" fill="#2F3134" stroke="#636567" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="21.76,56.8564 63.58,68.7751 63.58,138.56 21.76,126.6413" fill="#8A8C8D" stroke="#636567" stroke-width="0.95" stroke-linejoin="round"/>
+<polyline points="21.76,68.48722 63.58,80.40592" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="21.76,80.11803 63.58,92.03673" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="21.76,91.74885 63.58,103.66755" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="21.76,103.37967 63.58,115.29837" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="21.76,115.01048 63.58,126.92918" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="32.215,59.83608 32.215,129.62098" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="42.67,62.81575 42.67,132.60065" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="53.125,65.79542 53.125,135.58033" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g id="sheet-052" data-role="sheet" inkscape:label="共享特征 2"><title>共享特征 2</title>
+<polygon points="10.88,59.5764 52.7,71.4951 57.12,69.6387 15.3,57.72" fill="#DADBDB" stroke="#636567" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="52.7,71.4951 57.12,69.6387 57.12,139.4236 52.7,141.28" fill="#46484A" stroke="#636567" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="10.88,59.5764 52.7,71.4951 52.7,141.28 10.88,129.3613" fill="#A5A6A7" stroke="#636567" stroke-width="0.95" stroke-linejoin="round"/>
+<polyline points="10.88,71.20722 52.7,83.12592" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="10.88,82.83803 52.7,94.75673" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="10.88,94.46885 52.7,106.38755" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="10.88,106.09967 52.7,118.01837" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="10.88,117.73048 52.7,129.64918" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="21.335,62.55607 21.335,132.34098" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="31.79,65.53575 31.79,135.32065" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="42.245,68.51542 42.245,138.30032" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g id="sheet-053" data-role="sheet" inkscape:label="共享特征 1"><title>共享特征 1</title>
+<polygon points="0,62.2964 41.82,74.2151 46.24,72.3587 4.42,60.44" fill="#E8E8E9" stroke="#636567" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="41.82,74.2151 46.24,72.3587 46.24,142.1436 41.82,144" fill="#5C5F61" stroke="#636567" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="0,62.2964 41.82,74.2151 41.82,144 0,132.0813" fill="#BFC0C1" stroke="#636567" stroke-width="0.95" stroke-linejoin="round"/>
+<polyline points="0,73.92722 41.82,85.84592" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="0,85.55803 41.82,97.47673" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="0,97.18885 41.82,109.10755" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="0,108.81967 41.82,120.73837" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="0,120.45048 41.82,132.36918" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="10.455,65.27607 10.455,135.06097" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="20.91,68.25575 20.91,138.04065" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="31.365,71.23542 31.365,141.02033" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+</g>
+<polyline points="76,100 105,100" fill="none" stroke="#1A1D20" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline id="link-054" data-role="edge" inkscape:label="共享编码到预测支路 1" points="105,100 105,43 145,43" fill="none" stroke="#484848" stroke-width="2.9" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#head-484848-13)"><title>共享编码到预测支路 1</title></polyline>
+<g id="node-055" data-role="node" inkscape:label="支路特征"><title>支路特征</title>
+<g id="sheet-056" data-role="sheet" inkscape:label="支路特征 2"><title>支路特征 2</title>
+<polygon points="173.24,8.5561 208.295,18.54678 212,16.99067 176.945,7" fill="#D7D7D7" stroke="#838383" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="208.295,18.54678 212,16.99067 212,72.8839 208.295,74.44" fill="#585858" stroke="#838383" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="173.24,8.5561 208.295,18.54678 208.295,74.44 173.24,64.44933" fill="#A2A2A2" stroke="#838383" stroke-width="0.95" stroke-linejoin="round"/>
+<polyline points="173.24,17.87164 208.295,27.86231" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="173.24,27.18717 208.295,37.17785" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="173.24,36.50271 208.295,46.49339" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="173.24,45.81825 208.295,55.80893" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="173.24,55.13379 208.295,65.12446" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="182.00375,11.05377 182.00375,66.94699" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="190.7675,13.55144 190.7675,69.44466" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="199.53125,16.04911 199.53125,71.94233" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g id="sheet-057" data-role="sheet" inkscape:label="支路特征 1"><title>支路特征 1</title>
+<polygon points="155,13.1161 190.055,23.10677 193.76,21.55067 158.705,11.56" fill="#EDEDED" stroke="#838383" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="190.055,23.10677 193.76,21.55067 193.76,77.4439 190.055,79" fill="#7D7D7D" stroke="#838383" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="155,13.1161 190.055,23.10677 190.055,79 155,69.00933" fill="#CCCCCC" stroke="#838383" stroke-width="0.95" stroke-linejoin="round"/>
+<polyline points="155,22.43164 190.055,32.42231" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="155,31.74717 190.055,41.73785" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="155,41.06271 190.055,51.05339" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="155,50.37825 190.055,60.36892" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="155,59.69379 190.055,69.68446" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="163.76375,15.61377 163.76375,71.50699" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="172.5275,18.11144 172.5275,74.00466" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="181.29125,20.60911 181.29125,76.50233" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+</g>
+<polyline id="link-058" data-role="edge" inkscape:label="读出结果 1" points="220,43 251,43" fill="none" stroke="#484848" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#head-484848-12)"><title>读出结果 1</title></polyline>
+<rect x="261" y="11.5" width="24" height="11" rx="0" fill="#CACACA" stroke="none" stroke-width="2"/>
+<rect x="261" y="24.5" width="24" height="11" rx="0" fill="#727272" stroke="none" stroke-width="2"/>
+<rect x="261" y="37.5" width="24" height="11" rx="0" fill="#484848" stroke="none" stroke-width="2"/>
+<rect x="261" y="50.5" width="24" height="11" rx="0" fill="#8C8C8C" stroke="none" stroke-width="2"/>
+<rect x="261" y="63.5" width="24" height="11" rx="0" fill="#B2B2B2" stroke="none" stroke-width="2"/>
+<polyline id="link-059" data-role="edge" inkscape:label="共享编码到预测支路 2" points="105,100 105,157 145,157" fill="none" stroke="#151515" stroke-width="2.9" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#head-151515-13)"><title>共享编码到预测支路 2</title></polyline>
+<g id="node-060" data-role="node" inkscape:label="支路特征"><title>支路特征</title>
+<g id="sheet-061" data-role="sheet" inkscape:label="支路特征 2"><title>支路特征 2</title>
+<polygon points="173.24,122.5561 208.295,132.54677 212,130.99068 176.945,121" fill="#CCCCCC" stroke="#606060" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="208.295,132.54677 212,130.99068 212,186.8839 208.295,188.44" fill="#2A2A2A" stroke="#606060" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="173.24,122.5561 208.295,132.54677 208.295,188.44 173.24,178.44932" fill="#888888" stroke="#606060" stroke-width="0.95" stroke-linejoin="round"/>
+<polyline points="173.24,131.87164 208.295,141.86231" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="173.24,141.18717 208.295,151.17785" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="173.24,150.50271 208.295,160.49339" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="173.24,159.81825 208.295,169.80892" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="173.24,169.13379 208.295,179.12446" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="182.00375,125.05377 182.00375,180.94699" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="190.7675,127.55144 190.7675,183.44466" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="199.53125,130.04911 199.53125,185.94233" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g id="sheet-062" data-role="sheet" inkscape:label="支路特征 1"><title>支路特征 1</title>
+<polygon points="155,127.1161 190.055,137.10677 193.76,135.55068 158.705,125.56" fill="#E8E8E8" stroke="#606060" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="190.055,137.10677 193.76,135.55068 193.76,191.4439 190.055,193" fill="#595959" stroke="#606060" stroke-width="0.9" stroke-linejoin="round"/>
+<polygon points="155,127.1161 190.055,137.10677 190.055,193 155,183.00932" fill="#BDBDBD" stroke="#606060" stroke-width="0.95" stroke-linejoin="round"/>
+<polyline points="155,136.43164 190.055,146.42231" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="155,145.74717 190.055,155.73785" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="155,155.06271 190.055,165.05339" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="155,164.37825 190.055,174.36892" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="155,173.69379 190.055,183.68446" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="163.76375,129.61377 163.76375,185.50699" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="172.5275,132.11144 172.5275,188.00466" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="181.29125,134.60911 181.29125,190.50233" fill="none" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+</g>
+<polyline id="link-063" data-role="edge" inkscape:label="读出结果 2" points="220,157 251,157" fill="none" stroke="#151515" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#head-151515-12)"><title>读出结果 2</title></polyline>
+<rect x="261" y="132.5" width="24" height="15" rx="0" fill="#BBBBBB" stroke="none" stroke-width="2"/>
+<rect x="261" y="149.5" width="24" height="15" rx="0" fill="#4B4B4B" stroke="none" stroke-width="2"/>
+<rect x="261" y="166.5" width="24" height="15" rx="0" fill="#151515" stroke="none" stroke-width="2"/>
+<circle cx="105" cy="100" r="5.5" fill="#1A1D20" stroke="none" stroke-width="2"/>
+</g>
+<text id="label-064" data-role="label" x="1335" y="478.72" font-family="Noto Serif CJK SC, serif" font-size="27" font-weight="400" fill="#444C53" text-anchor="middle" xml:space="preserve">Codex 核对灰度校样</text>
+<text id="label-065" data-role="label" x="1335" y="540.75" font-family="Times New Roman, Liberation Serif, serif" font-size="30" font-weight="700" fill="#1A1D20" text-anchor="middle" xml:space="preserve">figure.svg  +  figure.png</text>
+</g>
+<polyline id="link-066" data-role="edge" inkscape:label="按复核结果修订可编辑源图" points="1335,561 1335,608 960,608 960,590" fill="none" stroke="#15588C" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt" marker-end="url(#head-15588C-13)" stroke-dasharray="9 7"><title>按复核结果修订可编辑源图</title></polyline>
+<text id="label-067" data-role="label" x="1200" y="589.64" font-family="Noto Serif CJK SC, serif" font-size="24" font-weight="700" fill="#15588C" text-anchor="middle" xml:space="preserve">有误则修订</text>
+</svg>

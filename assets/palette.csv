@@ -1,0 +1,101 @@
+id,primary,fill,stroke,accent,text,use,with_id,example,r_bin,g_bin,b_bin
+P001,#19191F,#E5E5E7,#54545A,#373740,#182737,Reference input,P045,Use P001 with a square for reference input. Use P045 with a diamond for prediction.,0,0,0
+P002,#4D191F,#F7E1E1,#78494C,#691D28,#182737,Retry,P091,Use P002 with a return arrow for retry. Use P091 with a solid arrow for forward pass.,1,0,0
+P003,#78121F,#FFDFDE,#903F41,#7C001A,#182737,Retry,P091,Use P003 with a return arrow for retry. Use P091 with a solid arrow for forward pass.,2,0,0
+P004,#AD191F,#FFE2DF,#964540,#87000E,#182737,Retry,P092,Use P004 with a return arrow for retry. Use P092 with a solid arrow for forward pass.,3,0,0
+P005,#D60B3C,#FFE4E3,#9B484C,#8C0023,#182737,Retry,P094,Use P005 with a return arrow for retry. Use P094 with a solid arrow for forward pass.,4,0,0
+P006,#213E1F,#E0EBDF,#496247,#1F491C,#182737,Observation,P045,Use P006 with a dot for observation. Use P045 with a diamond for prediction.,0,1,0
+P007,#4D4D1F,#E9EADB,#60613C,#464500,#182737,Selected position,P048,Use P007 with a double ring for selected position. Use P048 with a dot for observation.,1,1,0
+P008,#804D1F,#F9E6D8,#815634,#683600,#182737,Prediction,P048,Use P008 with a diamond for prediction. Use P048 with a dot for observation.,2,1,0
+P009,#BB4503,#FFE5DB,#984D2F,#7C2A00,#182737,Prediction,P047,Use P009 with a diamond for prediction. Use P047 with a dot for observation.,3,1,0
+P010,#F53616,#FFE6E1,#9F4E40,#901400,#182737,Retry,P026,Use P010 with a return arrow for retry. Use P026 with a solid arrow for forward pass.,4,1,0
+P011,#126933,#D9F1DD,#327043,#005324,#182737,Observation,P045,Use P011 with a dot for observation. Use P045 with a diamond for prediction.,0,2,0
+P012,#3E8016,#DEF2D7,#45722F,#245600,#182737,Observation,P026,Use P012 with a dot for observation. Use P026 with a solid arrow for forward pass.,1,2,0
+P013,#808327,#ECEFD4,#696C26,#4D4F00,#182737,Selected position,P026,Use P013 with a double ring for selected position. Use P026 with a solid arrow for forward pass.,2,2,0
+P014,#A46903,#FCE8D1,#8A5B17,#674000,#182737,Prediction,P047,Use P014 with a diamond for prediction. Use P047 with a dot for observation.,3,2,0
+P015,#D57813,#FFE9D8,#99591D,#763E00,#182737,Prediction,P026,Use P015 with a diamond for prediction. Use P026 with a solid arrow for forward pass.,4,2,0
+P016,#13BD03,#DFF6DC,#447C3F,#046200,#182737,Observation,P056,Use P016 with a dot for observation. Use P056 with a solid arrow for forward pass.,0,3,0
+P017,#5C9C03,#E2F3D7,#50762E,#325900,#182737,Observation,P031,Use P017 with a dot for observation. Use P031 with a solid arrow for forward pass.,1,3,0
+P018,#8EC303,#E7F5D7,#5F7B2D,#425E00,#182737,Observation,P056,Use P018 with a dot for observation. Use P056 with a solid arrow for forward pass.,2,3,0
+P019,#C0A807,#F5F0D0,#7F6F06,#5F5200,#182737,Selected position,P056,Use P019 with a double ring for selected position. Use P056 with a solid arrow for forward pass.,3,3,0
+P020,#FDBC11,#FEEFD1,#936D10,#715200,#182737,Prediction,P056,Use P020 with a diamond for prediction. Use P056 with a solid arrow for forward pass.,4,3,0
+P021,#1FFD27,#E1F9DF,#4C8648,#006D05,#182737,Observation,P056,Use P021 with a dot for observation. Use P056 with a solid arrow for forward pass.,0,4,0
+P022,#36DD03,#E1F7DD,#4A8142,#136700,#182737,Observation,P056,Use P022 with a dot for observation. Use P056 with a solid arrow for forward pass.,1,4,0
+P023,#97E703,#E7F7DA,#5E8137,#3F6500,#182737,Observation,P056,Use P023 with a dot for observation. Use P056 with a solid arrow for forward pass.,2,4,0
+P024,#C4FD0C,#ECF7D9,#6A8334,#4E6700,#182737,Observation,P056,Use P024 with a dot for observation. Use P056 with a solid arrow for forward pass.,3,4,0
+P025,#CFD13B,#F1F4D3,#78791E,#5B5C00,#182737,Selected position,P056,Use P025 with a double ring for selected position. Use P056 with a solid arrow for forward pass.,4,4,0
+P026,#191960,#DFE5FF,#47518E,#28268E,#182737,Forward pass,P045,Use P026 with a solid arrow for forward pass. Use P045 with a diamond for prediction.,0,0,1
+P027,#4D1960,#F2E0F9,#704681,#5E0978,#182737,Feature fusion,P066,Use P027 with a junction for feature fusion. Use P066 with a triangle for conditioning input.,1,0,1
+P028,#801960,#FEDEF0,#88426E,#760057,#182737,Supervision,P045,Use P028 with a dashed arrow for supervision. Use P045 with a diamond for prediction.,2,0,1
+P029,#B31260,#FFE2E9,#944560,#830043,#182737,Supervision,P045,Use P029 with a dashed arrow for supervision. Use P045 with a diamond for prediction.,3,0,1
+P030,#DE197C,#FFE4EC,#984A66,#8B004A,#182737,Supervision,P020,Use P030 with a dashed arrow for supervision. Use P020 with a diamond for prediction.,4,0,1
+P031,#193E56,#DDEAF3,#415F74,#054365,#182737,Forward pass,P045,Use P031 with a solid arrow for forward pass. Use P045 with a diamond for prediction.,0,1,1
+P032,#5C3E4C,#F1E5EA,#6F5561,#5B3346,#182737,Reference input,P045,Use P032 with a square for reference input. Use P045 with a diamond for prediction.,1,1,1
+P033,#804D60,#F8E4EA,#7E5463,#6D2B47,#182737,Supervision,P045,Use P033 with a dashed arrow for supervision. Use P045 with a diamond for prediction.,2,1,1
+P034,#B34D60,#FFE4E6,#994856,#8B0033,#182737,Supervision,P094,Use P034 with a dashed arrow for supervision. Use P094 with a solid arrow for forward pass.,3,1,1
+P035,#DE5C6A,#FFE6E7,#9F4D54,#94002B,#182737,Retry,P026,Use P035 with a return arrow for retry. Use P026 with a solid arrow for forward pass.,4,1,1
+P036,#138678,#D7F2ED,#237469,#00564C,#182737,History,P045,Use P036 with a dot for history. Use P045 with a diamond for prediction.,0,2,1
+P037,#5C694C,#E7ECE2,#5C6750,#3D4D26,#182737,Observation,P020,Use P037 with a dot for observation. Use P020 with a diamond for prediction.,1,2,1
+P038,#7A7F69,#EBEDE5,#656958,#484E32,#182737,Reference input,P026,Use P038 with a square for reference input. Use P026 with a solid arrow for forward pass.,2,2,1
+P039,#B37860,#FDE8DF,#8A5C4A,#7D3310,#182737,Prediction,P026,Use P039 with a diamond for prediction. Use P026 with a solid arrow for forward pass.,3,2,1
+P040,#FD815F,#FFE9E3,#A4553F,#932600,#182737,Retry,P056,Use P040 with a return arrow for retry. Use P056 with a solid arrow for forward pass.,4,2,1
+P041,#299C68,#D7F5E3,#227B52,#005C38,#182737,Observation,P026,Use P041 with a dot for observation. Use P026 with a solid arrow for forward pass.,0,3,1
+P042,#5CB37C,#DCF6E3,#397D53,#006134,#182737,Observation,P056,Use P042 with a dot for observation. Use P056 with a solid arrow for forward pass.,1,3,1
+P043,#979C4C,#EDF0D8,#6D7032,#515400,#182737,Selected position,P056,Use P043 with a double ring for selected position. Use P056 with a solid arrow for forward pass.,2,3,1
+P044,#B1B17C,#F0F0E0,#72724A,#595600,#182737,Selected position,P056,Use P044 with a double ring for selected position. Use P056 with a solid arrow for forward pass.,3,3,1
+P045,#E9A347,#FFECD6,#986416,#754900,#182737,Prediction,P056,Use P045 with a diamond for prediction. Use P056 with a solid arrow for forward pass.,4,3,1
+P046,#29D06B,#DCF8E1,#37814D,#00652E,#182737,Observation,P056,Use P046 with a dot for observation. Use P056 with a solid arrow for forward pass.,0,4,1
+P047,#36EE7C,#DDF9E2,#3C8651,#006A30,#182737,Observation,P056,Use P047 with a dot for observation. Use P056 with a solid arrow for forward pass.,1,4,1
+P048,#91D578,#E3F7DC,#51813F,#286700,#182737,Observation,P056,Use P048 with a dot for observation. Use P056 with a solid arrow for forward pass.,2,4,1
+P049,#B3F07C,#E7F8DB,#5E843B,#3E6800,#182737,Observation,P056,Use P049 with a dot for observation. Use P056 with a solid arrow for forward pass.,3,4,1
+P050,#FDDE60,#FAF2D3,#8C7617,#6C5A00,#182737,Selected position,P056,Use P050 with a double ring for selected position. Use P056 with a solid arrow for forward pass.,4,4,1
+P051,#191296,#DEE7FF,#425597,#202B95,#182737,Forward pass,P045,Use P051 with a solid arrow for forward pass. Use P045 with a diamond for prediction.,0,0,2
+P052,#4D19A0,#E8E5FF,#5F5095,#472091,#182737,Feature fusion,P097,Use P052 with a junction for feature fusion. Use P097 with a triangle for conditioning input.,1,0,2
+P053,#801996,#F6E1FC,#7B4987,#68117A,#182737,Feature fusion,P097,Use P053 with a junction for feature fusion. Use P097 with a triangle for conditioning input.,2,0,2
+P054,#AB1296,#FEE1F6,#89497C,#790869,#182737,Supervision,P045,Use P054 with a dashed arrow for supervision. Use P045 with a diamond for prediction.,3,0,2
+P055,#DE19B3,#FFE3F4,#914D7C,#820F68,#182737,Supervision,P026,Use P055 with a dashed arrow for supervision. Use P026 with a solid arrow for forward pass.,4,0,2
+P056,#234C83,#DCEAFF,#3E608E,#003F86,#182737,Forward pass,P045,Use P056 with a solid arrow for forward pass. Use P045 with a diamond for prediction.,0,1,2
+P057,#5545A9,#E7E7FF,#5C569C,#432998,#182737,Feature fusion,P097,Use P057 with a junction for feature fusion. Use P097 with a triangle for conditioning input.,1,1,2
+P058,#804DA0,#F3E4FF,#775091,#631C88,#182737,Feature fusion,P097,Use P058 with a junction for feature fusion. Use P097 with a triangle for conditioning input.,2,1,2
+P059,#B34DA0,#FFE2F7,#8D4C7F,#7D106D,#182737,Supervision,P045,Use P059 with a dashed arrow for supervision. Use P045 with a diamond for prediction.,3,1,2
+P060,#E7549F,#FFE5EF,#9A4E71,#8D0A58,#182737,Supervision,P026,Use P060 with a dashed arrow for supervision. Use P026 with a solid arrow for forward pass.,4,1,2
+P061,#12698C,#D8EEFB,#2D6A86,#004D69,#182737,Forward pass,P045,Use P061 with a solid arrow for forward pass. Use P045 with a diamond for prediction.,0,2,2
+P062,#4E80A8,#DEEEFC,#446B8B,#004F7D,#182737,Forward pass,P020,Use P062 with a solid arrow for forward pass. Use P020 with a diamond for prediction.,1,2,2
+P063,#88698C,#F2E7F4,#755C78,#603865,#182737,Supervision,P026,Use P063 with a dashed arrow for supervision. Use P026 with a solid arrow for forward pass.,2,2,2
+P064,#B380A9,#F9E7F5,#845C7C,#723368,#182737,Supervision,P026,Use P064 with a dashed arrow for supervision. Use P026 with a solid arrow for forward pass.,3,2,2
+P065,#E47EAA,#FFE7F0,#9E5072,#910F58,#182737,Supervision,P026,Use P065 with a dashed arrow for supervision. Use P026 with a solid arrow for forward pass.,4,2,2
+P066,#319CA0,#D7F3F4,#24777A,#00595C,#182737,Conditioning input,P026,Use P066 with a triangle for conditioning input. Use P026 with a solid arrow for forward pass.,0,3,2
+P067,#5CB3BC,#DBF4F6,#357A80,#005D64,#182737,Conditioning input,P056,Use P067 with a triangle for conditioning input. Use P056 with a solid arrow for forward pass.,1,3,2
+P068,#979C96,#ECEEEC,#6A6D69,#4C524B,#182737,Reference input,P056,Use P068 with a square for reference input. Use P056 with a solid arrow for forward pass.,2,3,2
+P069,#B3B3BC,#EFEFF2,#707077,#53535E,#182737,Reference input,P056,Use P069 with a square for reference input. Use P056 with a solid arrow for forward pass.,3,3,2
+P070,#EEAB9F,#FFEBE7,#95645B,#893A2E,#182737,Retry,P056,Use P070 with a return arrow for retry. Use P056 with a solid arrow for forward pass.,4,3,2
+P071,#12D0AA,#D4F9EC,#00846A,#00634F,#182737,History,P056,Use P071 with a dot for history. Use P056 with a solid arrow for forward pass.,0,4,2
+P072,#5EFDBC,#D9FBE9,#268B64,#006C49,#182737,History,P056,Use P072 with a dot for history. Use P056 with a solid arrow for forward pass.,1,4,2
+P073,#83DEBC,#DDF8EC,#3C836A,#00684D,#182737,History,P056,Use P073 with a dot for history. Use P056 with a solid arrow for forward pass.,2,4,2
+P074,#CACFA0,#F0F2E3,#747854,#595D1D,#182737,Selected position,P056,Use P074 with a double ring for selected position. Use P056 with a solid arrow for forward pass.,3,4,2
+P075,#D7EDB1,#EEF5E3,#6F7F53,#4F660E,#182737,Observation,P056,Use P075 with a dot for observation. Use P056 with a solid arrow for forward pass.,4,4,2
+P076,#0A0ACC,#DEE9FF,#3E5A9B,#133399,#182737,Forward pass,P045,Use P076 with a solid arrow for forward pass. Use P045 with a diamond for prediction.,0,0,3
+P077,#4D19E2,#E5E8FF,#56589D,#3A2D9B,#182737,Feature fusion,P097,Use P077 with a junction for feature fusion. Use P097 with a triangle for conditioning input.,1,0,3
+P078,#8019D6,#EEE5FF,#6E5297,#582190,#182737,Feature fusion,P097,Use P078 with a junction for feature fusion. Use P097 with a triangle for conditioning input.,2,0,3
+P079,#BB12CC,#FAE3FC,#844F8A,#73187D,#182737,Supervision,P045,Use P079 with a dashed arrow for supervision. Use P045 with a diamond for prediction.,3,0,3
+P080,#D721FC,#FAE5FF,#865492,#742086,#182737,Feature fusion,P049,Use P080 with a junction for feature fusion. Use P049 with a dot for observation.,4,0,3
+P081,#1245C3,#DFEAFF,#3F5E9E,#0E379C,#182737,Forward pass,P045,Use P081 with a solid arrow for forward pass. Use P045 with a diamond for prediction.,0,1,3
+P082,#4D55E9,#E5EAFF,#515EA3,#3136A1,#182737,Forward pass,P045,Use P082 with a solid arrow for forward pass. Use P045 with a diamond for prediction.,1,1,3
+P083,#8055D6,#ECE8FF,#6B579E,#542A99,#182737,Feature fusion,P097,Use P083 with a junction for feature fusion. Use P097 with a triangle for conditioning input.,2,1,3
+P084,#B355E0,#F6E6FF,#7F5496,#6C228C,#182737,Feature fusion,P096,Use P084 with a junction for feature fusion. Use P096 with a triangle for conditioning input.,3,1,3
+P085,#E555E0,#FFE4FC,#8F538B,#7F1D7C,#182737,Supervision,P031,Use P085 with a dashed arrow for supervision. Use P031 with a solid arrow for forward pass.,4,1,3
+P086,#2169C3,#DEECFF,#3765A2,#004590,#182737,Forward pass,P045,Use P086 with a solid arrow for forward pass. Use P045 with a diamond for prediction.,0,2,3
+P087,#4580F3,#E3EDFF,#4567A8,#1042A7,#182737,Forward pass,P028,Use P087 with a solid arrow for forward pass. Use P028 with a dashed arrow for supervision.,1,2,3
+P088,#8078CC,#EAEAFF,#655EA0,#4B32A2,#182737,Feature fusion,P096,Use P088 with a junction for feature fusion. Use P096 with a triangle for conditioning input.,2,2,3
+P089,#B380F3,#F2EAFF,#7A5CA1,#642D9B,#182737,Feature fusion,P006,Use P089 with a junction for feature fusion. Use P006 with a dot for observation.,3,2,3
+P090,#E688EA,#FEE6FF,#905893,#802485,#182737,Supervision,P031,Use P090 with a dashed arrow for supervision. Use P031 with a solid arrow for forward pass.,4,2,3
+P091,#0A9CE0,#DCF1FF,#1772A3,#00547C,#182737,Forward pass,P028,Use P091 with a solid arrow for forward pass. Use P028 with a dashed arrow for supervision.,0,3,3
+P092,#55B3FC,#E1F1FF,#2D74AA,#00578B,#182737,Forward pass,P008,Use P092 with a solid arrow for forward pass. Use P008 with a diamond for prediction.,1,3,3
+P093,#8F9CD6,#E9EDFF,#606A97,#3E4990,#182737,Forward pass,P028,Use P093 with a solid arrow for forward pass. Use P028 with a dashed arrow for supervision.,2,3,3
+P094,#ABBBFC,#EBEFFF,#646FA0,#414D9C,#182737,Forward pass,P008,Use P094 with a solid arrow for forward pass. Use P008 with a diamond for prediction.,3,3,3
+P095,#E6B3E0,#FBEAF9,#8B6587,#793D75,#182737,Supervision,P056,Use P095 with a dashed arrow for supervision. Use P056 with a solid arrow for forward pass.,4,3,3
+P096,#19EEFC,#D1FAFD,#00868E,#00666C,#182737,Conditioning input,P056,Use P096 with a triangle for conditioning input. Use P056 with a solid arrow for forward pass.,0,4,3
+P097,#4DCFE9,#D5F7FF,#038094,#006070,#182737,Conditioning input,P056,Use P097 with a triangle for conditioning input. Use P056 with a solid arrow for forward pass.,1,4,3
+P098,#97FDF3,#DDF9F6,#368881,#006B65,#182737,History,P056,Use P098 with a dot for history. Use P056 with a solid arrow for forward pass.,2,4,3
+P099,#ABDEF3,#E5F4FB,#567C8C,#14637C,#182737,Conditioning input,P056,Use P099 with a triangle for conditioning input. Use P056 with a solid arrow for forward pass.,3,4,3
+P100,#EED7D6,#F7F0EF,#837372,#6D5353,#182737,Reference input,P056,Use P100 with a square for reference input. Use P056 with a solid arrow for forward pass.,4,4,3

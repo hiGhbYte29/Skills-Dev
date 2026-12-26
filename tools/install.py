@@ -5,18 +5,30 @@ import os
 import shutil
 from pathlib import Path
 
-SOURCE = Path(__file__).resolve().parents[1] / "ai-method-figures"
+SOURCE = Path(__file__).resolve().parents[1]
+SKILL_NAME = "ai-method-figures"
+CONTENTS = ("SKILL.md", "agents", "assets", "references", "scripts")
 
 
 def install(skills_dir):
-    dest = skills_dir.expanduser() / SOURCE.name
+    dest = skills_dir.expanduser() / SKILL_NAME
     if dest.exists() or dest.is_symlink():
-        print(f"保留已有路径，未写入 {dest}")
+        print(f"Existing installation left unchanged at {dest}")
         return False
-    if not (SOURCE / "SKILL.md").is_file():
-        raise FileNotFoundError("未找到完整的 ai-method-figures 目录")
-    shutil.copytree(SOURCE, dest, ignore=shutil.ignore_patterns("__pycache__", "*.pyc", ".DS_Store"))
-    print(f"已安装到 {dest}")
+    for item in CONTENTS:
+        if not (SOURCE / item).exists():
+            raise FileNotFoundError(f"Missing skill component in this checkout: {item}")
+    # A checkout also has project documentation, tools, and possibly local proofs.
+    # Only the runtime files belong in the skill directory.
+    dest.mkdir(parents=True)
+    for item in CONTENTS:
+        src = SOURCE / item
+        if src.is_dir():
+            shutil.copytree(src, dest / item,
+                            ignore=shutil.ignore_patterns("__pycache__", "*.pyc", ".DS_Store"))
+        else:
+            shutil.copy2(src, dest / item)
+    print(f"Installed at {dest}")
     return True
 
 

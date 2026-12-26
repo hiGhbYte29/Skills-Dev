@@ -12,7 +12,7 @@ from xml.etree import ElementTree as ET
 from PIL import Image
 
 ROOT = Path(__file__).resolve().parents[1]
-SKILL = ROOT / 'ai-method-figures'
+SKILL = ROOT
 ASSETS = SKILL / 'assets'
 REF = SKILL / 'references'
 sys.path.insert(0, str(SKILL / 'scripts'))
@@ -106,12 +106,14 @@ def check_library():
     check_tracked_papers(records)
 
 
-def check_figures():
+def check_figures(edition):
+    ET.parse(edition / 'title.svg')
+    print('Checking artwork in', edition.relative_to(ROOT))
     options = style_query()['questions'][0]['options']
     require([style_for(x) for x in options] == list(STYLES), 'Selection mismatch')
     for style in STYLES:
         name = style.number + '-' + style.key
-        folder = ROOT/'docs'/'architecture'/name
+        folder = edition/'architecture'/name
         src = read_svg(folder/'figure.editable.svg')
         view, counts = inspect(src)
         require(src.find(tag('metadata')).get('data-figure-style') == style.key, name)
@@ -137,7 +139,7 @@ def check_figures():
 
 
 def check_links():
-    pages = [ROOT/'README.md', SKILL/'SKILL.md', ASSETS/'open-figures'/'README.md', *REF.glob('*.md')]
+    pages = [ROOT/'README.md', ROOT/'README.zh-CN.md', SKILL/'SKILL.md', ASSETS/'open-figures'/'README.md', *REF.glob('*.md')]
     for path in pages:
         body = re.sub(r'```.*?```', '', path.read_text(encoding='utf-8'), flags=re.S)
         targets = re.findall(r'\]\(([^)\s]+)\)|(?:src|href)="([^"]+)"', body)
@@ -152,12 +154,13 @@ def check_links():
                 data = dest.read_text(encoding='utf-8')
                 headings = [t.strip().lower().replace(' ', '-') for t in re.findall(r'^#+\s+(.+)$', data, re.M)]
                 require(f'id="{fragment}"' in data or fragment in headings, f'{path.name} → {address}')
-    for path in (ROOT/'docs'/'title.svg', *ASSETS.glob('*.svg')):
+    for path in ASSETS.glob('*.svg'):
         ET.parse(path)
     print(f'{len(pages)} Markdown files · local links and SVG syntax OK')
 
 
 if __name__ == '__main__':
     check_library()
-    check_figures()
+    for edition in (ROOT / 'docs', ROOT / 'docs' / 'zh-CN'):
+        check_figures(edition)
     check_links()

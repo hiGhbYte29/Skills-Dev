@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI Method Figures"
+  short_description: "Draw editable AI research figures from papers and sketches"
+  default_prompt: "Use $ai-method-figures to turn my source material into an editable method figure. If I haven't chosen a style, ask me first. Include a publication SVG and a PNG."

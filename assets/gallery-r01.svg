@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="256" viewBox="0 0 600 256" lang="en" role="img" aria-labelledby="title desc">
+<title id="title">R01 · Feed a tool response into the next decision (schematic)</title>
+<desc id="desc">The model requests an action, the environment returns an observation and the next decision is to continue or finish. Based on Yao et al. · ICLR 2023 · Fig. 1.</desc>
+<defs>
+<marker id="arr-155a8e" viewBox="0 0 10 10" refX="9.2" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0.5 L10,5 L0,9.5 Z" fill="#155a8e"/></marker>
+<marker id="arr-45596b" viewBox="0 0 10 10" refX="9.2" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0.5 L10,5 L0,9.5 Z" fill="#45596b"/></marker>
+<marker id="arr-9c4a12" viewBox="0 0 10 10" refX="9.2" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0.5 L10,5 L0,9.5 Z" fill="#9c4a12"/></marker>
+<marker id="arr-087267" viewBox="0 0 10 10" refX="9.2" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0.5 L10,5 L0,9.5 Z" fill="#087267"/></marker>
+</defs>
+<g font-family="Liberation Sans, Arial, sans-serif">
+<rect x="0" y="0" width="600" height="256" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<g id="lanes">
+<rect x="9" y="27" width="581" height="93" rx="4" fill="#f2f7fb" stroke="none" stroke-width="0"/>
+<rect x="9" y="137" width="581" height="91" rx="4" fill="#ecf8f5" stroke="none" stroke-width="0"/>
+<text x="54" y="79.82" text-anchor="middle" font-size="20" font-weight="650" fill="#155a8e">Model</text>
+<text x="54" y="187.82" text-anchor="middle" font-size="20" font-weight="650" fill="#087267">World</text>
+<rect x="110" y="49" width="105" height="48" rx="7" fill="#dcebf7" stroke="#155a8e" stroke-width="2"/>
+<text x="162.5" y="80.16" text-anchor="middle" font-size="21" font-weight="580" fill="#1b2c3d">Choose</text>
+<rect x="110" y="158" width="105" height="48" rx="7" fill="#d7f1eb" stroke="#087267" stroke-width="2"/>
+<text x="162.5" y="189.16" text-anchor="middle" font-size="21" font-weight="580" fill="#1b2c3d">Act</text>
+<polyline points="162,98 162,155" fill="none" stroke="#155a8e" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-155a8e)"/>
+<text x="206" y="133.14" text-anchor="middle" font-size="18" font-weight="520" fill="#155a8e">Call</text>
+<polyline points="216,182 284,182" fill="none" stroke="#087267" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-087267)"/>
+<rect x="287" y="158" width="126" height="48" rx="7" fill="#d7f1eb" stroke="#087267" stroke-width="2"/>
+<text x="350.0" y="189.16" text-anchor="middle" font-size="17" font-weight="580" fill="#1b2c3d">Observe</text>
+<rect x="287" y="49" width="126" height="48" rx="7" fill="#dcebf7" stroke="#155a8e" stroke-width="2"/>
+<text x="350.0" y="80.16" text-anchor="middle" font-size="21" font-weight="580" fill="#1b2c3d">Decide</text>
+<polyline points="350,157 350,100" fill="none" stroke="#087267" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-087267)"/>
+<text x="392" y="133.14" text-anchor="middle" font-size="18" font-weight="520" fill="#087267">Result</text>
+<polyline points="414,73 481,73" fill="none" stroke="#45596b" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-45596b)"/>
+<rect x="484" y="49" width="87" height="48" rx="7" fill="#fff0d8" stroke="#9c4a12" stroke-width="2"/>
+<text x="527.5" y="80.16" text-anchor="middle" font-size="21" font-weight="580" fill="#1b2c3d">Stop</text>
+<polyline points="350,48 350,15 162,15 162,46" fill="none" stroke="#155a8e" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-155a8e)"/>
+<text x="254" y="41.8" text-anchor="middle" font-size="17" font-weight="520" fill="#155a8e">Continue</text>
+</g>
+</g></svg>

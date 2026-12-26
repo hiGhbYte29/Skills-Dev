@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+<title>Schematic gallery · AI Method Figures</title>
+<style>
+:root{--ink:#152c3a;--blue:#195d89;--muted:#526572;--teal:#006d68;--gray:#eef2f3;--line:#ced9de;--bg:#f4f6f6}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-padding-top:18px;background:var(--bg)}
+body{font:16px/1.6 "Liberation Sans",Arial,sans-serif;color:var(--ink);margin:0}
+h1,h2,p{margin:0}
+a{color:var(--blue);text-underline-offset:4px;text-decoration-thickness:1px}
+a:hover{color:var(--teal)}
+button,input{font:inherit;color:inherit}
+a,button,input{touch-action:manipulation}
+button{cursor:pointer}
+:focus-visible{outline:3px solid #e88335;outline-offset:4px}
+header{background:#fff;border-bottom:1px solid var(--line)}
+.wrap{width:min(1520px,94%);margin:0 auto}
+header .wrap{padding:30px 0 23px}
+.identity,.bar,.filters,.lead,.sources,.dialog-tools,.dialog-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.identity{justify-content:space-between;gap:20px}
+h1{font-size:clamp(28px,3vw,39px);letter-spacing:.02em;line-height:1.22;font-weight:750}
+.guide{color:var(--muted);font-size:15px;margin-top:11px}
+.nav-links{flex-wrap:wrap;font-size:14px;display:flex;gap:18px;align-items:center}
+.bar{margin-top:25px;justify-content:space-between}
+button,.reset{background:#fff;border:1px solid #b9c9d0;border-radius:5px;padding:7px 14px;font-size:15px;line-height:1.5}
+button:hover{border-color:var(--teal);color:var(--teal)}
+button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:white}
+input{width:100%;background:#f7f9f9;border:1px solid #a4b6bf;border-radius:5px;padding:8px 12px 8px 37px;font-size:16px;line-height:1.45}
+input::placeholder{color:#5a6d7a;opacity:1}
+.search{position:relative;width:min(360px,100%);flex:1 1 260px;max-width:390px}
+.search svg{position:absolute;top:12px;left:11px}
+.status{display:flex;justify-content:space-between;align-items:center;margin:17px 1px;color:#455d69;font-size:14px;gap:10px;flex-wrap:wrap}
+#tally{font-variant-numeric:tabular-nums;font-weight:680}
+main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,386px),1fr));gap:20px;align-items:stretch}
+article{border:1px solid var(--line);background:white;display:flex;flex-direction:column;padding:20px 22px 17px;min-width:0;border-radius:7px;max-width:760px}
+article:target{outline:2px solid var(--blue);outline-offset:3px}
+.lead{color:var(--muted);font-size:14px;line-height:1.7;gap:8px}
+.code{font:700 15px/1.2 ui-monospace,"Cascadia Mono",monospace;color:var(--blue);letter-spacing:.05em}
+.category{color:var(--blue);font-weight:600}
+.venue{margin-left:auto;font-size:13px;font-variant-numeric:tabular-nums}
+h2{font-size:clamp(20px,1.47vw,25px);line-height:1.4;font-weight:730;margin:7px 0 15px}
+.figure{display:block;position:relative;border-inline:0;border-block:1px solid #e0e8eb;padding:14px 0 18px;cursor:zoom-in}
+.figure img{display:block;width:100%;height:auto;max-width:620px;margin-inline:auto}
+.view{position:absolute;right:1px;bottom:-2px;font:21px/1.2 system-ui,sans-serif;background:white;color:var(--blue)}
+.figure:hover .view{color:var(--teal)}
+.match{font-size:16px;font-weight:570;margin:14px 0 10px}
+.annotation{font-size:14px;color:#3a5261;line-height:1.75;padding-bottom:15px}
+.annotation b{color:var(--teal);font-weight:670;margin-right:.7em}
+.annotation p+p{margin-top:6px}
+footer{margin-top:auto;border-top:1px solid #d9e3e7;padding-top:12px;font-size:14px}
+.paper-model{font-size:15px;font-weight:680}
+.paper-model span{font-size:14px;color:var(--muted);font-weight:500}
+cite{color:var(--muted);display:block;font:14px/1.4 system-ui,sans-serif;margin:3px 0 11px;overflow-wrap:anywhere}
+.sources{font-size:14px;line-height:1.65;gap:5px}
+.sources a:last-child{margin-left:auto}
+.end{font-size:14px;color:var(--muted);padding:23px 0 38px}
+.empty{padding:4em 1em;text-align:center;background:white;max-width:800px;margin:20px auto;border:1px solid var(--line);border-radius:6px}
+.empty p{margin-bottom:18px}
+dialog{background:#fff;width:min(1060px,95vw);max-height:95dvh;border:1px solid var(--line);border-radius:9px;color:var(--ink);padding:22px 26px;overscroll-behavior:contain}
+dialog::backdrop{background:rgba(18,36,50,.62)}
+body:has(dialog[open]){overflow:hidden}
+.dialog-tools{justify-content:space-between;gap:14px}
+.dialog-tools h2{margin:0;font-size:21px}
+.dialog-actions{gap:7px}
+.dialog-actions button{font-size:14px;padding:6px 12px}
+.zoomframe{overflow:auto;overscroll-behavior-inline:contain}.zoomframe img{display:block;min-width:580px;height:auto;width:100%;margin:12px auto}.panhelp{display:none}@media(max-width:665px){.panhelp{display:block;margin-top:12px;color:var(--muted);font-size:14px}}
+#caption{padding-top:14px;border-top:1px solid var(--line)}
+dialog .sources{margin-top:14px}
+.no-js .bar{display:none}
+@media(min-width:1250px){main{grid-template-columns:repeat(3,minmax(0,1fr))}main.few{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:910px){.search{max-width:none;flex-basis:100%}.bar{gap:12px}.filters{gap:7px}}
+@media(max-width:620px){header .wrap{padding:20px 0 15px}.bar{margin-top:15px}.identity{gap:10px}.wrap{width:94%}.guide{font-size:14px}.filters button{padding:7px 12px;min-height:40px;font-size:14px}.status{font-size:13px;margin:12px 1px}.status span:last-child{display:none}article{padding:16px}.figure{padding:10px 0 18px}.figure img{width:calc(100% + 10px);margin:0 -5px}.match{font-size:15px}.lead{font-size:13px}.venue{font-size:12px}.dialog-tools h2{font-size:18px}dialog{padding:14px}.dialog-actions{width:100%}.dialog-actions button:last-child{margin-left:auto}.nav-links{font-size:13px}}
+@media print{
+@page{size:A4;margin:12mm}
+html,body{background:#fff}header,.status,.end,dialog,.view,.empty{display:none!important}
+.wrap{width:100%}main{display:grid;grid-template-columns:1fr 1fr;gap:5mm}
+article{padding:3mm;break-inside:avoid;border-radius:0}
+h2{font-size:12pt;margin:1mm 0 2mm}.lead,.code,.venue,.annotation,.match,cite,footer,.paper-model,.paper-model span,.sources{font-size:8pt}.match{margin:1.5mm 0}.figure{padding:1mm 0}.annotation{padding-bottom:1.5mm;line-height:1.5}.annotation p+p{margin-top:.5mm}footer{padding-top:1mm}cite{margin:0 0 1mm}
+}
+</style>
+</head>
+<body class="no-js">
+<header>
+<div class="wrap">
+<div class="identity"><div><h1>Schematic gallery</h1>
+<p class="guide">Explore 20 original diagrams by the relationship they explain. Open a diagram to enlarge it or follow the link to its paper.</p></div>
+<nav aria-label="Other views" class="nav-links"><a href="papers.html">Paper figures</a><a href="../references/gallery.md">Markdown index</a><a href="../references/gallery.json">JSON data</a></nav>
+</div>
+<div class="bar">
+<div role="group" aria-label="Filter by structure" class="filters"><button type="button" data-filter="" aria-pressed="true">All</button><button type="button" data-filter="F" aria-pressed="false">Fusion</button><button type="button" data-filter="T" aria-pressed="false">Time and sequence</button><button type="button" data-filter="R" aria-pressed="false">Feedback</button><button type="button" data-filter="S" aria-pressed="false">Spatial hierarchy</button><button type="button" data-filter="L" aria-pressed="false">Supervision</button></div>
+<label class="search"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#455967" stroke-width="1.8"><circle cx="7.5" cy="7.5" r="5.8"/><path d="M12 12L17 17"/></svg><input id="query" type="search" aria-label="Search model, structure, venue or keyword" placeholder="Search by model, venue or concept" autocomplete="off"></label>
+</div></div></header>
+<div class="wrap">
+<div class="status"><span id="tally" role="status" aria-live="polite">All 20 examples</span><span>Browse offline · Papers open online · Page numbers start at PDF page 1</span></div>
+<main id="list"><article id="F01" data-category="F" data-keywords="GoogLeNet CNN multiscale convolution reduction pooling concatenation concat Four paths process one input at different scales and concatenate their channels.">
+<div class="lead"><span class="code">F01</span> <span class="category">Fusion</span><span class="venue">CVPR 2015 · Fig. 2(b)</span></div>
+<h2>Concatenate channels</h2>
+<a class="figure" href="gallery-f01.svg" aria-label="Enlarge F01 Inception schematic" title="Enlarge diagram"><img src="gallery-f01.svg" alt="Four paths process one input at different scales and concatenate their channels." width="600" height="256"><span class="view" aria-hidden="true">⤢</span></a>
+<p class="match">One feature map feeds branches with different receptive fields. The output keeps the channels from each branch.</p>
+<section class="annotation"><p><b>Layout</b>Align the ends of the branches and name the concatenation axis. Show channel reduction before large convolutions and a projection after pooling.</p><p><b>Check</b>Spatial shapes must agree and output channels must sum across branches. For an elementwise sum with unchanged width, see F02.</p></section>
+<footer><div class="paper-model">Inception <span>· Szegedy et al.</span></div><cite>Going Deeper With Convolutions</cite>
+<div class="refs-direct" style="margin:4px 0 8px">Paper index · <a href="papers.html#F01-fig2">Fig. 2</a></div><div class="sources"><a href="https://openaccess.thecvf.com/content_cvpr_2015/papers/Szegedy_Going_Deeper_With_2015_CVPR_paper.pdf#page=4" target="_blank" rel="noopener noreferrer">PDF p. 4 ↗</a><a href="gallery-f01.svg" target="_blank" rel="noopener">SVG</a></div></footer>
+</article>
+<article id="F02" data-category="F" data-keywords="CNN residual skip shortcut identity addition projection ReLU A residual transform and an identity shortcut meet at an elementwise sum before activation.">
+<div class="lead"><span class="code">F02</span> <span class="category">Fusion</span><span class="venue">CVPR 2016 · Fig. 2</span></div>
+<h2>Add a residual path</h2>
+<a class="figure" href="gallery-f02.svg" aria-label="Enlarge F02 ResNet schematic" title="Enlarge diagram"><img src="gallery-f02.svg" alt="A residual transform and an identity shortcut meet at an elementwise sum before activation." width="600" height="256"><span class="view" aria-hidden="true">⤢</span></a>
+<p class="match">A module learns a correction while the original input also reaches the join.</p>
+<section class="annotation"><p><b>Layout</b>Split the shortcut at the input and connect it to a separate plus sign. Figure 2 shows an identity shortcut. If shapes change, label the projection as in Eq. (2).</p><p><b>Check</b>Check equal shapes before addition. Preserve channel count at the plus sign and place activation where the actual network uses it.</p></section>
+<footer><div class="paper-model">ResNet <span>· He et al.</span></div><cite>Deep Residual Learning for Image Recognition</cite>
+<div class="refs-direct" style="margin:4px 0 8px">Paper index · <a href="papers.html#F02-fig2">Fig. 2</a></div><div class="sources"><a href="https://openaccess.thecvf.com/content_cvpr_2016/papers/He_Deep_Residual_Learning_CVPR_2016_paper.pdf#page=2" target="_blank" rel="noopener noreferrer">PDF p. 2 ↗</a><a href="gallery-f02.svg" target="_blank" rel="noopener">SVG</a></div></footer>
+</article>
+<article id="F03" data-category="F" data-keywords="contrastive vision language multimodal similarity matrix diagonal batch dual encoder Image and text representations form a 3 × 3 score matrix. Hatching marks known pairs.">
+<div class="lead"><span class="code">F03</span> <span class="category">Fusion</span><span class="venue">ICML 2021 · Fig. 1</span></div>
+<h2>Score pairs across modalities</h2>
+<a class="figure" href="gallery-f03.svg" aria-label="Enlarge F03 CLIP schematic" title="Enlarge diagram"><img src="gallery-f03.svg" alt="Image and text representations form a 3 × 3 score matrix. Hatching marks known pairs." width="600" height="256"><span class="view" aria-hidden="true">⤢</span></a>
+<p class="match">Two streams are encoded separately. A decision depends on all pairwise similarities.</p>
+<section class="annotation"><p><b>Layout</b>Put the embeddings on the two axes of a score matrix. If pairs are ordered, mark the positives on the diagonal and retain all other candidates.</p><p><b>Check</b>A known match need not have the largest score. For zero-shot classification draw the class prompts and test image separately.</p></section>
+<footer><div class="paper-model">CLIP <span>· Radford et al.</span></div><cite>Learning Transferable Visual Models From Natural Language Supervision</cite>
+<div class="refs-direct" style="margin:4px 0 8px">Paper index · <a href="papers.html#F03-fig1">Fig. 1</a></div><div class="sources"><a href="https://proceedings.mlr.press/v139/radford21a/radford21a.pdf#page=2" target="_blank" rel="noopener noreferrer">PDF p. 2 ↗</a><a href="gallery-f03.svg" target="_blank" rel="noopener">SVG</a></div></footer>
+</article>
+<article id="F04" data-category="F" data-keywords="encoder decoder QKV attention translation causal queries keys values Source encodings supply keys and values. Causal self-attention on the target prefix supplies queries. Cross-attention yields context.">
+<div class="lead"><span class="code">F04</span> <span class="category">Fusion</span><span class="venue">NeurIPS 2017 · Fig. 1, 2</span></div>
+<h2>Trace the sources of cross-attention</h2>
+<a class="figure" href="gallery-f04.svg" aria-label="Enlarge F04 Transformer schematic" title="Enlarge diagram"><img src="gallery-f04.svg" alt="Source encodings supply keys and values. Causal self-attention on the target prefix supplies queries. Cross-attention yields context." width="600" height="256"><span class="view" aria-hidden="true">⤢</span></a>
+<p class="match">One sequence reads relevant content from another.</p>
+<section class="annotation"><p><b>Layout</b>Follow encoder output and decoder state separately. Mark Q, K and V on their incoming edges. Use a detail view for the weights.</p><p><b>Check</b>Figure 1 is on page 3 and Figure 2 on page 4. The decoder supplies Q and the source supplies K and V. Show causal masking within target self-attention.</p></section>
+<footer><div class="paper-model">Transformer <span>· Vaswani et al.</span></div><cite>Attention Is All You Need</cite>
+<div class="refs-direct" style="margin:4px 0 8px">Paper index · <a href="papers.html#F04-fig2">Fig. 2</a> · <a href="papers.html#F04-fig1">Fig. 1</a></div><div class="sources"><a href="https://papers.nips.cc/paper_files/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf#page=3" target="_blank" rel="noopener noreferrer">PDF p. 3 ↗</a><a href="gallery-f04.svg" target="_blank" rel="noopener">SVG</a></div></footer>
+</article>
+<article id="T01" data-category="T" data-keywords="attention mask prefix causal bidirectional visibility language model autoregressive Three 4 × 4 matrices show full, causal and two-token prefix visibility. Filled cells are readable.">
+<div class="lead"><span class="code">T01</span> <span class="category">Time and sequence</span><span class="venue">JMLR 2020 · Fig. 3</span></div>
+<h2>Map visibility with a matrix</h2>
+<a class="figure" href="gallery-t01.svg" aria-label="Enlarge T01 T5 schematic" title="Enlarge diagram"><img src="gallery-t01.svg" alt="Three 4 × 4 matrices show full, causal and two-token prefix visibility. Filled cells are readable." width="600" height="256"><span class="view" aria-hidden="true">⤢</span></a>
+<p class="match">Queries are processed in parallel but can read different inputs.</p>
+<section class="annotation"><p><b>Layout</b>Keep the same row order, column order and legend for full, causal and prefix masks. Rows are queries and columns are inputs.</p><p><b>Check</b>A causal mask usually includes the diagonal. Prefix tokens see one another. A suffix token sees the prefix and suffix positions up to itself. Align training labels separately.</p></section>
+<footer><div class="paper-model">T5 <span>· Raffel et al.</span></div><cite>Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer</cite>
+<div class="refs-direct" style="margin:4px 0 8px">Paper index · <a href="papers.html#T01-fig3">Fig. 3</a></div><div class="sources"><a href="https://jmlr.org/papers/volume21/20-074/20-074.pdf#page=15" target="_blank" rel="noopener noreferrer">PDF p. 15 ↗</a><a href="gallery-t01.svg" target="_blank" rel="noopener">SVG</a></div></footer>
+</article>
+<article id="T02" data-category="T" data-keywords="video sampling rate temporal lateral fusion motion classification The fast stream sends lateral features to the slow stream. Both contribute to classification.">
+<div class="lead"><span class="code">T02</span> <span class="category">Time and sequence</span><span class="venue">ICCV 2019 · Fig. 1</span></div>
+<h2>Sample one clip at two rates</h2>
+<a class="figure" href="gallery-t02.svg" aria-label="Enlarge T02 SlowFast schematic" title="Enlarge diagram"><img src="gallery-t02.svg" alt="The fast stream sends lateral features to the slow stream. Both contribute to classification." width="600" height="256"><span class="view" aria-hidden="true">⤢</span></a>
+<p class="match">A sparse stream carries semantic content and a dense stream captures fast motion over the same interval.</p>
+<section class="annotation"><p><b>Layout</b>Align start and end times. Show sampling rate with dot spacing and connect fast to slow at corresponding stages. Combine the streams at the output.</p><p><b>Check</b>Sampling rate and channel width differ. Use illustrative frame counts only for density. State the actual rate and channel ratios for a specific model.</p></section>
+<footer><div class="paper-model">SlowFast <span>· Feichtenhofer et al.</span></div><cite>SlowFast Networks for Video Recognition</cite>
+<div class="refs-direct" style="margin:4px 0 8px">Paper index · <a href="papers.html#T02-fig1">Fig. 1</a></div><div class="sources"><a href="https://openaccess.thecvf.com/content_ICCV_2019/papers/Feichtenhofer_SlowFast_Networks_for_Video_Recognition_ICCV_2019_paper.pdf#page=1" target="_blank" rel="noopener noreferrer">PDF p. 1 ↗</a><a href="gallery-t02.svg" target="_blank" rel="noopener">SVG</a></div></footer>
+</article>
+<article id="T03" data-category="T" data-keywords="diffusion denoising noise generation reverse sampling timestep video The upper path adds noise to data. The lower path samples in reverse order.">
+<div class="lead"><span class="code">T03</span> <span class="category">Time and sequence</span><span class="venue">NeurIPS 2020 · Fig. 2</span></div>
+<h2>Separate noising and sampling</h2>
+<a class="figure" href="gallery-t03.svg" aria-label="Enlarge T03 DDPM schematic" title="Enlarge diagram"><img src="gallery-t03.svg" alt="The upper path adds noise to data. The lower path samples in reverse order." width="600" height="256"><span class="view" aria-hidden="true">⤢</span></a>
+<p class="match">Corruption and generation move in opposite directions through the same state sequence.</p>
+<section class="annotation"><p><b>Layout</b>Use a shared set of state columns with opposing arrows. Label the data and noise ends and identify the path used for sampling.</p><p><b>Check</b>The diffusion index k tracks noise level. Give video time a different axis. An inference-only drawing may omit the forward process.</p></section>
+<footer><div class="paper-model">DDPM <span>· Ho et al.</span></div><cite>Denoising Diffusion Probabilistic Models</cite>
+<div class="refs-direct" style="margin:4px 0 8px">Paper index · <a href="papers.html#T03-fig2">Fig. 2</a></div><div class="sources"><a href="https://papers.nips.cc/paper_files/paper/2020/file/4c5bcfec8584af0d967f1ab10179ca4b-Paper.pdf#page=2" target="_blank" rel="noopener noreferrer">PDF p. 2 ↗</a><a href="gallery-t03.svg" target="_blank" rel="noopener">SVG</a></div></footer>
+</article>
+<article id="T04" data-category="T" data-keywords="segmentation tracking video memory mask attention prompt read write SAM2 Frame features attend to earlier memory. The mask decoder can also use a prompt. Frame features and mask produce future memory.">
+<div class="lead"><span class="code">T04</span> <span class="category">Time and sequence</span><span class="venue">ICLR 2025 · Fig. 3</span></div>
+<h2>Read and write memory across frames</h2>
+<a class="figure" href="gallery-t04.svg" aria-label="Enlarge T04 SAM 2 schematic" title="Enlarge diagram"><img src="gallery-t04.svg" alt="Frame features attend to earlier memory. The mask decoder can also use a prompt. Frame features and mask produce future memory." width="600" height="256"><span class="view" aria-hidden="true">⤢</span></a>
+<p class="match">A prediction depends on prior state and helps form the next state.</p>
+<section class="annotation"><p><b>Layout</b>Label the current frame. Separate past reads from current writes. Give prompts their own input and retain the frame features going to the memory encoder.</p><p><b>Check</b>The model can read earlier memory without a fresh prompt. The current mask becomes available to later frames after the write. Avoid a circular dependency on itself.</p></section>
+<footer><div class="paper-model">SAM 2 <span>· Ravi et al.</span></div><cite>SAM 2: Segment Anything in Images and Videos</cite>
+<div class="refs-direct" style="margin:4px 0 8px">Paper index · <a href="papers.html#T04-fig3">Fig. 3</a></div><div class="sources"><a href="https://openreview.net/pdf?id=Ha6RTeWMd0#page=5" target="_blank" rel="noopener noreferrer">PDF p. 5 ↗</a><a href="gallery-t04.svg" target="_blank" rel="noopener">SVG</a></div></footer>
+</article>
+<article id="R01" data-category="R" data-keywords="agent reasoning acting tools environment observation feedback trajectory retry The model requests an action, the environment returns an observation and the next decision is to continue or finish.">
+<div class="lead"><span class="code">R01</span> <span class="category">Feedback</span><span class="venue">ICLR 2023 · Fig. 1</span></div>
+<h2>Feed a tool response into the next decision</h2>
+<a class="figure" href="gallery-r01.svg" aria-label="Enlarge R01 ReAct schematic" title="Enlarge diagram"><img src="gallery-r01.svg" alt="The model requests an action, the environment returns an observation and the next decision is to continue or finish." width="600" height="256"><span class="view" aria-hidden="true">⤢</span></a>
+<p class="match">An external result, user clarification or failure changes what the model does next.</p>
+<section class="annotation"><p><b>Layout</b>Draw separate model and environment rows. Send an action down and an observation up before the next decision. Include a finish action or reply.</p><p><b>Check</b>The paper compares several trajectories. This sketch isolates one exchange. A proposed action alone cannot confirm a successful execution.</p></section>
+<footer><div class="paper-model">ReAct <span>· Yao et al.</span></div><cite>ReAct: Synergizing Reasoning and Acting in Language Models</cite>
+<div class="refs-direct" style="margin:4px 0 8px">Paper index · <a href="papers.html#R01-fig1">Fig. 1</a></div><div class="sources"><a href="https://openreview.net/pdf?id=WE_vluYUL-X#page=2" target="_blank" rel="noopener noreferrer">PDF p. 2 ↗</a><a href="gallery-r01.svg" target="_blank" rel="noopener">SVG</a></div></footer>
+</article>
+<article id="R02" data-category="R" data-keywords="navigation SLAM planning mapping pose policy exploration control robot Sensors update the map and pose. A global policy sets a goal, a planner produces a subgoal and local action brings a new observation.">
+<div class="lead"><span class="code">R02</span> <span class="category">Feedback</span><span class="venue">ICLR 2020 · Fig. 1, 2</span></div>
+<h2>Close the loop from map to action</h2>
+<a class="figure" href="gallery-r02.svg" aria-label="Enlarge R02 Active Neural SLAM schematic" title="Enlarge diagram"><img src="gallery-r02.svg" alt="Sensors update the map and pose. A global policy sets a goal, a planner produces a subgoal and local action brings a new observation." width="600" height="256"><span class="view" aria-hidden="true">⤢</span></a>
+<p class="match">Online mapping, long-range goal choice, local control and observations must fit in one view.</p>
+<section class="annotation"><p><b>Layout</b>Separate long- and short-term goals. Show the environment response after execution. Figure 1 gives the control path. Figure 2 shows how the prior map and pose affect the update.</p><p><b>Check</b>Figure 2 is on page 5. The local policy also sees the current observation. A long-term map goal still needs conversion into an executable action.</p></section>
+<footer><div class="paper-model">Active Neural SLAM <span>· Chaplot et al.</span></div><cite>Learning to Explore Using Active Neural SLAM</cite>
+<div class="refs-direct" style="margin:4px 0 8px">Paper index · <a href="papers.html#R02-fig1">Fig. 1</a> · <a href="papers.html#R02-fig2">Fig. 2</a></div><div class="sources"><a href="https://openreview.net/pdf?id=HklXn1BKDH#page=4" target="_blank" rel="noopener noreferrer">PDF p. 4 ↗</a><a href="gallery-r02.svg" target="_blank" rel="noopener">SVG</a></div></footer>
+</article>
+<article id="R03" data-category="R" data-keywords="optical flow correlation lookup recurrent GRU update refinement iteration Two frames produce one correlation volume. The estimate indexes it and first-frame context guides refinement.">
+<div class="lead"><span class="code">R03</span> <span class="category">Feedback</span><span class="venue">ECCV 2020 · Fig. 1</span></div>
+<h2>Query fixed evidence repeatedly</h2>
+<a class="figure" href="gallery-r03.svg" aria-label="Enlarge R03 RAFT schematic" title="Enlarge diagram"><img src="gallery-r03.svg" alt="Two frames produce one correlation volume. The estimate indexes it and first-frame context guides refinement." width="600" height="256"><span class="view" aria-hidden="true">⤢</span></a>
+<p class="match">The inputs stay fixed while each estimate changes where the next lookup occurs.</p>
+<section class="annotation"><p><b>Layout</b>Keep the correlation volume outside the loop. Inside it, show current flow, a local lookup and an incremental update. Identify context from frame one separately.</p><p><b>Check</b>Iteration count is independent of frame count. The current flow changes sampling locations while the volume stays fixed.</p></section>
+<footer><div class="paper-model">RAFT <span>· Teed and Deng</span></div><cite>RAFT: Recurrent All-Pairs Field Transforms for Optical Flow</cite>
+<div class="refs-direct" style="margin:4px 0 8px">Paper index · <a href="papers.html#R03-fig1">Fig. 1</a></div><div class="sources"><a href="https://www.ecva.net/papers/eccv_2020/papers_ECCV/papers/123470392.pdf#page=2" target="_blank" rel="noopener noreferrer">PDF p. 2 ↗</a><a href="gallery-r03.svg" target="_blank" rel="noopener">SVG</a></div></footer>
+</article>
+<article id="R04" data-category="R" data-keywords="tree search planning MCTS reinforcement learning rollout action reward environment Past observations drive model-based search. A single selected action produces a new observation and reward.">
+<div class="lead"><span class="code">R04</span> <span class="category">Feedback</span><span class="venue">Nature 2020 · Fig. 1A–B</span></div>
+<h2>Distinguish simulation from execution</h2>
+<a class="figure" href="gallery-r04.svg" aria-label="Enlarge R04 MuZero schematic" title="Enlarge diagram"><img src="gallery-r04.svg" alt="Past observations drive model-based search. A single selected action produces a new observation and reward." width="600" height="256"><span class="view" aria-hidden="true">⤢</span></a>
+<p class="match">A model evaluates multiple hypothetical actions. Only the chosen action reaches the environment.</p>
+<section class="annotation"><p><b>Layout</b>Put the search tree inside the planning region. Draw one outgoing action from the search policy and return real observations and rewards from the environment.</p><p><b>Check</b>Follow the linked author version for numbering. Predicted states belong in planning. The next observation comes from actual execution.</p></section>
+<footer><div class="paper-model">MuZero <span>· Schrittwieser et al.</span></div><cite>Mastering Atari, Go, chess and shogi by planning with a learned model</cite>
+<div class="refs-direct" style="margin:4px 0 8px">Paper index · <a href="papers.html#R04-fig1">Fig. 1</a></div><div class="sources"><a href="https://arxiv.org/pdf/1911.08265#page=3" target="_blank" rel="noopener noreferrer">PDF p. 3 ↗</a> · <a href="https://www.nature.com/articles/s41586-020-03051-4" target="_blank" rel="noopener noreferrer">Publication ↗</a><a href="gallery-r04.svg" target="_blank" rel="noopener">SVG</a></div></footer>
+</article>
+<article id="S01" data-category="S" data-keywords="pyramid CNN lateral top-down multiscale resolution upsample projection An upsampled coarse feature and a projected fine feature add. One path continues to a finer level and one produces the current output.">
+<div class="lead"><span class="code">S01</span> <span class="category">Spatial hierarchy</span><span class="venue">CVPR 2017 · Fig. 3</span></div>
+<h2>Align coarse and fine features</h2>
+<a class="figure" href="gallery-s01.svg" aria-label="Enlarge S01 FPN schematic" title="Enlarge diagram"><img src="gallery-s01.svg" alt="An upsampled coarse feature and a projected fine feature add. One path continues to a finer level and one produces the current output." width="600" height="256"><span class="view" aria-hidden="true">⤢</span></a>
+<p class="match">Shallow spatial detail combines with semantics from deeper layers.</p>
+<section class="annotation"><p><b>Layout</b>Align tensors at equal resolution. Put upsampling and lateral projection before the plus sign and the output convolution after it.</p><p><b>Check</b>The fused intermediate passes to the next finer level. Distinguish this edge from the current scale&#x27;s output after a 3 × 3 convolution.</p></section>
+<footer><div class="paper-model">FPN <span>· Lin et al.</span></div><cite>Feature Pyramid Networks for Object Detection</cite>
+<div class="refs-direct" style="margin:4px 0 8px">Paper index · <a href="papers.html#S01-fig3">Fig. 3</a></div><div class="sources"><a href="https://openaccess.thecvf.com/content_cvpr_2017/papers/Lin_Feature_Pyramid_Networks_CVPR_2017_paper.pdf#page=3" target="_blank" rel="noopener noreferrer">PDF p. 3 ↗</a><a href="gallery-s01.svg" target="_blank" rel="noopener">SVG</a></div></footer>
+</article>
+<article id="S02" data-category="S" data-keywords="vision transformer patch merging window shift hierarchy attention resolution Local windows shift at fixed resolution. Patch merging coarsens the grid at the next stage.">
+<div class="lead"><span class="code">S02</span> <span class="category">Spatial hierarchy</span><span class="venue">ICCV 2021 · Fig. 1(a), 2</span></div>
+<h2>Separate window shifts from scale changes</h2>
+<a class="figure" href="gallery-s02.svg" aria-label="Enlarge S02 Swin Transformer schematic" title="Enlarge diagram"><img src="gallery-s02.svg" alt="Local windows shift at fixed resolution. Patch merging coarsens the grid at the next stage." width="600" height="256"><span class="view" aria-hidden="true">⤢</span></a>
+<p class="match">Attention windows move within a stage while resolution changes between stages.</p>
+<section class="annotation"><p><b>Layout</b>Vary grid density for patch merging. Use the same grid density for the two window positions. Highlight only the active interaction region.</p><p><b>Check</b>Figure 2 is on page 2. A shift exchanges information across windows and preserves token count. This schematic omits boundary masks.</p></section>
+<footer><div class="paper-model">Swin Transformer <span>· Liu et al.</span></div><cite>Swin Transformer: Hierarchical Vision Transformer Using Shifted Windows</cite>
+<div class="refs-direct" style="margin:4px 0 8px">Paper index · <a href="papers.html#S02-fig1">Fig. 1</a> · <a href="papers.html#S02-fig2">Fig. 2</a> · <a href="papers.html#S02-fig4">Fig. 4</a></div><div class="sources"><a href="https://openaccess.thecvf.com/content/ICCV2021/papers/Liu_Swin_Transformer_Hierarchical_Vision_Transformer_Using_Shifted_Windows_ICCV_2021_paper.pdf#page=1" target="_blank" rel="noopener noreferrer">PDF p. 1 ↗</a><a href="gallery-s02.svg" target="_blank" rel="noopener">SVG</a></div></footer>
+</article>
+<article id="S03" data-category="S" data-keywords="point cloud 3D set abstraction sampling grouping radius local pooling Select centers, gather points around them, aggregate local features and repeat at the coarser scale.">
+<div class="lead"><span class="code">S03</span> <span class="category">Spatial hierarchy</span><span class="venue">NeurIPS 2017 · Fig. 2</span></div>
+<h2>Aggregate point neighborhoods</h2>
+<a class="figure" href="gallery-s03.svg" aria-label="Enlarge S03 PointNet++ schematic" title="Enlarge diagram"><img src="gallery-s03.svg" alt="Select centers, gather points around them, aggregate local features and repeat at the coarser scale." width="600" height="256"><span class="view" aria-hidden="true">⤢</span></a>
+<p class="match">Irregular spatial data requires selecting centers and pooling nearby points.</p>
+<section class="annotation"><p><b>Layout</b>Keep positions traceable across levels. Show neighborhoods as dashed circles and aggregate representatives as filled points.</p><p><b>Check</b>Radius neighborhoods may overlap. Pointwise segmentation also requires propagation back to the original points.</p></section>
+<footer><div class="paper-model">PointNet++ <span>· Qi et al.</span></div><cite>PointNet++: Deep Hierarchical Feature Learning on Point Sets in a Metric Space</cite>
+<div class="refs-direct" style="margin:4px 0 8px">Paper index · <a href="papers.html#S03-fig2">Fig. 2</a></div><div class="sources"><a href="https://papers.nips.cc/paper/2017/file/d8bf84be3800d12f74d8b05e9b89836f-Paper.pdf#page=3" target="_blank" rel="noopener noreferrer">PDF p. 3 ↗</a><a href="gallery-s03.svg" target="_blank" rel="noopener">SVG</a></div></footer>
+</article>
+<article id="S04" data-category="S" data-keywords="scene graph navigation hierarchy floor room object reachability stairs spatial A semantic search narrows from floor to room to object. A location link identifies a reachable point on a route through stairs.">
+<div class="lead"><span class="code">S04</span> <span class="category">Spatial hierarchy</span><span class="venue">RSS 2024 · Fig. 2, 5</span></div>
+<h2>Separate containment from navigation</h2>
+<a class="figure" href="gallery-s04.svg" aria-label="Enlarge S04 HOV-SG schematic" title="Enlarge diagram"><img src="gallery-s04.svg" alt="A semantic search narrows from floor to room to object. A location link identifies a reachable point on a route through stairs." width="600" height="256"><span class="view" aria-hidden="true">⤢</span></a>
+<p class="match">A semantic hierarchy retrieves a goal while a different network describes where the robot can travel.</p>
+<section class="annotation"><p><b>Layout</b>Give the hierarchy and navigation graph separate rows and edge styles. Connect the selected instance to a reachable location. Use stairs to join floor graphs.</p><p><b>Check</b>Figure 5 is on page 5. A containment edge cannot serve as a route. Distinguish a goal&#x27;s position association from the robot&#x27;s path.</p></section>
+<footer><div class="paper-model">HOV-SG <span>· Werby et al.</span></div><cite>Hierarchical Open-Vocabulary 3D Scene Graphs for Language-Grounded Robot Navigation</cite>
+<div class="refs-direct" style="margin:4px 0 8px">Paper index · <a href="papers.html#S04-fig5">Fig. 5</a> · <a href="papers.html#S04-fig2">Fig. 2</a></div><div class="sources"><a href="https://www.roboticsproceedings.org/rss20/p077.pdf#page=3" target="_blank" rel="noopener noreferrer">PDF p. 3 ↗</a> · <a href="https://roboticsproceedings.org/rss20/p077.html" target="_blank" rel="noopener noreferrer">Publication ↗</a><a href="gallery-s04.svg" target="_blank" rel="noopener">SVG</a></div></footer>
+</article>
+<article id="L01" data-category="L" data-keywords="masked autoencoder pixel reconstruction loss encoder decoder mask token Decode visible encodings and mask tokens together. Compare predictions with original pixels in the masked region.">
+<div class="lead"><span class="code">L01</span> <span class="category">Supervision</span><span class="venue">CVPR 2022 · Fig. 1</span></div>
+<h2>Score missing pixels only</h2>
+<a class="figure" href="gallery-l01.svg" aria-label="Enlarge L01 MAE schematic" title="Enlarge diagram"><img src="gallery-l01.svg" alt="Decode visible encodings and mask tokens together. Compare predictions with original pixels in the masked region." width="600" height="256"><span class="view" aria-hidden="true">⤢</span></a>
+<p class="match">The encoder sees visible patches and the training objective is reconstruction of hidden pixels.</p>
+<section class="annotation"><p><b>Layout</b>Select visible patches before encoding, then restore mask tokens at the correct positions before decoding. Route the hidden originals directly to the pixel loss.</p><p><b>Check</b>The original hidden content supplies supervision only. Visible patches enter the encoder and the loss covers only missing regions. For feature targets see L02.</p></section>
+<footer><div class="paper-model">MAE <span>· He et al.</span></div><cite>Masked Autoencoders Are Scalable Vision Learners</cite>
+<div class="refs-direct" style="margin:4px 0 8px">Paper index · <a href="papers.html#L01-fig1">Fig. 1</a></div><div class="sources"><a href="https://openaccess.thecvf.com/content/CVPR2022/papers/He_Masked_Autoencoders_Are_Scalable_Vision_Learners_CVPR_2022_paper.pdf#page=1" target="_blank" rel="noopener noreferrer">PDF p. 1 ↗</a><a href="gallery-l01.svg" target="_blank" rel="noopener">SVG</a></div></footer>
+</article>
+<article id="L02" data-category="L" data-keywords="JEPA representation feature prediction target encoder stop gradient EMA masking Predict features from context and position. Compare with full-image features at the same positions using L2. EMA updates the target encoder.">
+<div class="lead"><span class="code">L02</span> <span class="category">Supervision</span><span class="venue">CVPR 2023 · Fig. 3, 4</span></div>
+<h2>Match features at target positions</h2>
+<a class="figure" href="gallery-l02.svg" aria-label="Enlarge L02 I-JEPA schematic" title="Enlarge diagram"><img src="gallery-l02.svg" alt="Predict features from context and position. Compare with full-image features at the same positions using L2. EMA updates the target encoder." width="600" height="256"><span class="view" aria-hidden="true">⤢</span></a>
+<p class="match">Visible context predicts representations at one or more locations. A separate target network changes slowly.</p>
+<section class="annotation"><p><b>Layout</b>Align prediction and target rows. The upper row reads context and positions. The lower row encodes the full image and selects matching features. Label parameter averaging with a separate dashed arrow.</p><p><b>Check</b>Feature loss backpropagates through the context encoder and predictor. Stop gradients at the target branch. Direct EMA from context to target encoder.</p></section>
+<footer><div class="paper-model">I-JEPA <span>· Assran et al.</span></div><cite>Self-Supervised Learning From Images With a Joint-Embedding Predictive Architecture</cite>
+<div class="refs-direct" style="margin:4px 0 8px">Paper index · <a href="papers.html#L02-fig3">Fig. 3</a> · <a href="papers.html#L02-fig4">Fig. 4</a></div><div class="sources"><a href="https://openaccess.thecvf.com/content/CVPR2023/papers/Assran_Self-Supervised_Learning_From_Images_With_a_Joint-Embedding_Predictive_Architecture_CVPR_2023_paper.pdf#page=3" target="_blank" rel="noopener noreferrer">PDF p. 3 ↗</a><a href="gallery-l02.svg" target="_blank" rel="noopener">SVG</a></div></footer>
+</article>
+<article id="L03" data-category="L" data-keywords="detection matching Hungarian assignment bipartite queries supervision no-object Three parallel predictions match two real targets and a no-object label. The assignment determines the training loss.">
+<div class="lead"><span class="code">L03</span> <span class="category">Supervision</span><span class="venue">ECCV 2020 · Fig. 1</span></div>
+<h2>Assign targets before computing loss</h2>
+<a class="figure" href="gallery-l03.svg" aria-label="Enlarge L03 DETR schematic" title="Enlarge diagram"><img src="gallery-l03.svg" alt="Three parallel predictions match two real targets and a no-object label. The assignment determines the training loss." width="600" height="256"><span class="view" aria-hidden="true">⤢</span></a>
+<p class="match">Predictions have no fixed order. Supervision depends on an assignment.</p>
+<section class="annotation"><p><b>Layout</b>Put predictions and targets in separate columns. Use undirected lines for matches. Retain an unmatched prediction and show the no-object class.</p><p><b>Check</b>Ground-truth boxes participate during training only. Omit matching at inference. A no-object label carries no real-box localization loss.</p></section>
+<footer><div class="paper-model">DETR <span>· Carion et al.</span></div><cite>End-to-End Object Detection with Transformers</cite>
+<div class="refs-direct" style="margin:4px 0 8px">Paper index · <a href="papers.html#L03-fig1">Fig. 1</a></div><div class="sources"><a href="https://www.ecva.net/papers/eccv_2020/papers_ECCV/papers/123460205.pdf#page=2" target="_blank" rel="noopener noreferrer">PDF p. 2 ↗</a><a href="gallery-l03.svg" target="_blank" rel="noopener">SVG</a></div></footer>
+</article>
+<article id="L04" data-category="L" data-keywords="MLM NSP pretraining fine-tuning transfer initialization QA masked language model Masked words and sentence relationships supervise pretraining. Those weights initialize a question-answering model that learns span boundaries.">
+<div class="lead"><span class="code">L04</span> <span class="category">Supervision</span><span class="venue">NAACL-HLT 2019 · Fig. 1</span></div>
+<h2>Separate pretraining and fine-tuning</h2>
+<a class="figure" href="gallery-l04.svg" aria-label="Enlarge L04 BERT schematic" title="Enlarge diagram"><img src="gallery-l04.svg" alt="Masked words and sentence relationships supervise pretraining. Those weights initialize a question-answering model that learns span boundaries." width="600" height="256"><span class="view" aria-hidden="true">⤢</span></a>
+<p class="match">Two stages share an architecture but differ in data, labels and heads.</p>
+<section class="annotation"><p><b>Layout</b>Give each stage its own input, backbone and task head. Connect only the backbones with a dashed arrow labeled parameter initialization.</p><p><b>Check</b>Fine-tuning starts from pretrained weights. Pretraining examples and predictions do not flow into the downstream task. Initialization does not imply frozen weights.</p></section>
+<footer><div class="paper-model">BERT <span>· Devlin et al.</span></div><cite>BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding</cite>
+<div class="refs-direct" style="margin:4px 0 8px">Paper index · <a href="papers.html#L04-fig1">Fig. 1</a></div><div class="sources"><a href="https://aclanthology.org/N19-1423.pdf#page=3" target="_blank" rel="noopener noreferrer">PDF p. 3 ↗</a> · <a href="https://aclanthology.org/N19-1423/" target="_blank" rel="noopener noreferrer">Publication ↗</a><a href="gallery-l04.svg" target="_blank" rel="noopener">SVG</a></div></footer>
+</article></main>
+<div hidden id="empty" class="empty"><p>No examples match your filters.</p><button type="button" id="reset">Reset filters</button></div>
+<div class="end">Each schematic isolates one relationship. Check the paper for full details. MuZero uses the author version. <a href="#">Back to top</a></div>
+</div>
+<dialog id="zoom" aria-labelledby="zoomtitle">
+<div class="dialog-tools"><h2 id="zoomtitle"></h2><div class="dialog-actions">
+<button type="button" id="prev" aria-label="Previous matching example">← Previous</button>
+<button type="button" id="next" aria-label="Next matching example">Next →</button>
+<button type="button" id="close" autofocus>Close</button></div></div>
+<p class="panhelp">Swipe horizontally to see the full diagram.</p><div class="zoomframe" tabindex="0" aria-label="Enlarged schematic"><img id="big" alt="" width="600" height="256"></div>
+<p id="caption"></p>
+<div class="sources" id="zoomlinks"></div>
+</dialog>
+<script>
+'use strict';
+const get=id=>document.getElementById(id), cards=[...document.querySelectorAll('article')], filters=[...document.querySelectorAll('[data-filter]')], q=get('query'), zoom=get('zoom');
+const text=x=>x.normalize('NFKC').toLowerCase().replace(/[-‐‑–—]/g,'');
+const haystack=cards.map(c=>text(c.textContent+' '+c.dataset.keywords));
+let category='', visible=cards, index=0;
+function filter(){
+  const terms=text(q.value).trim().split(/\s+/).filter(Boolean);
+  visible=cards.filter((c,i)=>{
+    c.hidden=!!((category&&c.dataset.category!==category)||!terms.every(t=>haystack[i].includes(t)));
+    return !c.hidden;
+  });
+  filters.forEach(f=>f.setAttribute('aria-pressed',String(f.dataset.filter===category)));
+  get('tally').textContent=visible.length===cards.length?'All '+cards.length+' examples':visible.length+' of '+cards.length+' examples';
+  get('empty').hidden=visible.length>0;get('list').classList.toggle('few',[1,2,4].includes(visible.length));
+}
+function show(i){
+  if(!visible.length)return;
+  index=(i+visible.length)%visible.length;
+  const card=visible[index],img=card.querySelector('img');
+  get('zoomtitle').textContent=card.id+' · '+card.querySelector('h2').textContent;
+  get('big').src=img.src; get('big').alt=img.alt;
+  get('caption').textContent=card.querySelector('.paper-model').textContent+' · '+img.alt;
+  get('zoomlinks').replaceChildren(...[...card.querySelector('.sources').childNodes].map(x=>x.cloneNode(true)));
+  get('next').hidden=get('prev').hidden=visible.length<2;
+  if(!zoom.open)zoom.showModal();
+  zoom.scrollTop=0;document.querySelector('.zoomframe').scrollLeft=0;
+}
+filters.forEach(f=>f.addEventListener('click',()=>{category=f.dataset.filter;filter()}));
+q.addEventListener('input',filter);
+get('reset').addEventListener('click',()=>{category='';q.value='';filter();q.focus()});
+if(typeof zoom.showModal==='function')cards.forEach(c=>c.querySelector('.figure').addEventListener('click',ev=>{
+  if(ev.metaKey||ev.ctrlKey||ev.shiftKey||ev.altKey)return;
+  ev.preventDefault();show(visible.indexOf(c));
+}));
+get('prev').onclick=()=>show(index-1);get('next').onclick=()=>show(index+1);get('close').onclick=()=>zoom.close();
+zoom.addEventListener('keydown',event=>{
+  if(event.target.classList.contains('zoomframe')&&event.target.scrollWidth>event.target.clientWidth)return;
+  if(event.key==='ArrowLeft'){event.preventDefault();show(index-1)}
+  if(event.key==='ArrowRight'){event.preventDefault();show(index+1)}
+});
+zoom.addEventListener('click',ev=>{if(ev.target!==zoom)return;const r=zoom.getBoundingClientRect();if(ev.clientX<r.left||ev.clientX>r.right||ev.clientY<r.top||ev.clientY>r.bottom)zoom.close()});
+document.body.classList.remove('no-js');
+filter();
+</script>
+</body>
+</html>
